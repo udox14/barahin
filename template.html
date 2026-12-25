@@ -236,7 +236,7 @@ function render(i,push){
       srHtml=`<p class="belum">Terjemah berpasangan syarah belum ditulis; berikut teks mentahnya.</p><div class="matan"><p class="mtraw" lang="ar" dir="rtl">${esc(u.sr)}</p></div>`;
     }
     if(u.kx&&u.kx.length){
-      const kxNote=`<div class="kx-note"><b>Koreksi salah cetak</b>${u.kx.map(k=>`<span class="kx"><small>${esc(k[2]||'')}</small><bdi lang="ar">${esc(k[1])}</bdi><small>tercetak <bdi lang="ar">${esc(k[0])}</bdi></small></span>`).join('')}</div>`;
+      const kxNote=`<details class="kx-d"><summary><span>Koreksi salah cetak</span><small>${u.kx.length} catatan</small></summary><div class="kx-note">${u.kx.map(k=>`<span class="kx"><small>${esc(k[2]||'')}</small><bdi lang="ar">${esc(k[1])}</bdi><small>tercetak <bdi lang="ar">${esc(k[0])}</bdi></small></span>`).join('')}</div></details>`;
       if(srHtml)srHtml+=kxNote;else if(mtHtml)mtHtml+=kxNote;
     }
     const ey=b.bn?`Bab ${b.bn} · Pasal ${p.pn}`:'Muqaddimah & Khutbah al-Kitab';
