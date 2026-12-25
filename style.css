@@ -840,3 +840,16 @@ details.kx-d>summary:hover{color:var(--ink-2)}
 details.kx-d>summary small{margin-left:auto;font-weight:500;font-size:11.5px;color:var(--ink-3)}
 details.kx-d .kx-note{margin:0;padding:10px 13px 12px;border-top:1px dashed var(--line);background:color-mix(in srgb,var(--surface-2) 35%,var(--surface))}
 details.kx-d .kx{flex-wrap:wrap;max-width:100%;border-radius:12px}
+/* Tabel Kamus Istilah di Pengantar */
+.ist-tbl th:nth-child(2){text-align:right}
+.ist-tbl td:first-child{width:23%;font-family:var(--f-ui);font-weight:700;color:var(--accent)}
+.ist-tbl td.ist-ar{width:24%;font-family:var(--f-ar);font-size:1.38em;line-height:1.65;text-align:right;color:var(--ink)}
+.ist-tbl td:nth-child(3){line-height:1.6}
+@media (max-width:600px){
+  .ist-tbl thead{display:none}
+  .ist-tbl table,.ist-tbl tbody{display:block;width:100%}
+  .ist-tbl tr{display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:baseline;border-top:1px solid var(--line);padding:10px 12px}
+  .ist-tbl tr:first-child{border-top:0}
+  .ist-tbl td{border:0;padding:0;width:auto!important}
+  .ist-tbl td:nth-child(3){grid-column:1 / -1;margin-top:4px}
+}
