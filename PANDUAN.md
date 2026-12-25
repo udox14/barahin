@@ -1,6 +1,6 @@
 # PANDUAN Syarah *Ummul Barahin*
 
-> **Status: DRAF v0.2 (2026-12-25)** — disesuaikan penuh ke pendekatan Ilmu Tauhid / Ilmu Kalam dengan nukilan *Hasyiyah ad-Dasuqi* terintegrasi di Penjelasan (`ex`, pola *Ithaf* di `udox14/ihya`); menunggu sampel kalibrasi disetujui Udox sebelum dikunci menjadi v1.0.
+> **Status: DIKUNCI v1.0 (2026-12-25)** — disetujui Udox sebagai acuan baku penulisan penuh Syarah *Ummul Barahin* (pendekatan Ilmu Tauhid / Ilmu Kalam dengan nukilan terverifikasi *Hasyiyah ad-Dasuqi* terintegrasi di `ex`).
 
 ## 1. Tujuan & Watak Kitab
 

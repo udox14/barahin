@@ -666,7 +666,8 @@ body.hide-sn .matan .sn{display:none}
 /* Kalam al-Faqih Abu al-Laits */
 .matan p.fq{border-right:3px solid var(--gold);padding-right:14px}
 /* Catatan Kritis */
-.p-kr .prose{border-left:3px solid var(--gold);padding-left:16px}
+.p-kr .prose{border:1px solid color-mix(in srgb,var(--gold) 32%,var(--line));background:color-mix(in srgb,var(--gold-soft) 45%,var(--surface));border-radius:12px;padding:14px 18px}
+.p-kr .prose p:last-child{margin-bottom:0}
 .p-kr .part-h::after{content:" · derajat hadits, nisbah & catatan kritis";font-weight:500;color:var(--ink-3);font-size:.82em}
 
 .p-st .part-h::after{content:" · derajat & takhrij riwayat";font-weight:500;color:var(--ink-3);font-size:.82em}
@@ -779,10 +780,10 @@ dl.ist dd{margin:.2em 0 0 0}
 /* ================= tambahan khusus Ummul Barahin ================= */
 .p-mt .part-h{color:var(--gold)}
 .p-sr .part-h{color:var(--accent)}
-.pairs-mt .pair{border-color:color-mix(in srgb,var(--gold) 42%,var(--line));border-right:4px solid var(--gold)}
+.pairs-mt .pair{border:1px solid color-mix(in srgb,var(--gold) 38%,var(--line))}
 .pairs-mt .pair-ar.matan p{font-size:calc(1.95rem * var(--scale));font-weight:700;line-height:2.2}
 .pairs-mt .pair-tr{background:color-mix(in srgb,var(--gold-soft) 42%,var(--surface))}
-.pairs-sr .pair{border-color:color-mix(in srgb,var(--accent) 28%,var(--line));border-right:4px solid var(--accent)}
+.pairs-sr .pair{border:1px solid color-mix(in srgb,var(--accent) 26%,var(--line))}
 .pairs-sr .pair-ar.matan p{font-size:calc(1.78rem * var(--scale));line-height:2.1}
 .prose .ai{font-family:var(--f-ar);font-size:1.25em;direction:rtl;unicode-bidi:isolate}
 .modes{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
@@ -797,11 +798,11 @@ body.hide-ar .pairs-mt .pair-tr,body.hide-ar .pairs-sr .pair-tr{padding:12px 18p
 .badge-sr{background:var(--accent-soft);color:var(--accent)}
 .ay-tr{display:block;font-family:var(--f-body);font-size:.88rem;line-height:1.6;color:var(--ink-2);font-style:italic;margin-top:8px;direction:ltr;text-align:left}
 .ay-tr cite{display:inline;font-style:normal;font-family:var(--f-ui);font-size:12px;color:var(--ink-3);margin-left:6px}
-.ayb{background:var(--surface-2);border-radius:10px;padding:14px 18px;font-family:"Amiri Quran","Scheherazade New",var(--f-ar);font-size:calc(1.5rem * var(--scale));line-height:2.2;text-align:right;direction:rtl;margin:1em 0}
+p.ayb,.ayb{background:color-mix(in srgb,var(--q) 5%,var(--surface-2));border:1px solid color-mix(in srgb,var(--q) 22%,var(--line));border-radius:12px;padding:14px 18px;font-family:"Amiri Quran","Scheherazade New",var(--f-ar);font-size:calc(1.5rem * var(--scale));line-height:2.2;text-align:right;direction:rtl;margin:1em 0}
 .ay{font-family:"Amiri Quran","Scheherazade New",var(--f-ar);color:var(--accent);cursor:pointer;unicode-bidi:isolate}
 .ay:hover{text-decoration:underline;text-decoration-style:dotted}
 /* nukilan Hasyiyah ad-Dasuqi di dalam Penjelasan */
-figure.dalil{border-left:3.5px solid var(--q);background:color-mix(in srgb,var(--q) 6%,var(--surface));border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0 12px 12px 0;padding:15px 18px;margin:1.25em 0}
+figure.dalil{border:1px solid color-mix(in srgb,var(--q) 28%,var(--line));background:color-mix(in srgb,var(--q) 5%,var(--surface));border-radius:12px;padding:15px 18px;margin:1.25em 0}
 figure.dalil .dq{font-family:var(--f-ar);font-size:calc(1.48rem * var(--scale));line-height:2.05;direction:rtl;text-align:right;color:var(--ink);margin:0 0 8px}
 figure.dalil figcaption{font-size:.95em;line-height:1.65;color:var(--ink-2);font-style:normal}
 figure.dalil cite{display:block;font-style:normal;font-family:var(--f-ui);font-size:12px;font-weight:600;color:var(--q);margin-top:6px}

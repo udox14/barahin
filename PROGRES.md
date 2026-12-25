@@ -2,16 +2,16 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-25 23:55 WIB · sumber: thahabi + pembanding openiti_
+_Diperbarui build.py, 2026-12-26 00:07 WIB · sumber: thahabi + pembanding openiti_
 
-- **Total: 3 / 76 unit** · buku.json: ✓ · tokoh: 12
-- Bab 0 (Muqaddimah & Khutbah al-Kitab): 0 / 2 unit
+- **Total: 3 / 76 unit** · buku.json: ✓ · tokoh: 32
+- Bab 0 (Muqaddimah & Khutbah al-Kitab): 0 / 2 unit · bab.json ✓
 - Bab 1 (Hamdalah & Pembagian Hukum): 2 / 3 unit · bab.json ✓
 - Bab 2 (Sifat-Sifat Wajib bagi Allah): 1 / 19 unit · bab.json ✓
-- Bab 3 (Sifat Mustahil & Ja'iz bagi Allah): 0 / 10 unit
-- Bab 4 (Dalil-Dalil (Barahin) Ketuhanan): 0 / 9 unit
-- Bab 5 (Kenabian & Dalil-Dalilnya): 0 / 6 unit
-- Bab 6 (Kalimat Tauhid & Penutup): 0 / 27 unit
+- Bab 3 (Sifat Mustahil & Ja'iz bagi Allah): 0 / 10 unit · bab.json ✓
+- Bab 4 (Dalil-Dalil (Barahin) Ketuhanan): 0 / 9 unit · bab.json ✓
+- Bab 5 (Kenabian & Dalil-Dalilnya): 0 / 6 unit · bab.json ✓
+- Bab 6 (Kalimat Tauhid & Penutup): 0 / 27 unit · bab.json ✓
 
 Status per agen:
 - (belum ada)
@@ -37,10 +37,11 @@ Status per agen:
 - ***Hasyiyah ad-Dasuqi* menyatu di dalam Penjelasan (`ex`)**: menggunakan kotak kutipan Arab terverifikasi `<figure class="dalil">` (mengikuti pola *Ithaf* pada `udox14/ihya`), bukan seksi terpisah.
 - **Perangkat khas Ilmu Tauhid & Kalam**: `ik` (Inti Aqidah), `mf` (Istilah Kalam & Mantiq), `ex` (Penjelasan + `.hujjah` + `figure.dalil` Hasyiyah), `pp` (Peta Pendapat & Aliran Kalam), `sb` (Syubhat & Jawabannya), `kr` (Catatan Kritis & Takhrij), `nt` (Miskonsepsi), `uj` (Uji Paham Aqidah).
 - **Satu berkas HTML**: `dist/Ummul-Barahin.html` (total matan + syarah ±26.508 kata, nyaman dalam satu berkas).
-- **Tema**: Zamrud Teduh (*Teal-Emerald*) + Emas Hangat (terang, gelap, & ikut sistem).
+- **Tema**: Zamrud Teduh (*Teal-Emerald*) + Emas Hangat (terang, gelap, & ikut sistem), kotak berbingkai tipis `1px` seragam tanpa garis lis tebal berwarna di pinggir kotak.
 
 ## Acuan Emas
-- (belum ditetapkan — diisi setelah sampel kalibrasi disetujui Udox)
+- `syarah/001/p2a.json`, `syarah/001/p2b.json` (Pasal 2: pembagian hukum syar'i, 'adi, 'aqli + 2 kutipan Hasyiyah per bagian + `.hujjah` + `.tbl.pp` + `.syubhat` + SVG matriks 6 cabang + `.uji-q`).
+- `syarah/002/p10.json` (Pasal 10: Sifat Wahdaniyyah + pelengkapan matan OpenITI + 2 kutipan Hasyiyah + `.hujjah` + `.tbl.pp` + `.syubhat` + SVG radial 5 penafian + `.uji-q`).
 
 ## Catatan Sumber
 - **Halaman 31 `thahabi.txt`**: tidak memiliki garis pemisah `-----`; telah ditangani khusus di `sumber/parse.py` (baris 1 = Matan, baris 2+ = Hasyiyah ad-Dasuqi).
