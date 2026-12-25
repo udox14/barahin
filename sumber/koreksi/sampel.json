@@ -1,0 +1,65 @@
+[
+  {
+    "id": "p2a",
+    "bagian": "mt",
+    "salah": "ثلاثة اقسام",
+    "benar": "ثلاثة أقسام",
+    "alasan": "Penulisan hamzah qatha' pada kata أقسام sesuai kaidah ejaan baku dan selaras dengan teks syarah"
+  },
+  {
+    "id": "p2a",
+    "bagian": "mt",
+    "salah": "فالواجب مالا يتصور",
+    "benar": "فالواجب ما لا يتصور",
+    "alasan": "Pemisahan ما dan لا sesuai pembanding OpenITI JK_001240 serta selaras dengan kalimat berikutnya"
+  },
+  {
+    "id": "p2a",
+    "bagian": "sr",
+    "salah": "وعادي وعقلى.",
+    "benar": "وعادي وعقلي.",
+    "alasan": "Perbaikan ya' nisbah bertitik pada وعقلي agar selaras dengan شرعي وعادي"
+  },
+  {
+    "id": "p2a",
+    "bagian": "sr",
+    "salah": "على أسباب آخرى",
+    "benar": "على أسباب أخرى",
+    "alasan": "Salah cetak alif madda pada آخرى yang seharusnya hamzah qatha' أخرى"
+  },
+  {
+    "id": "p2a",
+    "bagian": "sr",
+    "salah": "ومحل استيفاء ما يتعلق",
+    "benar": "ومحل استيفاء ما يتعلق بمباحث الحكم الشرعي في الأصول.",
+    "alasan": "Melengkapi ujung kalimat yang terpotong di peralihan hlm. 37–38 sesuai cetakan asli al-Halabi hlm. 38 dan Hasyiyah ad-Dasuqi"
+  },
+  {
+    "id": "p2a",
+    "bagian": "sr",
+    "salah": "الحكم على النار أانها محرقة",
+    "benar": "الحكم على النار أنها محرقة",
+    "alasan": "Salah cetak huruf alif ganda أانها yang seharusnya أنها"
+  },
+  {
+    "id": "p2b",
+    "bagian": "sr",
+    "salah": "بيان ان الظلم",
+    "benar": "بيان أن الظلم",
+    "alasan": "Penulisan hamzah qatha' pada أن di subjudul cetakan Thahabi"
+  },
+  {
+    "id": "p2b",
+    "bagian": "sr",
+    "salah": "معانيها الى",
+    "benar": "معانيها إلى",
+    "alasan": "Penulisan hamzah qatha' pada huruf jar إلى sesuai ejaan baku"
+  },
+  {
+    "id": "p10",
+    "bagian": "mt",
+    "salah": "والوحدانية أي لا ثاني له في ذاته",
+    "benar": "والوحدانية أي لا ثاني له في ذاته ولا في صفاته ولا في أفعاله",
+    "alasan": "Ekor matan (ص) terpotong di edisi Thahabi; dilengkapi dari OpenITI JK_001240 dan Hasyiyah ad-Dasuqi hlm. 90"
+  }
+]

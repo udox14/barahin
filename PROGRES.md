@@ -2,12 +2,12 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-25 22:18 WIB · sumber: thahabi + pembanding openiti_
+_Diperbarui build.py, 2026-12-25 23:23 WIB · sumber: thahabi + pembanding openiti_
 
-- **Total: 0 / 76 unit** · buku.json: belum · tokoh: 0
+- **Total: 3 / 76 unit** · buku.json: ✓ · tokoh: 12
 - Bab 0 (Muqaddimah & Khutbah al-Kitab): 0 / 2 unit
-- Bab 1 (Hamdalah & Pembagian Hukum): 0 / 3 unit
-- Bab 2 (Sifat-Sifat Wajib bagi Allah): 0 / 19 unit
+- Bab 1 (Hamdalah & Pembagian Hukum): 2 / 3 unit · bab.json ✓
+- Bab 2 (Sifat-Sifat Wajib bagi Allah): 1 / 19 unit · bab.json ✓
 - Bab 3 (Sifat Mustahil & Ja'iz bagi Allah): 0 / 10 unit
 - Bab 4 (Dalil-Dalil (Barahin) Ketuhanan): 0 / 9 unit
 - Bab 5 (Kenabian & Dalil-Dalilnya): 0 / 6 unit
@@ -24,7 +24,12 @@ Status per agen:
   - Laporan beda matan otomatis dibuat: `sumber/banding-matan.txt` (60 baris perbedaan; kemiripan 94,73%, mencakup ~10 ekor matan `(ص)` yang disingkat di edisi Thahabi).
   - Parse selesai → `data.json` (Bab 0–6, **56 pasal, 76 unit bahasan, 1.441 kata matan + 25.067 kata syarah**) dan `sumber/hasyiyah.json` (237 hlm, 142.300 kata Hasyiyah ad-Dasuqi terpisah).
   - Perkakas lengkap siap pakai: `alat.py`, `ambil.py`, `cari.py`, `cek_mutu.py`, `gabung.py`, `build.py`, `audit.py`, `cek_svg.py`, `template.html` (tema Zamrud Teduh + Emas, lapisan terpisah Matan / Syarah / Pelengkap Hasyiyah), `style.css`, `fonts/`, `contoh-svg/`, `SVG.md`.
-- **Langkah berikutnya**: buat sampel kalibrasi (`PROMPT-SAMPEL.md`) untuk ditinjau Udox sebelum penulisan penuh.
+- **2026-12-25 — Sampel kalibrasi selesai, siap ditinjau Udox**:
+  - Bahan bersama versi sampel: `syarah/buku.json`, `syarah/001/bab.json`, `syarah/002/bab.json`, `syarah/tokoh.json` (12 tokoh kunci).
+  - Koreksi sumber & pelengkapan matan terpotong: `sumber/koreksi/sampel.json` (9 entri untuk `p2a`, `p2b`, `p10`).
+  - Pasal sampel: **`p2`** (`syarah/001/p2a.json`, `syarah/001/p2b.json`) dan **`p10`** (`syarah/002/p10.json`), lengkap dengan 2 SVG (`p2b` matriks 6 cabang hukum 'aqli dan `p10` radial 5 penafian Wahdaniyyah).
+  - Verifikasi lulus: seluruh `cek_mutu.py` (`buku`, `bab 1`, `bab 2`, `tokoh`, `p2a`, `p2b`, `p2`, `p10`) = `TOTAL ISSUES: 0`; `cek_svg.py jilid-1 --foto` = `TOTAL ISSUES: 0`; pemeriksaan visual Chromium desktop (1280×900, terang & gelap) dan HP (390×844, terang & gelap) pada `dist/Ummul-Barahin.html` bersih tanpa galat/overflow.
+- **Langkah berikutnya**: menunggu tinjauan dan persetujuan Udox atas sampel kalibrasi sebelum mengunci `PANDUAN.md` v1.0 dan melanjutkan penulisan penuh seluruh kitab.
 
 ## Keputusan Desain
 - **Matan + Syarah tampil lengkap dan terpisah**: Matan + terjemah selang-seling dulu, lalu Syarah Imam as-Sanusi + terjemah selang-seling.
