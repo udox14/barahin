@@ -2,7 +2,7 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-26 05:08 WIB · sumber: thahabi + pembanding openiti_
+_Diperbarui build.py, 2026-12-26 05:11 WIB · sumber: thahabi + pembanding openiti_
 
 - **Total: 76 / 76 unit** · buku.json: ✓ · tokoh: 75
 - Bab 0 (Muqaddimah & Khutbah al-Kitab): 2 / 2 unit · bab.json ✓
