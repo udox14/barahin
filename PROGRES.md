@@ -2,7 +2,7 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-25 23:23 WIB · sumber: thahabi + pembanding openiti_
+_Diperbarui build.py, 2026-12-25 23:55 WIB · sumber: thahabi + pembanding openiti_
 
 - **Total: 3 / 76 unit** · buku.json: ✓ · tokoh: 12
 - Bab 0 (Muqaddimah & Khutbah al-Kitab): 0 / 2 unit
@@ -24,16 +24,18 @@ Status per agen:
   - Laporan beda matan otomatis dibuat: `sumber/banding-matan.txt` (60 baris perbedaan; kemiripan 94,73%, mencakup ~10 ekor matan `(ص)` yang disingkat di edisi Thahabi).
   - Parse selesai → `data.json` (Bab 0–6, **56 pasal, 76 unit bahasan, 1.441 kata matan + 25.067 kata syarah**) dan `sumber/hasyiyah.json` (237 hlm, 142.300 kata Hasyiyah ad-Dasuqi terpisah).
   - Perkakas lengkap siap pakai: `alat.py`, `ambil.py`, `cari.py`, `cek_mutu.py`, `gabung.py`, `build.py`, `audit.py`, `cek_svg.py`, `template.html` (tema Zamrud Teduh + Emas, lapisan terpisah Matan / Syarah / Pelengkap Hasyiyah), `style.css`, `fonts/`, `contoh-svg/`, `SVG.md`.
-- **2026-12-25 — Sampel kalibrasi selesai, siap ditinjau Udox**:
-  - Bahan bersama versi sampel: `syarah/buku.json`, `syarah/001/bab.json`, `syarah/002/bab.json`, `syarah/tokoh.json` (12 tokoh kunci).
-  - Koreksi sumber & pelengkapan matan terpotong: `sumber/koreksi/sampel.json` (9 entri untuk `p2a`, `p2b`, `p10`).
-  - Pasal sampel: **`p2`** (`syarah/001/p2a.json`, `syarah/001/p2b.json`) dan **`p10`** (`syarah/002/p10.json`), lengkap dengan 2 SVG (`p2b` matriks 6 cabang hukum 'aqli dan `p10` radial 5 penafian Wahdaniyyah).
-  - Verifikasi lulus: seluruh `cek_mutu.py` (`buku`, `bab 1`, `bab 2`, `tokoh`, `p2a`, `p2b`, `p2`, `p10`) = `TOTAL ISSUES: 0`; `cek_svg.py jilid-1 --foto` = `TOTAL ISSUES: 0`; pemeriksaan visual Chromium desktop (1280×900, terang & gelap) dan HP (390×844, terang & gelap) pada `dist/Ummul-Barahin.html` bersih tanpa galat/overflow.
-- **Langkah berikutnya**: menunggu tinjauan dan persetujuan Udox atas sampel kalibrasi sebelum mengunci `PANDUAN.md` v1.0 dan melanjutkan penulisan penuh seluruh kitab.
+- **2026-12-25 — Sampel kalibrasi disesuaikan ke pendekatan Ilmu Tauhid / Kalam (siap ditinjau Udox)**:
+  - **Hasyiyah ad-Dasuqi menyatu di Penjelasan (`ex`)** (pola *Ithaf* pada `udox14/ihya`), dengan kotak kutipan Arab terverifikasi `<figure class="dalil">` (kecocokan ≥ 90% & halaman ±1 terhadap `sumber/hasyiyah.json` oleh `cek_mutu.py`) dan kotak alur dalil `<div class="hujjah">`.
+  - **Bagian tasawuf dihapus & diganti perangkat Ilmu Kalam**: `hs` (masuk `ex`), `cz` (*Cermin Zaman*) → `sb` (**Syubhat & Jawabannya**), `am` (*Pegangan Iman*) → `pp` (**Peta Pendapat & Aliran Kalam**, `.tbl.pp`), `mh` (*Muhasabah Iman*) → `uj` (**Uji Paham Aqidah**, `<details class="uji-q">` interaktif).
+  - Bahan bersama & panduan diperbarui (DRAF v0.2): `PANDUAN.md`, `AGENTS.md`, `SVG.md`, `README.md`, `PROMPT-SAMPEL.md`, `template.html`, `style.css`, `cek_mutu.py`, `ambil.py`, `syarah/buku.json`, `syarah/001/bab.json`, `syarah/002/bab.json`, `syarah/tokoh.json` (12 tokoh).
+  - Sampel diperbarui: `syarah/001/p2a.json`, `syarah/001/p2b.json`, `syarah/002/p10.json` (total 6 kutipan Arab terverifikasi dari *Hasyiyah ad-Dasuqi* hlm. 38, 40, 45, 51, 89, 92 + 2 SVG) dan koreksi `sumber/koreksi/sampel.json`.
+  - Verifikasi lulus: seluruh `cek_mutu.py` (`buku`, `bab 1`, `bab 2`, `tokoh`, `p2a`, `p2b`, `p2`, `p10`) = `TOTAL ISSUES: 0`; `cek_svg.py jilid-1 --foto` = `TOTAL ISSUES: 0`; uji Playwright desktop (1280×900, terang & gelap) dan HP (390×844, terang & gelap) bersih tanpa galat/overflow.
+- **Langkah berikutnya**: menunggu tinjauan dan persetujuan Udox atas sampel kalibrasi revisi ini sebelum mengunci `PANDUAN.md` v1.0 dan melanjutkan penulisan penuh seluruh kitab.
 
 ## Keputusan Desain
 - **Matan + Syarah tampil lengkap dan terpisah**: Matan + terjemah selang-seling dulu, lalu Syarah Imam as-Sanusi + terjemah selang-seling.
-- **Hasyiyah ad-Dasuqi** menjadi **pelengkap penjelasan** (`hs`), bukan ditampilkan mentah seluruhnya.
+- ***Hasyiyah ad-Dasuqi* menyatu di dalam Penjelasan (`ex`)**: menggunakan kotak kutipan Arab terverifikasi `<figure class="dalil">` (mengikuti pola *Ithaf* pada `udox14/ihya`), bukan seksi terpisah.
+- **Perangkat khas Ilmu Tauhid & Kalam**: `ik` (Inti Aqidah), `mf` (Istilah Kalam & Mantiq), `ex` (Penjelasan + `.hujjah` + `figure.dalil` Hasyiyah), `pp` (Peta Pendapat & Aliran Kalam), `sb` (Syubhat & Jawabannya), `kr` (Catatan Kritis & Takhrij), `nt` (Miskonsepsi), `uj` (Uji Paham Aqidah).
 - **Satu berkas HTML**: `dist/Ummul-Barahin.html` (total matan + syarah ±26.508 kata, nyaman dalam satu berkas).
 - **Tema**: Zamrud Teduh (*Teal-Emerald*) + Emas Hangat (terang, gelap, & ikut sistem).
 

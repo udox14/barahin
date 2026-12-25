@@ -8,7 +8,7 @@ Kerjakan **sampel kalibrasi** Syarah *Ummul Barahin* di repo `udox14/barahin` (b
 3. **Pasal sampel** (rekomendasi):
    - **`p2`** (*Hukum 'Aqli & pembagian hukum* — `p2a` dan `p2b`), karena memuat **Matan + Syarah panjang** yang dipecah 2 bagian dan **Hasyiyah ad-Dasuqi** yang sangat kaya definisi & sanggahan.
    - **`p10`** (*Sifat Wahdaniyyah*), pendek namun padat (pembahasan *kamm muttashil/munfashil* di Hasyiyah).
-   - Cek Hasyiyah tiap pasal dengan `python3 ambil.py --hs p2` / `python3 ambil.py --hs p10`.
+   - Cek Hasyiyah tiap pasal dengan `python3 ambil.py --hs p2` / `python3 ambil.py --hs p10`, lalu integrasikan ke dalam `ex` beserta kotak kutipan terverifikasi `<figure class="dalil">`.
    - Wajib: `python3 cek_mutu.py <id>` = 0 untuk setiap unit, dan `python3 cek_mutu.py p2` / `p10` = 0.
-4. `python3 build.py` → buka `dist/Ummul-Barahin.html`, periksa pengantar, Bab 1–2, `p2a`, `p2b`, `p10` pada mode terang & gelap serta layar HP. Pastikan Matan & Terjemah selang-seling tampil di atas, Syarah & Terjemah selang-seling di bawahnya, dan Pelengkap Hasyiyah ad-Dasuqi rapi.
+4. `python3 build.py` → buka `dist/Ummul-Barahin.html`, periksa pengantar, Bab 1–2, `p2a`, `p2b`, `p10` pada mode terang & gelap serta layar HP. Pastikan Matan & Terjemah selang-seling tampil di atas, Syarah & Terjemah selang-seling di bawahnya, nukilan Hasyiyah ad-Dasuqi (`figure.dalil`) menyatu rapi di Penjelasan, serta Peta Aliran, Syubhat & Jawabannya, dan Uji Paham Aqidah tampil bersih.
 5. Perbarui `PROGRES.md` (posisi: **sampel siap ditinjau Udox**), commit & push. Jangan mengunci `PANDUAN.md` sebelum disetujui Udox.

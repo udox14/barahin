@@ -79,7 +79,7 @@ def tampil_unit(uid, saran=True):
     if u.get('bagn'):
         print('Bagian pasal ini: ' + ' · '.join(x['id'] for x in p['u'])
               + ('  (bagian pertama: wajib ik bila bukan muqaddimah)' if u['bag'] == 1 else '')
-              + ('  (bagian terakhir: wajib nt & mh)' if u['bag'] == u['bagn'] else ''))
+              + ('  (bagian terakhir: wajib nt & uj)' if u['bag'] == u['bagn'] else ''))
     if u['mt']:
         print('\n--- MATAN (ص) — untuk field mt ---')
         print(u['mt'].replace('\n', '\n\n'))
@@ -93,7 +93,7 @@ def tampil_unit(uid, saran=True):
         print('\n  [Saran potongan sr]')
         for i, x in enumerate(potongan(u['sr'], 40), 1):
             print(f'  [{i}] {x}')
-    print(f'\n(Pelengkap Hasyiyah ad-Dasuqi hlm {u["pg"]}: python3 ambil.py --hs {uid})')
+    print(f'\n(Bahan Hasyiyah ad-Dasuqi untuk diintegrasikan di ex, hlm {u["pg"]}: python3 ambil.py --hs {uid})')
 
 
 def tampil_pasal(pn):

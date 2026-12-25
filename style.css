@@ -667,7 +667,7 @@ body.hide-sn .matan .sn{display:none}
 .matan p.fq{border-right:3px solid var(--gold);padding-right:14px}
 /* Catatan Kritis */
 .p-kr .prose{border-left:3px solid var(--gold);padding-left:16px}
-.p-kr .part-h::after{content:" · derajat, Israiliyat & pelurusan";font-weight:500;color:var(--ink-3);font-size:.82em}
+.p-kr .part-h::after{content:" · derajat hadits, nisbah & catatan kritis";font-weight:500;color:var(--ink-3);font-size:.82em}
 
 .p-st .part-h::after{content:" · derajat & takhrij riwayat";font-weight:500;color:var(--ink-3);font-size:.82em}
 
@@ -767,7 +767,7 @@ dl.ist{margin:0}
 dl.ist dt{font-family:var(--f-ui);font-weight:700;color:var(--accent);margin-top:.9em}
 dl.ist dd{margin:.2em 0 0 0}
 .tk-kt{margin:12px 0 0;padding:10px 14px;background:var(--gold-soft);border-radius:10px;font-style:italic}
-.hide-ik .p-ik,.hide-mf .p-mf,.hide-ex .p-ex,.hide-cz .p-cz,.hide-am .p-am,.hide-kr .p-kr,.hide-nt .p-nt,.hide-mh .p-mh{display:none}
+.hide-ik .p-ik,.hide-mf .p-mf,.hide-ex .p-ex,.hide-pp .p-pp,.hide-sb .p-sb,.hide-kr .p-kr,.hide-nt .p-nt,.hide-uj .p-uj{display:none}
 @media (max-width:600px){
   .pair-ar.matan{padding:14px 16px 12px}
   .pair-tr{padding:12px 16px 14px}
@@ -779,19 +779,15 @@ dl.ist dd{margin:.2em 0 0 0}
 /* ================= tambahan khusus Ummul Barahin ================= */
 .p-mt .part-h{color:var(--gold)}
 .p-sr .part-h{color:var(--accent)}
-.p-hs .part-h{color:var(--q)}
 .pairs-mt .pair{border-color:color-mix(in srgb,var(--gold) 42%,var(--line));border-right:4px solid var(--gold)}
 .pairs-mt .pair-ar.matan p{font-size:calc(1.95rem * var(--scale));font-weight:700;line-height:2.2}
 .pairs-mt .pair-tr{background:color-mix(in srgb,var(--gold-soft) 42%,var(--surface))}
 .pairs-sr .pair{border-color:color-mix(in srgb,var(--accent) 28%,var(--line));border-right:4px solid var(--accent)}
 .pairs-sr .pair-ar.matan p{font-size:calc(1.78rem * var(--scale));line-height:2.1}
-.hs-box{border-left:4px solid var(--q);background:color-mix(in srgb,var(--q) 6%,var(--surface));border-radius:0 12px 12px 0;padding:16px 20px;border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
-.hs-box p:last-child{margin-bottom:0}
-.hs-tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-ui);font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--q);margin-bottom:8px}
-.hs-box .ar-inline,.prose .ai{font-family:var(--f-ar);font-size:1.25em;direction:rtl;unicode-bidi:isolate}
+.prose .ai{font-family:var(--f-ar);font-size:1.25em;direction:rtl;unicode-bidi:isolate}
 .modes{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .modes-label{font-family:var(--f-ui);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);width:100%;margin-bottom:-2px}
-body.hide-mt .p-mt,body.hide-sr .p-sr,body.hide-hs .p-hs,body.hide-ik .p-ik,body.hide-mf .p-mf,body.hide-ex .p-ex,body.hide-cz .p-cz,body.hide-am .p-am,body.hide-kr .p-kr,body.hide-nt .p-nt,body.hide-mh .p-mh{display:none}
+body.hide-mt .p-mt,body.hide-sr .p-sr,body.hide-ik .p-ik,body.hide-mf .p-mf,body.hide-ex .p-ex,body.hide-pp .p-pp,body.hide-sb .p-sb,body.hide-kr .p-kr,body.hide-nt .p-nt,body.hide-uj .p-uj{display:none}
 body.hide-ar .pair-ar,body.hide-tr .pair-tr{display:none}
 body.hide-ar.hide-tr .p-mt,body.hide-ar.hide-tr .p-sr{display:none}
 body.hide-tr .pairs-mt .pair-ar.matan,body.hide-tr .pairs-sr .pair-ar.matan{padding:16px 20px}
@@ -799,9 +795,37 @@ body.hide-ar .pairs-mt .pair-tr,body.hide-ar .pairs-sr .pair-tr{padding:12px 18p
 .badge-layer{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-ui);font-size:11px;font-weight:700;letter-spacing:.05em;padding:2px 8px;border-radius:999px;margin-left:6px;vertical-align:middle}
 .badge-mt{background:var(--gold-soft);color:var(--gold)}
 .badge-sr{background:var(--accent-soft);color:var(--accent)}
-.badge-hs{background:color-mix(in srgb,var(--q) 15%,var(--surface));color:var(--q)}
 .ay-tr{display:block;font-family:var(--f-body);font-size:.88rem;line-height:1.6;color:var(--ink-2);font-style:italic;margin-top:8px;direction:ltr;text-align:left}
 .ay-tr cite{display:inline;font-style:normal;font-family:var(--f-ui);font-size:12px;color:var(--ink-3);margin-left:6px}
 .ayb{background:var(--surface-2);border-radius:10px;padding:14px 18px;font-family:"Amiri Quran","Scheherazade New",var(--f-ar);font-size:calc(1.5rem * var(--scale));line-height:2.2;text-align:right;direction:rtl;margin:1em 0}
 .ay{font-family:"Amiri Quran","Scheherazade New",var(--f-ar);color:var(--accent);cursor:pointer;unicode-bidi:isolate}
 .ay:hover{text-decoration:underline;text-decoration-style:dotted}
+/* nukilan Hasyiyah ad-Dasuqi di dalam Penjelasan */
+figure.dalil{border-left:3.5px solid var(--q);background:color-mix(in srgb,var(--q) 6%,var(--surface));border-top:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0 12px 12px 0;padding:15px 18px;margin:1.25em 0}
+figure.dalil .dq{font-family:var(--f-ar);font-size:calc(1.48rem * var(--scale));line-height:2.05;direction:rtl;text-align:right;color:var(--ink);margin:0 0 8px}
+figure.dalil figcaption{font-size:.95em;line-height:1.65;color:var(--ink-2);font-style:normal}
+figure.dalil cite{display:block;font-style:normal;font-family:var(--f-ui);font-size:12px;font-weight:600;color:var(--q);margin-top:6px}
+/* Syubhat & Jawabannya (tradisi in qila... ujiba...) */
+.syubhat{margin:0 0 14px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
+.syubhat:last-child{margin-bottom:0}
+.syubhat .sy-q::before,.syubhat .sy-a::before{content:none;display:none}
+.syubhat .sy-q{padding:13px 16px;margin:0;background:color-mix(in srgb,var(--q) 7%,var(--surface));border-bottom:1px dashed var(--line)}
+.syubhat .sy-a{padding:13px 16px;margin:0;background:var(--surface)}
+.sy-tag{display:inline-block;font-family:var(--f-ui);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:5px}
+.syubhat .sy-q .sy-tag{color:var(--q)}
+.syubhat .sy-a .sy-tag{color:var(--accent)}
+.syubhat .sy-q p,.syubhat .sy-a p{margin:0 0 .5em;line-height:1.65}
+.syubhat .sy-q p:last-child,.syubhat .sy-a p:last-child{margin-bottom:0}
+/* Uji Paham Aqidah */
+.uji{display:grid;gap:10px}
+details.uji-q{border:1px solid var(--line);border-radius:11px;background:var(--surface);overflow:hidden}
+details.uji-q[open]{border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+details.uji-q>summary{display:block;position:relative;list-style:none;cursor:pointer;padding:12px 114px 12px 16px;font-family:var(--f-ui);font-weight:600;font-size:.95em;line-height:1.55;color:var(--ink)}
+details.uji-q>summary::-webkit-details-marker{display:none}
+details.uji-q>summary::after{content:"Lihat jawaban";position:absolute;right:12px;top:12px;font-size:11.5px;font-weight:600;color:var(--accent);background:var(--accent-soft);padding:2px 9px;border-radius:999px;white-space:nowrap}
+details.uji-q[open]>summary::after{content:"Sembunyikan";color:var(--ink-3);background:var(--surface-2)}
+details.uji-q>.uji-a{padding:12px 16px 14px;border-top:1px dashed var(--line);background:color-mix(in srgb,var(--accent-soft) 35%,var(--surface))}
+details.uji-q>.uji-a p{margin:0 0 .5em;line-height:1.65}
+details.uji-q>.uji-a p:last-child{margin-bottom:0}
+.uji-n{font-family:var(--f-ui);font-size:12.5px;color:var(--ink-3);margin:10px 0 0}
+

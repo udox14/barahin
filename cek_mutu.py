@@ -12,7 +12,7 @@ agen penulis setiap selesai satu unit.
   python3 cek_mutu.py --jilid 1       -> seluruh Jilid 1 lengkap
   python3 cek_mutu.py --semua         -> seluruh kitab lengkap
 """
-import difflib, glob, html.parser, json, os, re, sys
+import collections, difflib, glob, html.parser, json, os, re, sys
 import alat
 
 # ------------------------------------------------------------------ ambang (hanya diubah atas izin Udox)
@@ -24,20 +24,22 @@ def AMBANG(L):
         mf=clamp(L / 450, 3, 8), mf_max=16,
         ik=320,
         ex=clamp(1.0 * L, 700, 4200), h4=2 + (L > 2200) + (L > 3400),
-        hs=250,             # Pelengkap Hasyiyah ad-Dasuqi minimal 250 huruf (bukan muqaddimah)
-        cz=clamp(0.28 * L, 280, 1200),
-        am=260,
-        kr_hadits=250, kr_rawan=220,
-        mh=3,
-        harakat=0.58,       # rasio harakat per huruf pada mt[].ar dan sr[].ar
-        tr=0.95,            # panjang terjemah >= 0,95 × panjang teks Arab tanpa harakat
-        pt_maks=75,         # kata Arab maksimal per potongan
+        sb=clamp(0.26 * L, 280, 1100),  # Syubhat & Jawabannya
+        pp_rawan=220,                   # Peta Pendapat & Aliran Kalam bila ada tema khilaf/aliran
+        kr_hadits=250,                  # Catatan Kritis & Takhrij bila ada hadits
+        uj=3,                           # Uji Paham Aqidah minimal 3 soal <details class="uji-q">
+        harakat=0.58,                   # rasio harakat per huruf pada mt[].ar dan sr[].ar
+        tr=0.95,                        # panjang terjemah >= 0,95 × panjang teks Arab tanpa harakat
+        pt_maks=75,                     # kata Arab maksimal per potongan
     )
+
+def Q_HASYIYAH(hs_len):
+    return 0 if hs_len < 1500 else (1 if hs_len < 15000 else 2)
 
 SVG_PER_PASAL = 1
 
 HADITS = re.compile(r'الحديث|في الخبر|فى الخبر|قال رسول الله|قال النبي|قال النبى|أن رسول الله|أن النبي|أن النبى|عن النبي|عن النبى|عن رسول الله|عليه الصلاة والسلام:?\s*"|صلى الله عليه وسلم:?\s*"|ﷺ')
-RAWAN = re.compile(r'كرامة|كرامات|الكشف|مكاشف|المعتزلة|المجسمة|الفلاسفة|الطبائعية|الدهرية|التسلسل|الدور|خلق القرآن|الكلام النفسي|الرؤية|الكسب|الإحراق|النار|الجنة|النار')
+RAWAN = re.compile(r'كرامة|كرامات|الكشف|مكاشف|المعتزلة|المجسمة|الفلاسفة|الطبائعية|الدهرية|التسلسل|الدور|خلق القرآن|الكلام النفسي|الرؤية|الكسب|الإحراق|النار|الجنة|أفعال العباد|الوحدانية|الكم المتصل|الكم المنفصل')
 DERAJAT_KATA = re.compile(r"shahih|hasan|dha'if|lemah|palsu|maudhu'|tidak ditemukan|tidak berasal|tanpa asal|tidak ada asalnya|munkar|mauquf|mursal", re.I)
 
 JARGON_BARAT = re.compile(
@@ -67,11 +69,83 @@ SV_KUAT = {'sv-acc-f', 'sv-gold-f', 'sv-q-f', 'sv-bad-f', 'sv-acc-2', 'sv-gold-2
            'sv-ln-acc', 'sv-ln-gold', 'sv-ln-q', 'sv-ln-bad'}
 VOID_TAGS = {'br', 'hr', 'img', 'input', 'meta', 'link', 'path', 'circle', 'ellipse', 'rect', 'line', 'polygon', 'polyline', 'col', 'source', 'stop', 'use'}
 
-UNIT_FIELDS = {'id', 'title', 'mt', 'sr', 'ik', 'mf', 'mfn', 'ex', 'hs', 'cz', 'am', 'kr', 'nt', 'mh', 'catatan'}
-PROSA = ('ik', 'mf', 'ex', 'hs', 'cz', 'am', 'kr', 'nt', 'mh')
+UNIT_FIELDS = {'id', 'title', 'mt', 'sr', 'ik', 'mf', 'mfn', 'ex', 'pp', 'sb', 'kr', 'nt', 'uj', 'catatan'}
+PROSA = ('ik', 'mf', 'ex', 'pp', 'sb', 'kr', 'nt', 'uj')
 BAB_FIELDS = {'bn', 'id', 'intro', 'ks', 'catatan'}
 BUKU_FIELDS = {'pengantar', 'biografi', 'metode', 'istilah', 'peta', 'catatan'}
 BUKU_MIN = {'pengantar': 900, 'biografi': 1500, 'metode': 1200, 'istilah': 1200, 'peta': 400}
+
+# ------------------------------------------------------------------ verifikasi kutipan Hasyiyah ad-Dasuqi
+_HS_IDX = None
+def _hs_index():
+    global _HS_IDX
+    if _HS_IDX is None:
+        W, PG = [], []
+        H = alat.hasyiyah()
+        for pg in sorted(H, key=lambda x: int(x)):
+            for w in alat.words(H[pg]):
+                W.append(w); PG.append(int(pg))
+        G = collections.defaultdict(list)
+        for i in range(len(W) - 3):
+            G[tuple(W[i:i + 4])].append(i)
+        _HS_IDX = (W, PG, G)
+    return _HS_IDX
+
+def find_hs_quote(q):
+    W, PG, G = _hs_index()
+    qw = alat.words(q)
+    if len(qw) < 4:
+        return 0.0, []
+    best = (0.0, None)
+    seen = set()
+    for off in range(0, len(qw) - 3):
+        for p in G.get(tuple(qw[off:off + 4]), [])[:400]:
+            s = max(0, p - off)
+            if s in seen:
+                continue
+            seen.add(s)
+            win = W[s:s + len(qw) + 4]
+            sm = difflib.SequenceMatcher(None, qw, win, autojunk=False)
+            r = sum(b.size for b in sm.get_matching_blocks()) / len(qw)
+            if r > best[0]:
+                best = (r, s)
+            if r >= 0.99:
+                break
+    if best[1] is None:
+        return 0.0, []
+    s = best[1]
+    pages = sorted(set(PG[s:min(len(PG), s + len(qw) + 2)]))
+    return best[0], pages
+
+def check_hs_quotes(S, u, issues, uid, muq):
+    nq = 0
+    for fk in PROSA:
+        h = S.get(fk, '')
+        if not h or 'class="dalil"' not in h:
+            continue
+        for m in re.finditer(r'<figure class="dalil"><p class="dq" lang="ar">(.*?)</p><figcaption>(.*?)</figcaption><cite>(.*?)</cite></figure>', h, re.S):
+            nq += 1
+            q, cap, cite = m.group(1), m.group(2), m.group(3)
+            if not re.search(r'Dasuqi|Hasyiyah', cite, re.I):
+                issues.append(f'{uid}.{fk} [KUTIPAN] <figure class="dalil"> hanya untuk nukilan Hasyiyah ad-Dasuqi (cite={cite})')
+                continue
+            if alat.text_len(cap) < 25:
+                issues.append(f'{uid}.{fk} [KUTIPAN] <figcaption> terjemah kutipan terlalu pendek')
+            r, pages = find_hs_quote(q)
+            if r < 0.90:
+                issues.append(f'{uid}.{fk} [KUTIPAN] tidak cocok dengan sumber/hasyiyah.json (rasio {r:.2f}): {re.sub(r"\s+", " ", q)[:60]}')
+            else:
+                cnums = [int(x) for x in re.findall(r'\d+', cite)]
+                if not cnums or not any(abs(p - c) <= 1 for p in pages for c in cnums):
+                    issues.append(f'{uid}.{fk} [KUTIPAN] halaman cite="{cite}" tidak cocok, ditemukan di hlm. {pages[:3]}')
+        # pastikan tidak ada <figure class="dalil"> berformat rusak
+        if h.count('<figure class="dalil">') != len(re.findall(r'<figure class="dalil"><p class="dq" lang="ar">.*?</p><figcaption>.*?</figcaption><cite>.*?</cite></figure>', h, re.S)):
+            issues.append(f'{uid}.{fk} [KUTIPAN] format wajib <figure class="dalil"><p class="dq" lang="ar">…</p><figcaption>…</figcaption><cite>Hasyiyah ad-Dasuqi, hlm. NN</cite></figure>')
+    if not muq:
+        hs_len = sum(len(t) for _, t in alat.hasyiyah_untuk_unit(u))
+        need_q = Q_HASYIYAH(hs_len)
+        if nq < need_q:
+            issues.append(f'{uid}.ex [HASYIYAH] butuh minimal {need_q} kutipan <figure class="dalil"> dari Hasyiyah ad-Dasuqi (dapat {nq})')
 
 
 class TagChecker(html.parser.HTMLParser):
@@ -350,45 +424,44 @@ def check_unit(uid, T):
         issues.append(f'{uid}.ik: Inti Pasal hanya di bagian pertama')
 
     ex = S.get('ex', '')
-    if alat.text_len(ex) < A['ex']:
-        issues.append(f'{uid}.ex: minimal {A["ex"]} huruf (dapat {alat.text_len(ex)})')
+    ex_prose = re.sub(r'<svg\b.*?</svg>', '', ex, flags=re.S)
+    if alat.text_len(ex_prose) < A['ex']:
+        issues.append(f'{uid}.ex: minimal {A["ex"]} huruf di luar SVG (dapat {alat.text_len(ex_prose)})')
     if len(re.findall(r'<h4>\s*\d+\.', ex)) < A['h4']:
         issues.append(f'{uid}.ex: minimal {A["h4"]} subjudul <h4>N. …</h4>')
-
-    # Pelengkap Hasyiyah ad-Dasuqi
-    if not muq and alat.text_len(S.get('hs', '')) < A['hs']:
-        issues.append(f'{uid}.hs: Pelengkap Hasyiyah ad-Dasuqi minimal {A["hs"]} huruf (dapat {alat.text_len(S.get("hs", ""))})')
-
-    if not muq:
-        if alat.text_len(S.get('cz', '')) < A['cz']:
-            issues.append(f'{uid}.cz: Cermin Zaman minimal {A["cz"]} huruf (dapat {alat.text_len(S.get("cz", ""))})')
-        am = S.get('am', '')
-        if alat.text_len(am) < A['am']:
-            issues.append(f'{uid}.am: Pegangan Iman / Amalan minimal {A["am"]} huruf (dapat {alat.text_len(am)})')
-        if am and not re.search(r'class="(?:langkah|kasus|cards)"', am):
-            issues.append(f'{uid}.am: wajib memuat <ol class="langkah">, .kasus, atau .cards')
+    check_hs_quotes(S, u, issues, uid, muq)
 
     asli = alat.tanpa_harakat((u.get('mt') or '') + ' ' + (u.get('sr') or ''))
+    pp = S.get('pp', '')
+    if not muq:
+        if RAWAN.search(asli) and alat.text_len(pp) < A['pp_rawan']:
+            issues.append(f'{uid}.pp: teks memuat tema khilaf/aliran kalam → Peta Pendapat & Aliran minimal {A["pp_rawan"]} huruf')
+        if pp and not re.search(r'class="(?:tbl|cards)\b', pp):
+            issues.append(f'{uid}.pp: wajib memuat tabel <div class="tbl pp"> atau .cards')
+        sb = S.get('sb', '')
+        if alat.text_len(sb) < A['sb']:
+            issues.append(f'{uid}.sb: Syubhat & Jawabannya minimal {A["sb"]} huruf (dapat {alat.text_len(sb)})')
+        if sb and 'class="syubhat"' not in sb:
+            issues.append(f'{uid}.sb: wajib memuat blok <div class="syubhat"> (.sy-q dan .sy-a)')
+
     kr = S.get('kr', '')
     if HADITS.search(asli) and re.search(r'الحديث|الخبر|قال رسول|قال النبي|صلى الله عليه وسلم|ﷺ', asli):
         if alat.text_len(kr) < A['kr_hadits']:
             issues.append(f'{uid}.kr: teks memuat hadits → Catatan Kritis ≥ {A["kr_hadits"]} huruf tentang derajatnya')
         elif not DERAJAT_KATA.search(re.sub(r'<[^>]+>', ' ', kr)):
             issues.append(f'{uid}.kr: sebutkan derajat hadits yang dikutip (shahih/hasan/dha\'if/palsu/tidak ditemukan …)')
-    elif RAWAN.search(asli) and alat.text_len(kr) < A['kr_rawan'] and not muq:
-        issues.append(f'{uid}.kr: teks memuat istilah/tema kalam penting → Catatan Kritis ≥ {A["kr_rawan"]} huruf')
 
-    nt, mh = S.get('nt', ''), S.get('mh', '')
+    nt, uj = S.get('nt', ''), S.get('uj', '')
     if not muq and terakhir:
         if not nt:
             issues.append(f'{uid}.nt: bagian terakhir pasal wajib Miskonsepsi')
-        n_li = len(re.findall(r'<li\b', mh))
-        if '<ul class="mhs">' not in mh or n_li < A['mh']:
-            issues.append(f'{uid}.mh: bagian terakhir pasal wajib Muhasabah <ul class="mhs"> ≥ {A["mh"]} butir (dapat {n_li})')
+        n_q = len(re.findall(r'<details\s+class="uji-q"', uj))
+        if 'class="uji"' not in uj or n_q < A['uj']:
+            issues.append(f'{uid}.uj: bagian terakhir pasal wajib Uji Paham <div class="uji"> ≥ {A["uj"]} <details class="uji-q"> (dapat {n_q})')
     if nt and ('class="nb nb-k"' not in nt or 'class="kr"' not in nt):
         issues.append(f'{uid}.nt: format <section class="nb nb-k"> berisi .kr (Keliru / Yang benar)')
-    if mh and not terakhir:
-        issues.append(f'{uid}.mh: Muhasabah hanya di bagian terakhir pasal')
+    if uj and not terakhir:
+        issues.append(f'{uid}.uj: Uji Paham Aqidah hanya di bagian terakhir pasal')
     return issues, svg_count(S)
 
 
@@ -407,7 +480,7 @@ def check_pasal(pn, T, lengkap=True):
                 S = json.load(open(alat.berkas(u['id']), encoding='utf-8'))
             except Exception:
                 continue
-            for fk in ('ex', 'hs', 'cz', 'am', 'kr'):
+            for fk in ('ex', 'pp', 'sb', 'kr'):
                 for pm in re.findall(r'<p>(.*?)</p>', S.get(fk, ''), re.S):
                     sig = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', pm)).strip().lower()
                     if len(sig) >= 140:

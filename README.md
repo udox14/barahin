@@ -1,8 +1,8 @@
 # Ummul Barahin — Maktabah
 
-Buku digital *Ummul Barahin* (*al-'Aqidah as-Sanusiyyah ash-Shughra*) dan *Syarah*-nya karya al-Imam Abu 'Abdillah Muhammad bin Yusuf as-Sanusi al-Hasani (w. 895 H), dilengkapi intisari *Hasyiyah ad-Dasuqi* karya Syaikh Muhammad bin Ahmad bin 'Arafah ad-Dasuqi (w. 1230 H) sebagai pelengkap penjelasan.
+Buku digital *Ummul Barahin* (*al-'Aqidah as-Sanusiyyah ash-Shughra*) dan *Syarah*-nya karya al-Imam Abu 'Abdillah Muhammad bin Yusuf as-Sanusi al-Hasani (w. 895 H), memadukan nukilan terverifikasi dari *Hasyiyah ad-Dasuqi* karya Syaikh Muhammad bin Ahmad bin 'Arafah ad-Dasuqi (w. 1230 H) di dalam penjelasan.
 
-- **Format bacaan**: Matan & terjemah tampil selang-seling, diikuti Syarah Imam as-Sanusi & terjemah selang-seling, kemudian kosakata, penjelasan, **pelengkap Hasyiyah ad-Dasuqi**, cermin zaman, pegangan iman, catatan kritis, miskonsepsi, dan muhasabah iman.
+- **Format bacaan (khas Ilmu Tauhid & Kalam)**: Inti Aqidah, Matan & terjemah selang-seling, Syarah Imam as-Sanusi & terjemah selang-seling, Istilah Kalam & Mantiq, Penjelasan (memuat kotak *Hujjah* & kutipan terverifikasi *Hasyiyah ad-Dasuqi*), Peta Pendapat & Aliran Kalam, Syubhat & Jawabannya, Catatan Kritis & Takhrij, Miskonsepsi & Pelurusannya, serta Uji Paham Aqidah.
 - **Tema pembaca**: Zamrud Teduh (*Teal-Emerald*) + Emas Hangat (terang, gelap, & ikut sistem)
 - **Keluaran**: `dist/Ummul-Barahin.html` (satu berkas utuh: Muqaddimah + Bab 1–6 · 56 pasal · 76 unit bahasan)
 - **Panduan kerja**: [AGENTS.md](AGENTS.md), [PANDUAN.md](PANDUAN.md), [PROGRES.md](PROGRES.md), [SVG.md](SVG.md)

@@ -25,7 +25,7 @@
       </button>
     </div>
     <p class="brand-lat">Ummul Barahin</p>
-    <p class="brand-sub">Imam as-Sanusi · Matan, Syarah &amp; pelengkap Hasyiyah ad-Dasuqi</p>
+    <p class="brand-sub">Imam as-Sanusi · Matan, Syarah &amp; nukilan Hasyiyah ad-Dasuqi</p>
     <div class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
       <input id="q" type="search" placeholder="Cari nomor pasal, kata Arab, atau tema..." aria-label="Cari di seluruh kitab" autocomplete="off">
@@ -148,16 +148,16 @@ window.addEventListener('storage',e=>{if(e.key===SK+'cs')applyTheme(e.newValue);
 // ---------- mode & filter ----------
 const FILTERS=[
   ['mt','Matan'],['sr','Syarah'],['ar','Teks Arab'],['tr','Terjemah'],
-  ['ik','Inti'],['mf','Kosakata'],['ex','Penjelasan'],['hs','Hasyiyah'],
-  ['cz','Cermin Zaman'],['am','Pegangan Iman'],['kr','Catatan Kritis'],
-  ['nt','Miskonsepsi'],['mh','Muhasabah']
+  ['ik','Inti Aqidah'],['mf','Istilah'],['ex','Penjelasan'],
+  ['pp','Peta Aliran'],['sb','Syubhat & Jawab'],['kr','Catatan Kritis'],
+  ['nt','Miskonsepsi'],['uj','Uji Paham']
 ];
 const ALLF=FILTERS.map(f=>f[0]);
 const MODES=[
   ['lengkap','Lengkap',ALLF],
   ['mttr','Matan & Terjemah',['mt','ar','tr']],
   ['mtsr','Matan + Syarah',['mt','sr','ar','tr']],
-  ['inti','Inti & Hasyiyah',['mt','tr','ik','ex','hs','cz','am','mh']]
+  ['kalam','Bedah Kalam',['mt','tr','ik','ex','pp','sb','nt','uj']]
 ];
 let active=new Set(JSON.parse(store.get(SK+'flt')||'null')||ALLF);
 const fltEl=$('filters'),modEl=$('modes');
@@ -241,17 +241,16 @@ function render(i,push){
     }
     const ey=b.bn?`Bab ${b.bn} · Pasal ${p.pn}`:'Muqaddimah & Khutbah al-Kitab';
     h=`<article class="page"><p class="eyebrow">${ey}</p><p class="ttl-ar" lang="ar">${esc(p.ar)}</p><h1 class="ttl">${esc(u.title||LBL(u))}</h1>`+meta+bag+
-      (u.ik?part('p-ik','Inti Pasal',`<div class="prose ik">${u.ik}</div>`):'')+
+      (u.ik?part('p-ik','Inti Aqidah',`<div class="prose ik">${u.ik}</div>`):'')+
       (mtHtml?part('p-mt','Matan Ummul Barahin &amp; Terjemah <span class="badge-layer badge-mt">مَتْنٌ</span>',mtHtml):'')+
       (srHtml?part('p-sr','Syarah Imam as-Sanusi &amp; Terjemah <span class="badge-layer badge-sr">شَرْحٌ</span>',srHtml):'')+
-      (u.mf?part('p-mf','Kosakata &amp; Istilah',`<details class="mfd"><summary><span>Kosakata penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'')+
+      (u.mf?part('p-mf','Istilah Kalam &amp; Mantiq',`<details class="mfd"><summary><span>Istilah penting</span><small>${u.mfn||''} lafaz</small></summary><div class="tbl mft">${u.mf}</div></details>`):'')+
       pr('p-ex','Penjelasan',u.ex)+
-      (u.hs?part('p-hs','Pelengkap Hasyiyah ad-Dasuqi <span class="badge-layer badge-hs">حَاشِيَةٌ</span>',`<div class="prose hs-box"><span class="hs-tag">Intisari Hasyiyah Muhammad bin Ahmad ad-Dasuqi (w. 1230 H)</span>${u.hs}</div>`):'')+
-      pr('p-cz','Cermin Zaman',u.cz,'cz')+
-      pr('p-am','Pegangan Iman &amp; Penerapan',u.am)+
-      pr('p-kr','Catatan Kritis',u.kr)+
+      pr('p-pp','Peta Pendapat &amp; Aliran Kalam',u.pp)+
+      pr('p-sb','Syubhat &amp; Jawabannya',u.sb)+
+      pr('p-kr','Catatan Kritis &amp; Takhrij',u.kr)+
       (u.nt?part('p-nt','Miskonsepsi &amp; Pelurusannya',`<div class="notes prose">${u.nt}</div>`):'')+
-      (u.mh?part('p-mh','Muhasabah Iman',`<div class="prose">${u.mh}<p class="mhs-n" id="mhsN"></p></div>`):'')+
+      (u.uj?part('p-uj','Uji Paham Aqidah',`<div class="prose">${u.uj}<p class="uji-n" id="ujiN"></p></div>`):'')+
       `</article>`;
     crumb=`<b>${b.bn?'Bab '+b.bn:'Muqaddimah'}</b> · ${esc(LBL(u))}`;
   }
@@ -271,13 +270,11 @@ function render(i,push){
     const fig=sv.closest('figure');$('vzDlgT').textContent=fig&&fig.querySelector('.vt')?fig.querySelector('.vt').textContent:'Visual';
     $('vzDlgB').innerHTML=sv.outerHTML;$('vzDlg').showModal();
   }));
-  const mh=view.querySelectorAll('ul.mhs>li');
-  if(mh.length){
-    const key=SK+'mh-'+x.key;let st=[];try{st=JSON.parse(store.get(key)||'[]')}catch(e){}
-    const upd=()=>{const n=[...mh].filter(l=>l.classList.contains('ok')).length;const el=$('mhsN');if(el)el.textContent=`${n} dari ${mh.length} sudah saya hayati`;};
-    mh.forEach((li,j)=>{li.setAttribute('role','checkbox');li.tabIndex=0;if(st[j])li.classList.add('ok');li.setAttribute('aria-checked',!!st[j]);
-      const t=()=>{li.classList.toggle('ok');li.setAttribute('aria-checked',li.classList.contains('ok'));store.set(key,JSON.stringify([...mh].map(l=>l.classList.contains('ok')?1:0)));upd();};
-      li.onclick=t;li.onkeydown=e=>{if(e.key===' '||e.key==='Enter'){e.preventDefault();t();}};});
+  const uq=view.querySelectorAll('details.uji-q');
+  if(uq.length){
+    const key=SK+'uj-'+x.key;let st=[];try{st=JSON.parse(store.get(key)||'[]')}catch(e){}
+    const upd=()=>{const n=st.filter(Boolean).length;const el=$('ujiN');if(el)el.textContent=`${n} dari ${uq.length} soal sudah diuji`;};
+    uq.forEach((d,j)=>{d.addEventListener('toggle',()=>{if(d.open){st[j]=1;store.set(key,JSON.stringify(st));upd();}});});
     upd();
   }
   const pv=UNITS[cur-1],nx=UNITS[cur+1];
@@ -304,7 +301,7 @@ UNITS.forEach((x,i)=>{
   if(x.t==='pengantar')IDX.push([i,'pengantar biografi istilah sanusi dasuqi '+strip(BUKU.pengantar)+' '+strip(BUKU.istilah)]);
   else if(x.t==='b'){const b=BAB[x.bi];IDX.push([i,'Bab '+b.bn+' '+b.ar+' '+(b.id||'')+' '+strip(b.intro)]);}
   else{const p=BAB[x.bi].ps[x.pi],u=p.u[x.ui];
-    IDX.push([i,[u.title||'',p.ar,(u.mtp||[]).map(z=>strip(z.ar)+' '+strip(z.id)).join(' '),u.mtp?'':(u.mt||''),(u.srp||[]).map(z=>strip(z.ar)+' '+strip(z.id)).join(' '),u.srp?'':(u.sr||''),...['ik','ex','hs','cz','am','kr','nt','mh'].map(f=>strip(u[f]))].join(' ')]);}
+    IDX.push([i,[u.title||'',p.ar,(u.mtp||[]).map(z=>strip(z.ar)+' '+strip(z.id)).join(' '),u.mtp?'':(u.mt||''),(u.srp||[]).map(z=>strip(z.ar)+' '+strip(z.id)).join(' '),u.srp?'':(u.sr||''),...['ik','ex','pp','sb','kr','nt','uj'].map(f=>strip(u[f]))].join(' ')]);}
 });
 const IDXN=IDX.map(r=>[r[0],r[1],NORM(r[1])]);
 const AR=/[؀-ۿ]/;
