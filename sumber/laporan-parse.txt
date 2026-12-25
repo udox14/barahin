@@ -1,0 +1,71 @@
+Bab: 6 (+ Muqaddimah) · pasal: 56 · unit bahasan: 76
+Total kata Matan: 1441 · Syarah: 25067 · Jumlah (tampil penuh): 26508
+  Bab 0:  - pasal ·  2 unit · mt    0 · sr   932 kata · Muqaddimah & Khutbah al-Kitab
+  Bab 1:  2 pasal ·  3 unit · mt   38 · sr  1443 kata · Hamdalah & Pembagian Hukum
+  Bab 2: 17 pasal · 19 unit · mt  129 · sr  5093 kata · Sifat-Sifat Wajib bagi Allah
+  Bab 3: 10 pasal · 10 unit · mt  159 · sr  2669 kata · Sifat Mustahil & Ja'iz bagi Allah
+  Bab 4:  9 pasal ·  9 unit · mt  268 · sr  2146 kata · Dalil-Dalil (Barahin) Ketuhanan
+  Bab 5:  4 pasal ·  6 unit · mt  185 · sr  2567 kata · Kenabian & Dalil-Dalilnya
+  Bab 6: 14 pasal · 27 unit · mt  662 · sr 10217 kata · Kalimat Tauhid & Penutup
+
+SUMBER: thahabi (kitab 25846, Mathba'ah 'Isa al-Babi al-Halabi, 238 hlm)
+PEMBANDING MATAN: openiti (0895AbuCabdAllahSanusi.MatnSanusiyya.JK001240-ara1)
+Total pasangan (ص)+(ش): 56
+Hasyiyah ad-Dasuqi: 237 halaman · 142300 kata -> sumber/hasyiyah.json
+
+B1 P 1 (hlm 25–29  ) · mt   7 kata · sr  127 kata · 1 bag · الحمد لله والصلاة والسلام على رسول الله
+B1 P 2 (hlm 30–51  ) · mt  31 kata · sr 1316 kata · 2 bag · اعلم أن الحكم العقلي ينحصر في ثلاثة اقسام الوجوب والاست
+B2 P 3 (hlm 51–72  ) · mt  31 kata · sr 1755 kata · 3 bag · ويجب على كل مكلف شرعا أن يعرف ما يجب في …
+B2 P 4 (hlm 72–73  ) · mt   5 kata · sr   40 kata · 1 bag · فمما يجب لمولانا جل وعز
+B2 P 5 (hlm 74–75  ) · mt   2 kata · sr   75 kata · 1 bag · وهي الوجود
+B2 P 6 (hlm 75–78  ) · mt   1 kata · sr  244 kata · 1 bag · والقدم
+B2 P 7 (hlm 79–81  ) · mt   1 kata · sr  185 kata · 1 bag · والبقاء
+B2 P 8 (hlm 82–85  ) · mt   3 kata · sr  176 kata · 1 bag · ومخالفته تعالى للحوادث
+B2 P 9 (hlm 85–89  ) · mt  10 kata · sr  514 kata · 1 bag · وقيامه تعالى بنفسه أي لا يفتقر إلى محل ولا مخصص
+B2 P10 (hlm 89–92  ) · mt   7 kata · sr  149 kata · 1 bag · والوحدانية أي لا ثاني له في ذاته
+B2 P11 (hlm 92–96  ) · mt   8 kata · sr  272 kata · 1 bag · فهذه الأولى نفسية وهي الوجود، والخمسة بعدها سلبية
+B2 P12 (hlm 96–97  ) · mt   6 kata · sr   93 kata · 1 bag · ثم يجب له تعالى سبع صفات
+B2 P13 (hlm 98–105 ) · mt   6 kata · sr  634 kata · 1 bag · وهي القدرة والإرادة المتعلقتان بجميع الممكنات
+B2 P14 (hlm 105–108) · mt   6 kata · sr   50 kata · 1 bag · والعلم المتعلق بجميع الواجبات والجائزات والمستحيلات
+B2 P15 (hlm 108–109) · mt   5 kata · sr   72 kata · 1 bag · والحياة وهي لا تتعلق بشيء
+B2 P16 (hlm 109–112) · mt   5 kata · sr  148 kata · 1 bag · والسمع والبصر المتعلقان بجميع الموجودات
+B2 P17 (hlm 112–117) · mt  13 kata · sr  491 kata · 1 bag · والكلام الذي ليس بحرف ولا صوت ويتعلق بما يتعلق به …
+B2 P18 (hlm 118–119) · mt  10 kata · sr   77 kata · 1 bag · ثم سبع صفات تسمى صفات معنوية وهي ملازمة للسبع الأولى
+B2 P19 (hlm 119    ) · mt  10 kata · sr  118 kata · 1 bag · وهي كونه تعالى قادرا ومريدا وعالما وحيا وسميعا وبصيرا و
+B3 P20 (hlm 120–126) · mt  11 kata · sr  444 kata · 1 bag · ومما يستحيل في حقه تعالى عشرون صفة وهي أضداد العشرين …
+B3 P21 (hlm 126–128) · mt   5 kata · sr  184 kata · 1 bag · وهي العدم والحدوث وطرو العدم
+B3 P22 (hlm 128–133) · mt  53 kata · sr  355 kata · 1 bag · والممثلة للحوادث بأن يكون جِرْمَاً أي تأخذ ذاته العلية 
+B3 P23 (hlm 133    ) · mt  18 kata · sr   77 kata · 1 bag · وكذا يستحيل عليه تعالى أن لا يكون قائماً بنفسه؛ بأن …
+B3 P24 (hlm 133–134) · mt  32 kata · sr  159 kata · 1 bag · وكدا يستحيل عليه تعالى أن لا يكون واحدا بأن يكون …
+B3 P25 (hlm 134–135) · mt   4 kata · sr   48 kata · 1 bag · وكذا يستجيل عليه تعالى
+B3 P26 (hlm 136–141) · mt  17 kata · sr  549 kata · 1 bag · وإيجاد شيء من العالم مع كراهته لوجوده أي عدم إرادته …
+B3 P27 (hlm 141–145) · mt   8 kata · sr  664 kata · 1 bag · وكذا يستحيل عليه تعالى الجهل وما في معناه
+B3 P28 (hlm 145    ) · mt   6 kata · sr   45 kata · 1 bag · وأضداد الصفات المعنوية واضحة من هذه
+B3 P29 (hlm 145–147) · mt   5 kata · sr  144 kata · 1 bag · وأما الجائز في حقه تعالى
+B4 P30 (hlm 147–154) · mt  53 kata · sr  284 kata · 1 bag · أما برهان وجوده تعالى لأنه لو لم يكن له محدث …
+B4 P31 (hlm 154–157) · mt  18 kata · sr  192 kata · 1 bag · وأما برهان وجوب القدم له تعالى فلأنه لو لم يكن …
+B4 P32 (hlm 157–158) · mt  36 kata · sr  106 kata · 1 bag · وأما برهان وجوب البقاء له تعالى فلأنه لو أمكن أن …
+B4 P33 (hlm 158–159) · mt  24 kata · sr   86 kata · 1 bag · وأما برهان وجوب مخالفته تعالى للحوادث فلأنه لو ماثل شيئ
+B4 P34 (hlm 159–161) · mt  44 kata · sr  251 kata · 1 bag · وأما برهان وجوب قيامه تعالى بنفسه فلأنه لو احتاج تعالى 
+B4 P35 (hlm 161–167) · mt  21 kata · sr  705 kata · 1 bag · وأما برهان وجوب الوحدانية له تعالى فلأنه لو لم يكن …
+B4 P36 (hlm 167–169) · mt  19 kata · sr  264 kata · 1 bag · وأما برهان وجوب اتصافه تعالى بالقدرة والإرادة والعلم وا
+B4 P37 (hlm 169–171) · mt  26 kata · sr  153 kata · 1 bag · وأما برهان وجوب السمع له تعالى والبصر والكلام فالكتاب و
+B4 P38 (hlm 171–173) · mt  27 kata · sr  105 kata · 1 bag · وأما برهان كون فعل الممكنات أو تركها جائزاً في حقه …
+B5 P39 (hlm 173–175) · mt  62 kata · sr   95 kata · 1 bag · وأما الرسل عليهم الصلاة والسلام فيجب في حقهم الصدق والأ
+B5 P40 (hlm 175–178) · mt  31 kata · sr  328 kata · 1 bag · أما برهان وجوب صدقهم عليهم الصلاة والسلام فلأنهم لو لم 
+B5 P41 (hlm 178–184) · mt  47 kata · sr 1138 kata · 2 bag · وأما برهان وجوب الأمانة لهم عليهم الصلاة والسلام فلأنهم
+B5 P42 (hlm 184–190) · mt  45 kata · sr 1006 kata · 2 bag · وأما دليل جواز الأعراض البشرية عليهم صلوات الله وسلامه 
+B6 P43 (hlm 190–210) · mt  13 kata · sr 3044 kata · 6 bag · ويجمع معاني هذه العقائد كلها قول لا إله الا الله …
+B6 P44 (hlm 210    ) · mt  33 kata · sr   24 kata · 1 bag · إذ معنى الألوهية استغناء الإله عن كل ما سواه وافتقار …
+B6 P45 (hlm 210–212) · mt  50 kata · sr  239 kata · 1 bag · أما استغناؤه جل وعز عن كل ما سواه فهو يوجب …
+B6 P46 (hlm 212–214) · mt  87 kata · sr  181 kata · 1 bag · ويؤخذ منه تنزهه تعالى عن الأغراض في الأفعال والأحكام وإ
+B6 P47 (hlm 214–215) · mt  42 kata · sr   65 kata · 1 bag · وأما افتقار كل ما سواه إليه جل وعز فهو يوجب …
+B6 P48 (hlm 215    ) · mt  27 kata · sr   21 kata · 1 bag · وبوجب له أيضا الوحدانية، إذ لو كان معه ثان في …
+B6 P49 (hlm 215–216) · mt  30 kata · sr   58 kata · 1 bag · ويؤخذ منه أيضا حدوث العالم بأسره، إذ لو كان شيء …
+B6 P50 (hlm 216–219) · mt  87 kata · sr  817 kata · 1 bag · ويؤخذ منه أيضا أنه لا تأثير لشيء من الكائنات في …
+B6 P51 (hlm 219    ) · mt  31 kata · sr   14 kata · 1 bag · فقد بان لك تضمن قول لا إله إلا الله للأقسام …
+B6 P52 (hlm 219–220) · mt  30 kata · sr   77 kata · 1 bag · وأما قولنا محمد رسول الله صلى الله عليه وسلم فيدخل …
+B6 P53 (hlm 220    ) · mt  59 kata · sr   86 kata · 1 bag · ويؤخذ منه وجوب صدق الرسل عليهم الصلاة والسلام، واستحالة
+B6 P54 (hlm 221–222) · mt  61 kata · sr  294 kata · 1 bag · ويؤخذ منه أيضا جواز الأعراض البشرية عليهم التي لا تؤدي 
+B6 P55 (hlm 222–224) · mt  19 kata · sr  400 kata · 1 bag · ولعلها لاختصارها مع اشتمالها على ما ذكرناه جعلها الشرع 
+B6 P56 (hlm 224–238) · mt  93 kata · sr 4897 kata · 9 bag · فعلى العاقل أن يكثر من ذكرها مستحضرا لما احتوت عليه …

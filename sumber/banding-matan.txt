@@ -1,0 +1,63 @@
+Perbandingan Matan Thahabi (n=1425 kata) vs OpenITI JK001240 (n=1459 kata)
+Kemiripan total: 94.730%
+
+[P 2] replace | Thahabi: «مالا»  ||  OpenITI: «ما لا»
+[P 2] replace | Thahabi: «ما لا»  ||  OpenITI: «مالا»
+[P 5] insert  | Thahabi: «∅»  ||  OpenITI: «عشرون صفه»
+[P11] insert  | Thahabi: «∅»  ||  OpenITI: «ولا في صفاته ولا في افعاله»
+[P11] insert  | Thahabi: «∅»  ||  OpenITI: «ست صفات»
+[P13] insert  | Thahabi: «∅»  ||  OpenITI: «تسمي صفات المعاني»
+[P15] replace | Thahabi: «لا تتعلق»  ||  OpenITI: «لاتتعلق»
+[P20] replace | Thahabi: «الاول»  ||  OpenITI: «الاولي»
+[P22] replace | Thahabi: «والممثله»  ||  OpenITI: «والمماثله»
+[P22] replace | Thahabi: «او له»  ||  OpenITI: «اوله»
+[P22] replace | Thahabi: «والاحكام»  ||  OpenITI: «او الاحكام»
+[P24] replace | Thahabi: «وكدا»  ||  OpenITI: «وكذا»
+[P25] replace | Thahabi: «يستجيل»  ||  OpenITI: «يستحيل»
+[P25] replace | Thahabi: «تعالي»  ||  OpenITI: «العجز عن ممكن ما»
+[P26] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P27] insert  | Thahabi: «∅»  ||  OpenITI: «او بالتعليل او بالطبع»
+[P28] insert  | Thahabi: «∅»  ||  OpenITI: «بمعلوم ما والموت والصمم والعمي والبكم»
+[P30] insert  | Thahabi: «∅»  ||  OpenITI: «ففعل كل ممكن او تركه»
+[P30] insert  | Thahabi: «∅»  ||  OpenITI: «فحدوث العالم»
+[P32] insert  | Thahabi: «∅»  ||  OpenITI: «او التسلسل»
+[P32] replace | Thahabi: «لانتفي»  ||  OpenITI: «لا نتفي»
+[P32] delete  | Thahabi: «وبقائه»  ||  OpenITI: «∅»
+[P33] replace | Thahabi: «ماثل»  ||  OpenITI: «مائل»
+[P34] delete  | Thahabi: «كيف»  ||  OpenITI: «∅»
+[P35] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P35] replace | Thahabi: «حينئد»  ||  OpenITI: «حينئذ»
+[P36] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P36] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P38] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P39] insert  | Thahabi: «∅»  ||  OpenITI: «وذلك لا يعقل»
+[P39] replace | Thahabi: «بفعل شيء»  ||  OpenITI: «يفعل شئ»
+[P39] replace | Thahabi: «نهي»  ||  OpenITI: «نهوا»
+[P39] replace | Thahabi: «وكتمان شيء»  ||  OpenITI: «او كتمان شئ»
+[P39] replace | Thahabi: «وبجوز»  ||  OpenITI: «ويجوز»
+[P40] delete  | Thahabi: «تعالي»  ||  OpenITI: «∅»
+[P41] replace | Thahabi: «لانقلب»  ||  OpenITI: «لا نقلب»
+[P42] delete  | Thahabi: «واوليائه»  ||  OpenITI: «∅»
+[P44] replace | Thahabi: «ومفتقرا»  ||  OpenITI: «ومفتقر»
+[P45] replace | Thahabi: «وعز»  ||  OpenITI: «وعلا»
+[P45] delete  | Thahabi: «تعالي»  ||  OpenITI: «∅»
+[P46] replace | Thahabi: «والا لزم»  ||  OpenITI: «والالزم»
+[P46] replace | Thahabi: «وعز»  ||  OpenITI: «وعلا»
+[P46] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P46] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P46] replace | Thahabi: «الشيء»  ||  OpenITI: «الشئ»
+[P46] delete  | Thahabi: «غرضه»  ||  OpenITI: «∅»
+[P47] replace | Thahabi: «شيء من هذه»  ||  OpenITI: «شئ منها»
+[P47] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P47] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P48] replace | Thahabi: «وبوجب»  ||  OpenITI: «ويوجب»
+[P48] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P49] replace | Thahabi: «شيء»  ||  OpenITI: «شئ»
+[P49] replace | Thahabi: «الشيء»  ||  OpenITI: «الشئ»
+[P50] replace | Thahabi: «انه»  ||  OpenITI: «ان»
+[P50] replace | Thahabi: «لشيء»  ||  OpenITI: «لشئ»
+[P53] delete  | Thahabi: «علي»  ||  OpenITI: «∅»
+[P55] replace | Thahabi: «لاختصارها»  ||  OpenITI: «لا ختصارها»
+[P56] insert  | Thahabi: «∅»  ||  OpenITI: «احد الايمان الا بها»
+[P56] replace | Thahabi: «ما لا»  ||  OpenITI: «مالا»
+[P56] replace | Thahabi: «الانبياء والمرسلين»  ||  OpenITI: «المرسلين»
