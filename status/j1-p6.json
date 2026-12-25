@@ -1,0 +1,4 @@
+{
+  "selesai": ["p13", "p24", "p28", "p38", "p42a", "p42b", "p45", "p49", "p55"],
+  "catatan": "Tiga unit sisa Paket 6 (p45, p49, p55) selesai ditulis dan terverifikasi lulus cek_mutu.py TOTAL ISSUES: 0 (p10 dan p42b tidak disentuh): 6 kutipan Arab verbatim Hasyiyah ad-Dasuqi terverifikasi, 7 koreksi naskah baru (termasuk pelengkapan ekor matan p55 dari OpenITI JK_001240 dan perbaikan salah cetak p45/p55) ditambahkan ke sumber/koreksi/j1-p6.json, serta 4 tokoh baru ditambahkan ke syarah/tokoh-tambahan/j1-p6.json (cek_mutu.py tokoh = TOTAL ISSUES: 0)."
+}

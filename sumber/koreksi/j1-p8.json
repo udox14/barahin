@@ -1,0 +1,184 @@
+[
+  {
+    "id": "p6",
+    "bagian": "sr",
+    "salah": "حادث مثلها",
+    "benar": "حادث مثلهما",
+    "alasan": "salah cetak dhamir muannats padahal merujuk kepada dua perkara (zaman dan makan) sebagaimana dhamir ganda sebelumnya (كل منهما، بواحد منهما)"
+  },
+  {
+    "id": "p12",
+    "bagian": "mt",
+    "salah": "ثم يجب له تعالى سبع صفات",
+    "benar": "ثم يجب له تعالى سبع صفات تسمى صفات المعاني",
+    "alasan": "ekor matan terpotong di cetakan Thahabi dibanding OpenITI JK001240 dan disyarahi langsung oleh Imam ad-Dasuqi pada hlm. 97"
+  },
+  {
+    "id": "p14",
+    "bagian": "sr",
+    "salah": "ما تتعلق به انكشافا",
+    "benar": "ينكشف بها ما تتعلق به انكشافا",
+    "alasan": "frasa ينكشف بها terlewat di cetakan digital Thahabi, padahal disyarahi kata demi kata dalam Hasyiyah ad-Dasuqi hlm. 107"
+  },
+  {
+    "id": "p17",
+    "bagian": "sr",
+    "salah": "عن أن بكون",
+    "benar": "عن أن يكون",
+    "alasan": "salah cetak huruf ba pada بكون yang seharusnya يكون"
+  },
+  {
+    "id": "p17",
+    "bagian": "sr",
+    "salah": "وهنا انتهي",
+    "benar": "وهنا انتهى",
+    "alasan": "salah cetak alif maqshurah tertulis ya bertitik pada kata انتهى"
+  },
+  {
+    "id": "p17",
+    "bagian": "sr",
+    "salah": "وقسم بتعلق",
+    "benar": "وقسم يتعلق",
+    "alasan": "salah cetak huruf ba pada بتعلق yang seharusnya يتعلق sebagaimana tiga bagian lainnya"
+  },
+  {
+    "id": "p17",
+    "bagian": "sr",
+    "salah": "بالمعدوم والممكن",
+    "benar": "بالمعدوم الممكن",
+    "alasan": "tambahan huruf wawu salah cetak; seharusnya sifat الممكن bagi المعدوم sebagaimana dijelaskan Hasyiyah ad-Dasuqi hlm. 116 (بالممكن المعدوم)"
+  },
+  {
+    "id": "p30",
+    "bagian": "mt",
+    "salah": "برهان وجوده تعالى لأنه",
+    "benar": "برهان وجوده تعالى فحدوث العالم لأنه",
+    "alasan": "frasa فحدوث العالم terlewat pada cetakan Thahabi dibanding matan lengkap OpenITI JK001240 dan disyarahi Imam ad-Dasuqi pada hlm. 149"
+  },
+  {
+    "id": "p30",
+    "bagian": "sr",
+    "salah": "ومقداره الخصوص",
+    "benar": "ومقداره المخصوص",
+    "alasan": "salah cetak huruf mim gugur pada kata المخصوص sebagaimana padanan sesudahnya (وجهته المخصوصة وصفته المخصوصة والمقدار المخصوص)"
+  },
+  {
+    "id": "p30",
+    "bagian": "sr",
+    "salah": "لسائر المكنة",
+    "benar": "لسائر الأمكنة",
+    "alasan": "salah cetak hamzah gugur pada bentuk jamak الأمكنة"
+  },
+  {
+    "id": "p30",
+    "bagian": "sr",
+    "salah": "ذكرناه آنفاء",
+    "benar": "ذكرناه آنفا",
+    "alasan": "salah cetak tambahan hamzah pada kata آنفا"
+  },
+  {
+    "id": "p32",
+    "bagian": "mt",
+    "salah": "لانتفي عنه",
+    "benar": "لانتفى عنه",
+    "alasan": "salah cetak alif maqshurah tertulis ya bertitik pada kata لانتفى"
+  },
+  {
+    "id": "p32",
+    "bagian": "mt",
+    "salah": "قدمه تعالى وبقائه.",
+    "benar": "قدمه تعالى.",
+    "alasan": "tambahan وبقائه pada cetakan Thahabi menyisip dari matan pasal berikutnya dan menimbulkan lingkaran dalil; tidak ada di OpenITI JK001240 maupun syarah Imam as-Sanusi sendiri"
+  },
+  {
+    "id": "p32",
+    "bagian": "sr",
+    "salah": "اذ لو جاز",
+    "benar": "إذ لو جاز",
+    "alasan": "salah cetak hamzah gugur pada kata إذ"
+  },
+  {
+    "id": "p35",
+    "bagian": "mt",
+    "salah": "عجزه حينئد",
+    "benar": "عجزه حينئذ",
+    "alasan": "salah cetak huruf dal tanpa titik pada حينئد dibanding OpenITI JK001240 (حينئذ)"
+  },
+  {
+    "id": "p35",
+    "bagian": "sr",
+    "salah": "وإنما أجري الله",
+    "benar": "وإنما أجرى الله",
+    "alasan": "salah cetak alif maqshurah tertulis ya bertitik pada kata أجرى"
+  },
+  {
+    "id": "p35",
+    "bagian": "sr",
+    "salah": "الجبرية الفائلين",
+    "benar": "الجبرية القائلين",
+    "alasan": "salah cetak huruf fa pada الفائلين yang seharusnya qaf (القائلين)"
+  },
+  {
+    "id": "p35",
+    "bagian": "sr",
+    "salah": "ولا تصغ باذنيك",
+    "benar": "ولا تصغ بأذنيك",
+    "alasan": "salah cetak hamzah gugur pada kata بأذنيك sebagaimana dalam Hasyiyah ad-Dasuqi hlm. 166"
+  },
+  {
+    "id": "p35",
+    "bagian": "sr",
+    "salah": "بل جميعا مخلوق",
+    "benar": "بل جميعها مخلوق",
+    "alasan": "salah cetak huruf ha gugur pada dhamir جميعها yang merujuk kepada الكائنات كلها"
+  },
+  {
+    "id": "p50",
+    "bagian": "sr",
+    "salah": "فقالو لأجل",
+    "benar": "فقالوا لأجل",
+    "alasan": "salah cetak alif fariqah gugur pada kata فقالوا"
+  },
+  {
+    "id": "p50",
+    "bagian": "sr",
+    "salah": "كفر الطبائعين",
+    "benar": "كفر الطبائعيين",
+    "alasan": "salah cetak huruf ya nisbah gugur pada kata الطبائعيين sebagaimana tulisan sebelumnya dalam paragraf pertama"
+  },
+  {
+    "id": "p50",
+    "bagian": "sr",
+    "salah": "الجهل المراكب",
+    "benar": "الجهل المركب",
+    "alasan": "salah cetak tambahan alif pada kata المركب sebagaimana redaksi di awal daftar dan di Hasyiyah ad-Dasuqi hlm. 219"
+  },
+  {
+    "id": "p50",
+    "bagian": "sr",
+    "salah": "هم الكذبون",
+    "benar": "هم الكاذبون",
+    "alasan": "salah cetak alif gugur pada kata الكاذبون yang mengutip redaksi QS. al-Mujadilah: 18"
+  },
+  {
+    "id": "p50",
+    "bagian": "sr",
+    "salah": "والتسمك في أصول",
+    "benar": "والتمسك في أصول",
+    "alasan": "salah cetak huruf sin dan mim tertukar pada kata التمسك"
+  },
+  {
+    "id": "p50",
+    "bagian": "sr",
+    "salah": "اللهم اكتبانا",
+    "benar": "اللهم اكتبنا",
+    "alasan": "salah cetak tambahan alif di tengah kata اكتبنا"
+  },
+  {
+    "id": "p35",
+    "bagian": "sr",
+    "salah": "انهم في هذه المقالة",
+    "benar": "أنهم في هذه المقالة",
+    "alasan": "Salah cetak hamzah qatha' gugur pada أنهم di cetakan Thahabi"
+  }
+]

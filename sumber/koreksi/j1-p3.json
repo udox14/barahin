@@ -1,0 +1,156 @@
+[
+  {
+    "id": "p3a",
+    "bagian": "mt",
+    "salah": "عليهم الصلاة والسلام)",
+    "benar": "عليهم الصلاة والسلام",
+    "alasan": "Menghapus tanda kurung tutup sisa format cetakan Thahabi sesuai pembanding OpenITI JK_001240"
+  },
+  {
+    "id": "p3a",
+    "bagian": "sr",
+    "salah": "الشيخ أبي الحسن الاشعري",
+    "benar": "الشيخ أبي الحسن الأشعري",
+    "alasan": "Penulisan hamzah qatha' pada kata الأشعري sesuai ejaan baku"
+  },
+  {
+    "id": "p3a",
+    "bagian": "sr",
+    "salah": "لم يختلف في حصة إيمانه",
+    "benar": "لم يختلف في صحة إيمانه",
+    "alasan": "Salah cetak حصة yang seharusnya صحة sesuai konteks pembagian Imam al-Haramain dan Hasyiyah ad-Dasuqi hlm. 56"
+  },
+  {
+    "id": "p3a",
+    "bagian": "sr",
+    "salah": "إلى المبتدعه،",
+    "benar": "إلى المبتدعة،",
+    "alasan": "Salah cetak ha' pada المبتدعه yang seharusnya ta' marbuthah المبتدعة"
+  },
+  {
+    "id": "p3a",
+    "bagian": "sr",
+    "salah": "فإن إلالهام",
+    "benar": "فإن الإلهام",
+    "alasan": "Salah cetak letak hamzah pada إلالهام yang seharusnya الإلهام"
+  },
+  {
+    "id": "p3b",
+    "bagian": "sr",
+    "salah": "يؤدى إلى التسوية",
+    "benar": "يؤدي إلى التسوية",
+    "alasan": "Perbaikan ya' bertitik pada kata kerja يؤدي sesuai ejaan baku"
+  },
+  {
+    "id": "p3b",
+    "bagian": "sr",
+    "salah": "يحصل في الجملة للكلف العلم",
+    "benar": "يحصل في الجملة للمكلف العلم",
+    "alasan": "Salah cetak للكلف (kurang huruf mim) yang seharusnya للمكلف sesuai konteks dan Hasyiyah ad-Dasuqi hlm. 67"
+  },
+  {
+    "id": "p3b",
+    "bagian": "sr",
+    "salah": "ولا يبقي فيه التقليد",
+    "benar": "ولا يبقى فيه التقليد",
+    "alasan": "Perbaikan alif maqshurah pada يبقى ('tersisa') sesuai makna dan Hasyiyah ad-Dasuqi hlm. 68"
+  },
+  {
+    "id": "p3b",
+    "bagian": "sr",
+    "salah": "بالله العلى العظم،",
+    "benar": "بالله العلي العظيم،",
+    "alasan": "Salah cetak العلى العظم (kurang huruf ya') yang seharusnya العلي العظيم"
+  },
+  {
+    "id": "p3b",
+    "bagian": "sr",
+    "salah": "فيها مؤمنا ويمسى",
+    "benar": "فيها مؤمنا ويمسي",
+    "alasan": "Perbaikan ya' bertitik pada kata kerja ويمسي sesuai ejaan baku"
+  },
+  {
+    "id": "p3b",
+    "bagian": "sr",
+    "salah": "ونبينا محمد صلى",
+    "benar": "ونبينا محمدا صلى",
+    "alasan": "Penulisan alif tanwin nashab pada محمدا sebagai badal dari isim أن (سيدنا) yang manshub"
+  },
+  {
+    "id": "p3c",
+    "bagian": "sr",
+    "salah": "ذو همة ان يرتكب",
+    "benar": "ذو همة أن يرتكب",
+    "alasan": "Penulisan hamzah qatha' pada huruf mashdariyyah أن sesuai ejaan baku"
+  },
+  {
+    "id": "p3c",
+    "bagian": "sr",
+    "salah": "على العاقل أن بنظر",
+    "benar": "على العاقل أن ينظر",
+    "alasan": "Salah cetak بنظر yang seharusnya ينظر sesuai Hasyiyah ad-Dasuqi hlm. 69"
+  },
+  {
+    "id": "p3c",
+    "bagian": "sr",
+    "salah": "في أوآخر الزمان",
+    "benar": "في أواخر الزمان",
+    "alasan": "Salah cetak alif madda pada أوآخر yang seharusnya أواخر"
+  },
+  {
+    "id": "p3c",
+    "bagian": "sr",
+    "salah": "من وإلى من حاد الله",
+    "benar": "من والى من حاد الله",
+    "alasan": "Salah cetak وإلى yang seharusnya kata kerja والى ('berpihak/berkawan dengan') sesuai syarah dan Hasyiyah ad-Dasuqi hlm. 71"
+  },
+  {
+    "id": "p4",
+    "bagian": "mt",
+    "salah": "فمما يجب لمولانا جل وعز",
+    "benar": "فمما يجب لمولانا جل وعز عشرون صفة",
+    "alasan": "Ekor matan (عشرون صفة) terpotong di edisi Thahabi; dilengkapi sesuai OpenITI JK_001240 dan Hasyiyah ad-Dasuqi hlm. 72"
+  },
+  {
+    "id": "p36",
+    "bagian": "sr",
+    "salah": "ووجوب المشروط بدون شرطه",
+    "benar": "ووجود المشروط بدون شرطه",
+    "alasan": "Salah cetak وجوب yang seharusnya وجود ('keberadaan perkara bersyarat tanpa syaratnya') sesuai Hasyiyah ad-Dasuqi hlm. 168"
+  },
+  {
+    "id": "p36",
+    "bagian": "sr",
+    "salah": "هذه الصفات في الازل،",
+    "benar": "هذه الصفات في الأزل،",
+    "alasan": "Penulisan hamzah qatha' pada kata الأزل sesuai ejaan baku"
+  },
+  {
+    "id": "p36",
+    "bagian": "sr",
+    "salah": "وجوب الوحداينة له تعالى،",
+    "benar": "وجوب الوحدانية له تعالى،",
+    "alasan": "Salah cetak tukar huruf الوحداينة yang seharusnya الوحدانية"
+  },
+  {
+    "id": "p36",
+    "bagian": "sr",
+    "salah": "ثلاثة أمور، وجودها وجود هذه الصفات",
+    "benar": "ثلاثة أمور، وجود هذه الصفات",
+    "alasan": "Penghapusan pengulangan kata salah cetak (وجودها) tepat sebelum وجود هذه الصفات"
+  },
+  {
+    "id": "p36",
+    "bagian": "sr",
+    "salah": "وبالله الوفيق.",
+    "benar": "وبالله التوفيق.",
+    "alasan": "Salah cetak الوفيق (kurang huruf ta') yang seharusnya التوفيق"
+  },
+  {
+    "id": "p40",
+    "bagian": "sr",
+    "salah": "بقيد عدم المعرضة",
+    "benar": "بقيد عدم المعارضة",
+    "alasan": "Salah cetak المعرضة (kurang huruf alif) yang seharusnya المعارضة sebagaimana tertulis pada kalimat sebelumnya"
+  }
+]

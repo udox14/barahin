@@ -1,0 +1,149 @@
+[
+  {
+    "id": "p43a",
+    "bagian": "mt",
+    "salah": "لا إله الا الله",
+    "benar": "لا إله إلا الله",
+    "alasan": "Penulisan hamzah qatha' pada huruf istitsna' إلا sesuai ejaan baku dan naskah OpenITI JK_001240"
+  },
+  {
+    "id": "p43a",
+    "bagian": "sr",
+    "salah": "لا إله الا الله",
+    "benar": "لا إله إلا الله",
+    "alasan": "Penulisan hamzah qatha' pada huruf istitsna' إلا sesuai ejaan baku"
+  },
+  {
+    "id": "p43a",
+    "bagian": "sr",
+    "salah": "النعمة العظمي",
+    "benar": "النعمة العظمى",
+    "alasan": "Perbaikan alif maqshurah pada العظمى sesuai ejaan baku dan Hasyiyah ad-Dasuqi hlm. 191"
+  },
+  {
+    "id": "p43a",
+    "bagian": "sr",
+    "salah": "ذا كرها",
+    "benar": "ذاكرها",
+    "alasan": "Salah spasi cetak di tengah kata ذاكرها pada edisi Thahabi"
+  },
+  {
+    "id": "p43a",
+    "bagian": "sr",
+    "salah": "للذا كر",
+    "benar": "للذاكر",
+    "alasan": "Salah spasi cetak di tengah kata للذاكر pada edisi Thahabi"
+  },
+  {
+    "id": "p43a",
+    "bagian": "sr",
+    "salah": "إذ هو جلمة من مبتدأ",
+    "benar": "إذ هو جملة من مبتدأ",
+    "alasan": "Salah cetak tertukar huruf جلمة yang seharusnya جملة sesuai konteks nahwu dan Hasyiyah ad-Dasuqi hlm. 192"
+  },
+  {
+    "id": "p43a",
+    "bagian": "sr",
+    "salah": "والجموع من لا إله",
+    "benar": "والمجموع من لا إله",
+    "alasan": "Salah cetak hilangnya huruf mim pada والجموع yang seharusnya والمجموع sesuai Hasyiyah ad-Dasuqi hlm. 193"
+  },
+  {
+    "id": "p43a",
+    "bagian": "sr",
+    "salah": "في تعليقه على المعنى",
+    "benar": "في تعليقه على المغني",
+    "alasan": "Salah cetak المعنى yang seharusnya المغني (kitab Mughni al-Labib karya Ibnu Hisyam yang diberi catatan oleh ad-Damamini)"
+  },
+  {
+    "id": "p43a",
+    "bagian": "sr",
+    "salah": "اختلاف اعرابهم",
+    "benar": "اختلاف إعرابهم",
+    "alasan": "Penulisan hamzah qatha' pada إعرابهم sesuai ejaan baku"
+  },
+  {
+    "id": "p43b",
+    "bagian": "sr",
+    "salah": "فان البدل موجب",
+    "benar": "فإن البدل موجب",
+    "alasan": "Penulisan hamzah qatha' pada فإن sesuai ejaan baku"
+  },
+  {
+    "id": "p43b",
+    "bagian": "sr",
+    "salah": "الأول بان إلا",
+    "benar": "الأول بأن إلا",
+    "alasan": "Penulisan hamzah qatha' pada بأن sesuai ejaan baku"
+  },
+  {
+    "id": "p43b",
+    "bagian": "sr",
+    "salah": "(الإ زيد)",
+    "benar": "(إلا زيد)",
+    "alasan": "Salah cetak hamzah pada الإ yang seharusnya إلا sesuai kalimat sebelumnya"
+  },
+  {
+    "id": "p43b",
+    "bagian": "sr",
+    "salah": "وهو الحق انتهي.",
+    "benar": "وهو الحق انتهى.",
+    "alasan": "Perbaikan alif maqshurah pada انتهى sesuai ejaan baku"
+  },
+  {
+    "id": "p43b",
+    "bagian": "sr",
+    "salah": "الحلول بان تقول",
+    "benar": "الحلول بأن تقول",
+    "alasan": "Penulisan hamzah qatha' pada بأن sesuai ejaan baku"
+  },
+  {
+    "id": "p43b",
+    "bagian": "sr",
+    "salah": "انتهي وهو كلام حسن",
+    "benar": "انتهى وهو كلام حسن",
+    "alasan": "Perbaikan alif maqshurah pada انتهى sesuai ejaan baku"
+  },
+  {
+    "id": "p43c",
+    "bagian": "sr",
+    "salah": "لا منافة بين",
+    "benar": "لا منافاة بين",
+    "alasan": "Salah cetak hilangnya huruf alif pada منافة yang seharusnya منافاة sesuai kaidah bahasa Arab"
+  },
+  {
+    "id": "p43d",
+    "bagian": "sr",
+    "salah": "يقتضيه النظر ان النصب",
+    "benar": "يقتضيه النظر أن النصب",
+    "alasan": "Penulisan hamzah qatha' pada أن sesuai ejaan baku"
+  },
+  {
+    "id": "p43d",
+    "bagian": "sr",
+    "salah": "فيما أسند اليهم",
+    "benar": "فيما أسند إليهم",
+    "alasan": "Penulisan hamzah qatha' pada إليهم sesuai ejaan baku"
+  },
+  {
+    "id": "p43e",
+    "bagian": "sr",
+    "salah": "وبأنه لأنزاع في ثبوت",
+    "benar": "وبأنه لا نزاع في ثبوت",
+    "alasan": "Salah cetak لأنزاع yang seharusnya لا نزاع sesuai konteks kalimat dan Hasyiyah ad-Dasuqi hlm. 205"
+  },
+  {
+    "id": "p43e",
+    "bagian": "sr",
+    "salah": "البحث الذي اعتراضناه",
+    "benar": "البحث الذي اعترضناه",
+    "alasan": "Salah cetak kelebihan alif pada اعتراضناه yang seharusnya اعترضناه (fi'il madhi) sesuai Hasyiyah ad-Dasuqi hlm. 205"
+  },
+  {
+    "id": "p52",
+    "bagian": "sr",
+    "salah": "والاقرار بذلك",
+    "benar": "والإقرار بذلك",
+    "alasan": "Penulisan hamzah qatha' pada الإقرار sesuai ejaan baku dan Hasyiyah ad-Dasuqi hlm. 220"
+  }
+]

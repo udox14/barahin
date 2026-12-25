@@ -1,0 +1,4 @@
+{
+  "selesai": ["p8", "p9", "p15", "p46", "p47", "p53", "p54"],
+  "catatan": "Tujuh unit sisa Paket 4 selesai (p2a dan p2b tidak disentuh): 15 kutipan Arab verbatim Hasyiyah ad-Dasuqi terverifikasi, 1 SVG matriks 4 golongan wujud di p9, 16 koreksi naskah di sumber/koreksi/j1-p4.json, 4 tokoh baru di syarah/tokoh-tambahan/j1-p4.json; seluruh cek_mutu.py dan --paket 1 4 --lengkap lulus TOTAL ISSUES: 0."
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "m1",
+    "bagian": "sr",
+    "salah": "(بسم الله الحمن الرحيم)",
+    "benar": "(بسم الله الرحمن الرحيم)",
+    "alasan": "Salah cetak huruf ra yang tertinggal pada lafaz الرحمن di cetakan digital Thahabi"
+  },
+  {
+    "id": "m1",
+    "bagian": "sr",
+    "salah": "آمين الواسع الجود والعطاء",
+    "benar": "آمين الحمد لله الواسع الجود والعطاء",
+    "alasan": "Lafaz الحمد لله jatuh pada cetakan digital Thahabi, padahal dikomentari langsung oleh Imam ad-Dasuqi pada Hasyiyah hlm. 3 (قوله: الحمد لله)"
+  },
+  {
+    "id": "m1",
+    "bagian": "sr",
+    "salah": "وعن الاعوان",
+    "benar": "وعن الأعوان",
+    "alasan": "Penulisan hamzah qatha' pada kata الأعوان agar selaras dengan ejaan baku"
+  },
+  {
+    "id": "m2",
+    "bagian": "sr",
+    "salah": "فأهم ما يشتغل له العاقل",
+    "benar": "فأهم ما يشتغل به العاقل",
+    "alasan": "Salah cetak huruf lam untuk ba pada به, selaras dengan judul sebelumnya (بيان أهم ما يشتغل به العاقل)"
+  },
+  {
+    "id": "m2",
+    "bagian": "sr",
+    "salah": "وليس ذلك الابإتقان",
+    "benar": "وليس ذلك إلا بإتقان",
+    "alasan": "Salah cetak penggabungan kata dan hamzah hilang pada إلا بإتقان"
+  },
+  {
+    "id": "m2",
+    "bagian": "sr",
+    "salah": "الحفظ والاتقان",
+    "benar": "الحفظ والإتقان",
+    "alasan": "Penulisan hamzah qatha' pada kata والإتقان sesuai kaidah ejaan baku"
+  },
+  {
+    "id": "m2",
+    "bagian": "sr",
+    "salah": "المهداة الينا",
+    "benar": "المهداة إلينا",
+    "alasan": "Penulisan hamzah qatha' pada huruf jar إلينا sesuai kaidah ejaan baku"
+  },
+  {
+    "id": "m2",
+    "bagian": "sr",
+    "salah": "ومن اتنمى إليه",
+    "benar": "ومن انتمى إليه",
+    "alasan": "Salah cetak pertukaran huruf ta dan nun pada انتمى di cetakan digital Thahabi"
+  },
+  {
+    "id": "p20",
+    "bagian": "sr",
+    "salah": "وجوبها له له تعالى",
+    "benar": "وجوبها له تعالى",
+    "alasan": "Pengulangan salah cetak kata له dua kali berurutan pada cetakan digital Thahabi"
+  },
+  {
+    "id": "p20",
+    "bagian": "sr",
+    "salah": "على عقيلة الآخر",
+    "benar": "على عقلية الآخر",
+    "alasan": "Salah cetak pertukaran huruf lam dan ya pada عقلية dibanding kalimat sebelumnya (عقلية أحدهما)"
+  },
+  {
+    "id": "p25",
+    "bagian": "mt",
+    "salah": "وكذا يستجيل عليه تعالى",
+    "benar": "وكذا يستحيل عليه تعالى العجز عن ممكن ما",
+    "alasan": "Salah cetak يستجيل untuk يستحيل dan ekor matan terpotong dibanding OpenITI JK_001240 serta Hasyiyah ad-Dasuqi hlm. 135"
+  },
+  {
+    "id": "p27",
+    "bagian": "mt",
+    "salah": "وكذا يستحيل عليه تعالى الجهل وما في معناه",
+    "benar": "وكذا يستحيل عليه تعالى الجهل وما في معناه بمعلوم ما والموت والصمم والعمى والبكم",
+    "alasan": "Ekor matan terpotong di edisi Thahabi; dilengkapi dari OpenITI JK_001240 serta Hasyiyah ad-Dasuqi hlm. 142–145"
+  },
+  {
+    "id": "p27",
+    "bagian": "sr",
+    "salah": "إذا الكلام الذي يكون بالحروف",
+    "benar": "إذ الكلام الذي يكون بالحروف",
+    "alasan": "Salah cetak إذا yang seharusnya إذ (ta'liliyyah) sebagai penghubung alasan kalimat sebelumnya"
+  },
+  {
+    "id": "p27",
+    "bagian": "sr",
+    "salah": "وكذا تباح الكلاب",
+    "benar": "وكذا نباح الكلاب",
+    "alasan": "Salah cetak huruf ta untuk nun pada نباح (gonggongan anjing), sebagaimana tertulis benar di baris berikutnya"
+  },
+  {
+    "id": "p27",
+    "bagian": "sr",
+    "salah": "أنه رأي في المنام",
+    "benar": "أنه رأى في المنام",
+    "alasan": "Salah cetak ya bertitik untuk alif maqshurah pada kata kerja lampau رأى"
+  },
+  {
+    "id": "p31",
+    "bagian": "mt",
+    "salah": "فيفتقر إلى محدث فيلزم الدور",
+    "benar": "فيفتقر إلى محدث فيلزم الدور أو التسلسل",
+    "alasan": "Ekor matan terpotong di edisi Thahabi; dilengkapi dari OpenITI JK_001240 serta syarah Imam as-Sanusi dan Hasyiyah ad-Dasuqi hlm. 156"
+  },
+  {
+    "id": "p31",
+    "bagian": "sr",
+    "salah": "تعين الأخر",
+    "benar": "تعين الآخر",
+    "alasan": "Salah cetak hamzah pada الأخر yang seharusnya alif madda الآخر ('yang lain')"
+  },
+  {
+    "id": "p34",
+    "bagian": "sr",
+    "salah": "عن كل ما سواء،",
+    "benar": "عن كل ما سواه،",
+    "alasan": "Salah cetak hamzah سواء yang seharusnya ha dhamir سواه ('selain-Nya')"
+  },
+  {
+    "id": "p39",
+    "bagian": "mt",
+    "salah": "بتبليغة للخلق، وبجوز",
+    "benar": "بتبليغه للخلق، ويجوز",
+    "alasan": "Salah cetak ta marbuthah pada بتبليغة (seharusnya بتبليغه) dan huruf ba pada وبجوز (seharusnya ويجوز) sesuai OpenITI JK_001240"
+  },
+  {
+    "id": "p39",
+    "bagian": "sr",
+    "salah": "أو نسخ لبض أحكام",
+    "benar": "أو نسخ لبعض أحكام",
+    "alasan": "Salah cetak huruf 'ain yang tertinggal pada kata لبعض di cetakan digital Thahabi"
+  }
+]

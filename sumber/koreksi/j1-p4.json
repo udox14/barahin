@@ -1,0 +1,114 @@
+[
+  {
+    "id": "p8",
+    "bagian": "sr",
+    "salah": "وأخرها إثبات",
+    "benar": "وآخرها إثبات",
+    "alasan": "Salah cetak hamzah biasa أخرها yang seharusnya alif madda آخرها ('dan bagian akhirnya') sebagai lawan فأول هذه الآية"
+  },
+  {
+    "id": "p8",
+    "bagian": "sr",
+    "salah": "تقديم التنزيل في الآية",
+    "benar": "تقديم التنزيه في الآية",
+    "alasan": "Salah cetak jelas التنزيل yang seharusnya التنزيه ('penyucian'), terbukti dari lanjutan kalimat tentang تقديم السلب على الإثبات dan Hasyiyah ad-Dasuqi hlm. 84"
+  },
+  {
+    "id": "p8",
+    "bagian": "sr",
+    "salah": "أنه باذن",
+    "benar": "أنه بأذن",
+    "alasan": "Penulisan hamzah qatha' pada kata أذن sesuai ejaan baku dan Hasyiyah ad-Dasuqi hlm. 84"
+  },
+  {
+    "id": "p9",
+    "bagian": "sr",
+    "salah": "النصاري",
+    "benar": "النصارى",
+    "alasan": "Perbaikan alif maqshurah tanpa titik pada النصارى agar sesuai ejaan Arab baku"
+  },
+  {
+    "id": "p9",
+    "bagian": "sr",
+    "salah": "تعرضنا ان شاء الله",
+    "benar": "تعرضنا إن شاء الله",
+    "alasan": "Penulisan hamzah qatha' pada huruf syarat إن sesuai kaidah ejaan baku"
+  },
+  {
+    "id": "p9",
+    "bagian": "sr",
+    "salah": "كل لما سواه",
+    "benar": "كل ما سواه",
+    "alasan": "Salah cetak huruf lam ganda pada لما yang seharusnya ما, diperkuat kutipan persis dalam Hasyiyah ad-Dasuqi hlm. 87"
+  },
+  {
+    "id": "p9",
+    "bagian": "sr",
+    "salah": "الأغراض والاعراض",
+    "benar": "الأغراض والأعراض",
+    "alasan": "Penulisan hamzah qatha' pada kata الأعراض sesuai ejaan baku dan Hasyiyah ad-Dasuqi hlm. 88"
+  },
+  {
+    "id": "p9",
+    "bagian": "sr",
+    "salah": "ولاعلة",
+    "benar": "ولا علة",
+    "alasan": "Pemisahan spasi yang hilang antara huruf نفي لا dan kata علة sesuai Hasyiyah ad-Dasuqi hlm. 89"
+  },
+  {
+    "id": "p9",
+    "bagian": "sr",
+    "salah": "فلا والد اذن",
+    "benar": "فلا والد إذن",
+    "alasan": "Penulisan hamzah qatha' pada kata إذن sesuai ejaan Arab baku"
+  },
+  {
+    "id": "p15",
+    "bagian": "sr",
+    "salah": "أنها لا تقتضى",
+    "benar": "أنها لا تقتضي",
+    "alasan": "Perbaikan huruf ya' bertitik pada fi'il mu'tal ya'i تقتضي sesuai ejaan baku dan Hasyiyah ad-Dasuqi hlm. 109"
+  },
+  {
+    "id": "p15",
+    "bagian": "sr",
+    "salah": "التي تقتضى",
+    "benar": "التي تقتضي",
+    "alasan": "Perbaikan huruf ya' bertitik pada fi'il mu'tal ya'i تقتضي agar seragam dengan kalimat sebelumnya"
+  },
+  {
+    "id": "p46",
+    "bagian": "mt",
+    "salah": "ليتكمل به غرضه",
+    "benar": "ليتكمل به",
+    "alasan": "Penghapusan sisipan salah cetak kata غرضه sesuai OpenITI JK_001240 dan penjelasan tegas Hasyiyah ad-Dasuqi hlm. 213"
+  },
+  {
+    "id": "p47",
+    "bagian": "sr",
+    "salah": "ولاخفاء",
+    "benar": "ولا خفاء",
+    "alasan": "Pemisahan spasi yang hilang antara huruf لا dan kata خفاء"
+  },
+  {
+    "id": "p53",
+    "bagian": "sr",
+    "salah": "أن علمة تعالى",
+    "benar": "أن علمه تعالى",
+    "alasan": "Salah cetak ta' marbuthah علمة yang seharusnya ha' dhamir علمه ('ilmu-Nya Ta'ala')"
+  },
+  {
+    "id": "p53",
+    "bagian": "sr",
+    "salah": "أقوالهم وافعالهم",
+    "benar": "أقوالهم وأفعالهم",
+    "alasan": "Penulisan hamzah qatha' pada kata أفعالهم agar seragam dengan أقوالهم"
+  },
+  {
+    "id": "p54",
+    "bagian": "sr",
+    "salah": "قولهم بالوهية عيسى",
+    "benar": "قولهم بألوهية عيسى",
+    "alasan": "Penulisan hamzah qatha' pada kata ألوهية sesuai ejaan baku dan Hasyiyah ad-Dasuqi hlm. 222"
+  }
+]

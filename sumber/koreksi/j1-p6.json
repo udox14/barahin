@@ -1,0 +1,191 @@
+[
+  {
+    "id": "p13",
+    "bagian": "sr",
+    "salah": "وانما لم تتعلق",
+    "benar": "وإنما لم تتعلق",
+    "alasan": "Penulisan hamzah qatha' pada إنما sesuai ejaan Arab baku"
+  },
+  {
+    "id": "p13",
+    "bagian": "sr",
+    "salah": "بإعدام انفسهما",
+    "benar": "بإعدام أنفسهما",
+    "alasan": "Penulisan hamzah qatha' pada أنفسهما sesuai ejaan Arab baku"
+  },
+  {
+    "id": "p13",
+    "bagian": "sr",
+    "salah": "وباثبات الألوهية",
+    "benar": "وبإثبات الألوهية",
+    "alasan": "Penulisan hamzah qatha' pada إثبات sesuai ejaan Arab baku"
+  },
+  {
+    "id": "p13",
+    "bagian": "sr",
+    "salah": "أبو اسحق الاسفرايني",
+    "benar": "أبو إسحاق الإسفرايني",
+    "alasan": "Pembakuan hamzah qatha' dan alif pada nama أبو إسحاق الإسفرايني sesuai catatan Imam ad-Dasuqi hlm. 104"
+  },
+  {
+    "id": "p13",
+    "bagian": "sr",
+    "salah": "فلعمرى الله",
+    "benar": "فلعمري الله",
+    "alasan": "Perbaikan ya' mutakallim bertitik pada لعمري sesuai kaidah imla'"
+  },
+  {
+    "id": "p13",
+    "bagian": "sr",
+    "salah": "يفصل ادريس",
+    "benar": "يفصل إدريس",
+    "alasan": "Penulisan hamzah qatha' pada nama Nabi إدريس agar selaras dengan penyebutan sebelumnya"
+  },
+  {
+    "id": "p24",
+    "bagian": "mt",
+    "salah": "وكدا يستحيل",
+    "benar": "وكذا يستحيل",
+    "alasan": "Salah cetak huruf dal pada وكدا yang seharusnya dzal وكذا sesuai pembanding OpenITI JK_001240"
+  },
+  {
+    "id": "p38",
+    "bagian": "sr",
+    "salah": "فالمعتزله إنما بوجبون",
+    "benar": "فالمعتزلة إنما يوجبون",
+    "alasan": "Salah cetak titik ta marbuthah pada المعتزله dan huruf ba pada بوجبون yang seharusnya يوجبون"
+  },
+  {
+    "id": "p38",
+    "bagian": "sr",
+    "salah": "\"واما الجائز",
+    "benar": "\"وأما الجائز",
+    "alasan": "Penulisan hamzah qatha' pada وأما dalam kutipan matan sebelumnya"
+  },
+  {
+    "id": "p38",
+    "bagian": "sr",
+    "salah": "في عما هم يترددون",
+    "benar": "في عماهم يترددون",
+    "alasan": "Salah spasi pemisah kata عماهم yang merupakan satu kata (kebutaan mereka) sebagaimana tertulis pada Hasyiyah ad-Dasuqi hlm. 173"
+  },
+  {
+    "id": "p42a",
+    "bagian": "sr",
+    "salah": "عليهم الصلاة السلام بتلك",
+    "benar": "عليهم الصلاة والسلام بتلك",
+    "alasan": "Hilangnya huruf wawu 'athaf pada ungkapan shalawat عليهم الصلاة والسلام"
+  },
+  {
+    "id": "p42a",
+    "bagian": "sr",
+    "salah": "يوصل اليهم ذلك",
+    "benar": "يوصل إليهم ذلك",
+    "alasan": "Penulisan hamzah qatha' pada إليهم sesuai ejaan Arab baku"
+  },
+  {
+    "id": "p42a",
+    "bagian": "sr",
+    "salah": "وكيف تؤدي الصلاة",
+    "benar": "وكيف تؤدى الصلاة",
+    "alasan": "Perbaikan alif maqshurah pada fi'il majhul تؤدى (ditunaikan) agar sesuai struktur kalimat pasif"
+  },
+  {
+    "id": "p42a",
+    "bagian": "sr",
+    "salah": "كان ذاهمة علية",
+    "benar": "كان ذا همة علية",
+    "alasan": "Pemisahan spasi antara ذا dan همة yang tercetak menyambung"
+  },
+  {
+    "id": "p42a",
+    "bagian": "sr",
+    "salah": "وما أريح صفقة",
+    "benar": "وما أربح صفقة",
+    "alasan": "Salah cetak huruf ya' pada أريح yang seharusnya ba' أربح (betapa menguntungkannya) sesuai Hasyiyah ad-Dasuqi hlm. 187"
+  },
+  {
+    "id": "p42b",
+    "bagian": "sr",
+    "salah": "أكثرهم *** ...\n....................... *** وعانق الجد",
+    "benar": "أكثرهم *** وعانق المجد",
+    "alasan": "Menghapus tanda titik-titik pemisah cetakan dan memperbaiki salah cetak الجد menjadi المجد sesuai Hasyiyah ad-Dasuqi hlm. 189"
+  },
+  {
+    "id": "p42b",
+    "bagian": "sr",
+    "salah": "الصورة البشيرة",
+    "benar": "الصورة البشرية",
+    "alasan": "Salah tukar huruf pada البشيرة yang seharusnya البشرية (rupa manusiawi)"
+  },
+  {
+    "id": "p42b",
+    "bagian": "sr",
+    "salah": "أنهم طفروا بشيء",
+    "benar": "أنهم ظفروا بشيء",
+    "alasan": "Salah cetak huruf tha' pada طفروا yang seharusnya zha' ظفروا (berhasil meraih) sesuai Hasyiyah ad-Dasuqi hlm. 189"
+  },
+  {
+    "id": "p42b",
+    "bagian": "sr",
+    "salah": "والاكرام، اللهم لك الحمد واليك المشتكى",
+    "benar": "والإكرام، اللهم لك الحمد وإليك المشتكى",
+    "alasan": "Penulisan hamzah qatha' pada الإكرام dan إليك sesuai ejaan Arab baku"
+  },
+  {
+    "id": "p42b",
+    "bagian": "sr",
+    "salah": "ومن تبعهم باحسان",
+    "benar": "ومن تبعهم بإحسان",
+    "alasan": "Penulisan hamzah qatha' pada بإحسان sesuai ejaan Arab baku"
+  },
+  {
+    "id": "p45",
+    "bagian": "sr",
+    "salah": "تشتمل عل معنيين",
+    "benar": "تشتمل على معنيين",
+    "alasan": "Salah cetak hilangnya huruf ya' (alif maqshurah) pada huruf jar عل yang seharusnya على"
+  },
+  {
+    "id": "p45",
+    "bagian": "sr",
+    "salah": "عن النقائص باجماع العقلاء",
+    "benar": "عن النقائص بإجماع العقلاء",
+    "alasan": "Penulisan hamzah qatha' pada بإجماع sesuai ejaan Arab baku dan kutipan Hasyiyah ad-Dasuqi hlm. 212"
+  },
+  {
+    "id": "p45",
+    "bagian": "sr",
+    "salah": "هذه الصفات لخمس له تعالى",
+    "benar": "هذه الصفات الخمس له تعالى",
+    "alasan": "Salah cetak hilangnya alif ta'rif pada لخمس yang seharusnya الخمس (kelima sifat tersebut)"
+  },
+  {
+    "id": "p55",
+    "bagian": "mt",
+    "salah": "من الإسلام، ولم يقبل من",
+    "benar": "من الإسلام، ولم يقبل من أحد الإيمان إلا بها",
+    "alasan": "Melengkapi ekor matan yang terpotong pada pergantian halaman cetakan Thahabi (hlm. 222-223) sesuai OpenITI JK_001240 dan Hasyiyah ad-Dasuqi hlm. 223"
+  },
+  {
+    "id": "p55",
+    "bagian": "sr",
+    "salah": "حيث شاؤا هذه",
+    "benar": "حيث شاؤوا هذه",
+    "alasan": "Pembakuan penulisan wawu jama'ah pada شاؤوا sesuai kaidah imla' Arab baku"
+  },
+  {
+    "id": "p55",
+    "bagian": "sr",
+    "salah": "هذه الكلمة السهلة العظمية القدر",
+    "benar": "هذه الكلمة السهلة العظيمة القدر",
+    "alasan": "Salah cetak tukar letak huruf pada العظمية yang seharusnya العظيمة (yang agung nilainya)"
+  },
+  {
+    "id": "p55",
+    "bagian": "sr",
+    "salah": "وكيف لا بجتزآن منه بهذا",
+    "benar": "وكيف لا يجتزآن منه بهذا",
+    "alasan": "Salah cetak titik huruf ba' pada بجتزآن yang seharusnya huruf ya' يجتزآن selaras dengan kalimat sebelumnya"
+  }
+]

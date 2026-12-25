@@ -1,0 +1,212 @@
+[
+  {
+    "id": "p7",
+    "bagian": "sr",
+    "salah": "ولا يخفى ضفعه؛",
+    "benar": "ولا يخفى ضعفه؛",
+    "alasan": "Salah cetak tertukar huruf fa dan ain pada ضفعه, seharusnya ضعفه sesuai Hasyiyah ad-Dasuqi hlm. 81"
+  },
+  {
+    "id": "p7",
+    "bagian": "sr",
+    "salah": "بقدم أخر موجود، وباقيين أيضا ببقاء أخر موجود،",
+    "benar": "بقدم آخر موجود، وباقيين أيضا ببقاء آخر موجود،",
+    "alasan": "Salah cetak hamzah pada أخر yang seharusnya alif madda آخر sebagaimana pada kalimat berikutnya dan Hasyiyah hlm. 81"
+  },
+  {
+    "id": "p7",
+    "bagian": "sr",
+    "salah": "ما لزم في الاولين",
+    "benar": "ما لزم في الأولين",
+    "alasan": "Penulisan hamzah qatha' pada الأولين sesuai kaidah ejaan baku"
+  },
+  {
+    "id": "p11",
+    "bagian": "mt",
+    "salah": "فهذه الأولى نفسية وهي الوجود، والخمسة بعدها سلبية.",
+    "benar": "فهذه ست صفات الأولى نفسية وهي الوجود، والخمسة بعدها سلبية.",
+    "alasan": "Lafaz ست صفات terpotong di edisi Thahabi; dilengkapi sesuai OpenITI JK001240 dan syarah Hasyiyah ad-Dasuqi hlm. 93"
+  },
+  {
+    "id": "p11",
+    "bagian": "sr",
+    "salah": "ومريدة مثلا فانها معللة",
+    "benar": "ومريدة مثلا فإنها معللة",
+    "alasan": "Penulisan hamzah qatha' pada فإنها sesuai kaidah ejaan baku"
+  },
+  {
+    "id": "p11",
+    "bagian": "sr",
+    "salah": "والصفات والافعال،",
+    "benar": "والصفات والأفعال،",
+    "alasan": "Penulisan hamzah qatha' pada والأفعال sesuai kaidah ejaan baku dan selaras dengan kalimat sebelumnya"
+  },
+  {
+    "id": "p18",
+    "bagian": "sr",
+    "salah": "والواو فها بدل",
+    "benar": "والواو فيها بدل",
+    "alasan": "Salah cetak gugurnya huruf ya' pada فها, seharusnya فيها sebagaimana dikutip dalam Hasyiyah ad-Dasuqi hlm. 119"
+  },
+  {
+    "id": "p22",
+    "bagian": "mt",
+    "salah": "والممثلة للحوادث",
+    "benar": "والمماثلة للحوادث",
+    "alasan": "Salah cetak gugurnya huruf alif pada والممثلة, seharusnya والمماثلة sesuai OpenITI JK001240"
+  },
+  {
+    "id": "p22",
+    "bagian": "sr",
+    "salah": "الأجرام والأعراض وهي المعني التي تقوم بالأجرام",
+    "benar": "الأجرام والأعراض وهي المعاني التي تقوم بالأجرام",
+    "alasan": "Salah cetak gugurnya huruf alif pada المعني, seharusnya المعاني sesuai Hasyiyah ad-Dasuqi hlm. 131"
+  },
+  {
+    "id": "p26",
+    "bagian": "mt",
+    "salah": "أو مع الذهول أو الغفلة",
+    "benar": "أو مع الذهول أو الغفلة أو بالتعليل أو بالطبع",
+    "alasan": "Ekor matan terpotong di edisi Thahabi; dilengkapi sesuai OpenITI JK001240 dan Hasyiyah ad-Dasuqi hlm. 137"
+  },
+  {
+    "id": "p26",
+    "bagian": "sr",
+    "salah": "كاحراق النار مع الحطب",
+    "benar": "كإحراق النار مع الحطب",
+    "alasan": "Penulisan hamzah qatha' pada كإحراق sesuai kaidah ejaan baku"
+  },
+  {
+    "id": "p26",
+    "bagian": "sr",
+    "salah": "وإلا لزم أن يوجد الفعل أبدا",
+    "benar": "وإلا لزم أن لا يوجد الفعل أبدا",
+    "alasan": "Gugurnya huruf nafi لا yang membalik makna dalil; diperbaiki sesuai Hasyiyah ad-Dasuqi hlm. 139"
+  },
+  {
+    "id": "p26",
+    "bagian": "sr",
+    "salah": "الفلاسفة والطبائعبين أذلهم الله",
+    "benar": "الفلاسفة والطبائعيين أذلهم الله",
+    "alasan": "Salah cetak huruf ba pada والطبائعبين yang seharusnya ya' والطبائعيين"
+  },
+  {
+    "id": "p26",
+    "bagian": "sr",
+    "salah": "التلازم بين امر",
+    "benar": "التلازم بين أمر",
+    "alasan": "Penulisan hamzah qatha' pada أمر agar selaras dengan kata وأمر sesudahnya"
+  },
+  {
+    "id": "p26",
+    "bagian": "sr",
+    "salah": "مالا يريد وقوعه؛",
+    "benar": "ما لا يريد وقوعه؛",
+    "alasan": "Pemisahan ما maushulah dan لا nafiyah sesuai kaidah ejaan baku"
+  },
+  {
+    "id": "p26",
+    "bagian": "sr",
+    "salah": "وبالله تعالى النوفيق.",
+    "benar": "وبالله تعالى التوفيق.",
+    "alasan": "Salah cetak huruf nun pada النوفيق yang seharusnya ta التوفيق"
+  },
+  {
+    "id": "p29",
+    "bagian": "mt",
+    "salah": "وأما الجائز في حقه تعالى",
+    "benar": "وأما الجائز في حقه تعالى ففعل كل ممكن أو تركه",
+    "alasan": "Ekor matan terpotong di edisi Thahabi; dilengkapi sesuai OpenITI JK001240 dan Hasyiyah ad-Dasuqi hlm. 146"
+  },
+  {
+    "id": "p29",
+    "bagian": "sr",
+    "salah": "فعل كل ممكن أو تركة،",
+    "benar": "فعل كل ممكن أو تركه،",
+    "alasan": "Salah cetak ta marbuthah pada تركة yang seharusnya ha dhamir تركه"
+  },
+  {
+    "id": "p29",
+    "bagian": "sr",
+    "salah": "تعالى تقمة عظيمة",
+    "benar": "تعالى نقمة عظيمة",
+    "alasan": "Salah cetak huruf ta pada تقمة yang seharusnya nun نقمة"
+  },
+  {
+    "id": "p33",
+    "bagian": "sr",
+    "salah": "لوجب له القدم لإلوهيته",
+    "benar": "لوجب له القدم لألوهيته",
+    "alasan": "Salah cetak hamzah kasrah pada لإلوهيته, seharusnya hamzah dhammah لألوهيته sesuai Hasyiyah ad-Dasuqi hlm. 159"
+  },
+  {
+    "id": "p41a",
+    "bagian": "sr",
+    "salah": "يحلق راسه",
+    "benar": "يحلق رأسه",
+    "alasan": "Penulisan hamzah pada رأسه sesuai kaidah ejaan baku"
+  },
+  {
+    "id": "p41a",
+    "bagian": "sr",
+    "salah": "لما أردوا التبتل",
+    "benar": "لما أرادوا التبتل",
+    "alasan": "Salah cetak gugurnya alif pada أردوا yang seharusnya أرادوا"
+  },
+  {
+    "id": "p41a",
+    "bagian": "sr",
+    "salah": "للحجر الأسواد",
+    "benar": "للحجر الأسود",
+    "alasan": "Salah cetak tambahan alif pada الأسواد yang seharusnya الأسود"
+  },
+  {
+    "id": "p41a",
+    "bagian": "sr",
+    "salah": "على عصمة صلى الله عليه وسلم،",
+    "benar": "على عصمته صلى الله عليه وسلم،",
+    "alasan": "Salah cetak gugurnya dhamir pada عصمة yang seharusnya عصمته sesuai Hasyiyah ad-Dasuqi hlm. 182"
+  },
+  {
+    "id": "p41a",
+    "bagian": "sr",
+    "salah": "وأما لو نظر اليه",
+    "benar": "وأما لو نظر إليه",
+    "alasan": "Penulisan hamzah qatha' pada إليه sesuai kaidah ejaan baku"
+  },
+  {
+    "id": "p41a",
+    "bagian": "sr",
+    "salah": "من يعتد باجماعه",
+    "benar": "من يعتد بإجماعه",
+    "alasan": "Penulisan hamzah qatha' pada بإجماعه sesuai kaidah ejaan baku dan Hasyiyah hlm. 183"
+  },
+  {
+    "id": "p41a",
+    "bagian": "sr",
+    "salah": "يسلب منك بان تصغي",
+    "benar": "يسلب منك بأن تصغي",
+    "alasan": "Penulisan hamzah qatha' pada بأن sesuai kaidah ejaan baku"
+  },
+  {
+    "id": "p41a",
+    "bagian": "sr",
+    "salah": "في حقهم عليهم الصلاة السلام",
+    "benar": "في حقهم عليهم الصلاة والسلام",
+    "alasan": "Salah cetak gugurnya huruf athaf waw pada الصلاة السلام yang seharusnya الصلاة والسلام"
+  },
+  {
+    "id": "p41a",
+    "bagian": "sr",
+    "salah": "وانبذ كل ما سواءه،",
+    "benar": "وانبذ كل ما سواه،",
+    "alasan": "Salah cetak tambahan hamzah pada سواءه yang seharusnya سواه"
+  },
+  {
+    "id": "p48",
+    "bagian": "mt",
+    "salah": "وبوجب له أيضا الوحدانية،",
+    "benar": "ويوجب له أيضا الوحدانية،",
+    "alasan": "Salah cetak huruf ba pada وبوجب yang seharusnya ya' ويوجب sesuai OpenITI JK001240"
+  }
+]

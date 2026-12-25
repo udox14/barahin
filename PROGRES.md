@@ -2,19 +2,26 @@
 
 ## Ringkasan Otomatis
 <!-- OTOMATIS:MULAI -->
-_Diperbarui build.py, 2026-12-26 00:07 WIB · sumber: thahabi + pembanding openiti_
+_Diperbarui build.py, 2026-12-26 05:08 WIB · sumber: thahabi + pembanding openiti_
 
-- **Total: 3 / 76 unit** · buku.json: ✓ · tokoh: 32
-- Bab 0 (Muqaddimah & Khutbah al-Kitab): 0 / 2 unit · bab.json ✓
-- Bab 1 (Hamdalah & Pembagian Hukum): 2 / 3 unit · bab.json ✓
-- Bab 2 (Sifat-Sifat Wajib bagi Allah): 1 / 19 unit · bab.json ✓
-- Bab 3 (Sifat Mustahil & Ja'iz bagi Allah): 0 / 10 unit · bab.json ✓
-- Bab 4 (Dalil-Dalil (Barahin) Ketuhanan): 0 / 9 unit · bab.json ✓
-- Bab 5 (Kenabian & Dalil-Dalilnya): 0 / 6 unit · bab.json ✓
-- Bab 6 (Kalimat Tauhid & Penutup): 0 / 27 unit · bab.json ✓
+- **Total: 76 / 76 unit** · buku.json: ✓ · tokoh: 75
+- Bab 0 (Muqaddimah & Khutbah al-Kitab): 2 / 2 unit · bab.json ✓
+- Bab 1 (Hamdalah & Pembagian Hukum): 3 / 3 unit · bab.json ✓
+- Bab 2 (Sifat-Sifat Wajib bagi Allah): 19 / 19 unit · bab.json ✓
+- Bab 3 (Sifat Mustahil & Ja'iz bagi Allah): 10 / 10 unit · bab.json ✓
+- Bab 4 (Dalil-Dalil (Barahin) Ketuhanan): 9 / 9 unit · bab.json ✓
+- Bab 5 (Kenabian & Dalil-Dalilnya): 6 / 6 unit · bab.json ✓
+- Bab 6 (Kalimat Tauhid & Penutup): 27 / 27 unit · bab.json ✓
 
 Status per agen:
-- (belum ada)
+- `j1-p1`: 9 unit selesai · catatan: Paket 1 selesai (9 unit), lulus cek_mutu 0 issues.
+- `j1-p2`: 9 unit selesai · catatan: Seluruh 9 unit Paket 2 (p43a-p43f, p44, p51, p52) selesai; 6 kutipan Arab verbatim Hasyiyah ad-Dasuqi terverifikasi di p44/p51/p52, 1 SVG diagram cermin dua por
+- `j1-p3`: 10 unit selesai · catatan: Paket 3 selesai (10 unit), lulus cek_mutu 0 issues.
+- `j1-p4`: 7 unit selesai · catatan: Tujuh unit sisa Paket 4 selesai (p2a dan p2b tidak disentuh): 15 kutipan Arab verbatim Hasyiyah ad-Dasuqi terverifikasi, 1 SVG matriks 4 golongan wujud di p9, 1
+- `j1-p5`: 10 unit selesai · catatan: Paket 5 selesai (10 unit), lulus cek_mutu 0 issues.
+- `j1-p6`: 9 unit selesai · catatan: Tiga unit sisa Paket 6 (p45, p49, p55) selesai ditulis dan terverifikasi lulus cek_mutu.py TOTAL ISSUES: 0 (p10 dan p42b tidak disentuh): 6 kutipan Arab verbati
+- `j1-p7`: 10 unit selesai · catatan: Paket 7 selesai (10 unit), lulus cek_mutu 0 issues.
+- `j1-p8`: 9 unit selesai · catatan: Paket 8 selesai (9 unit), lulus cek_mutu 0 issues.
 <!-- OTOMATIS:SELESAI -->
 
 ## Posisi Terakhir
@@ -30,7 +37,17 @@ Status per agen:
   - Bahan bersama & panduan diperbarui (DRAF v0.2): `PANDUAN.md`, `AGENTS.md`, `SVG.md`, `README.md`, `PROMPT-SAMPEL.md`, `template.html`, `style.css`, `cek_mutu.py`, `ambil.py`, `syarah/buku.json`, `syarah/001/bab.json`, `syarah/002/bab.json`, `syarah/tokoh.json` (12 tokoh).
   - Sampel diperbarui: `syarah/001/p2a.json`, `syarah/001/p2b.json`, `syarah/002/p10.json` (total 6 kutipan Arab terverifikasi dari *Hasyiyah ad-Dasuqi* hlm. 38, 40, 45, 51, 89, 92 + 2 SVG) dan koreksi `sumber/koreksi/sampel.json`.
   - Verifikasi lulus: seluruh `cek_mutu.py` (`buku`, `bab 1`, `bab 2`, `tokoh`, `p2a`, `p2b`, `p2`, `p10`) = `TOTAL ISSUES: 0`; `cek_svg.py jilid-1 --foto` = `TOTAL ISSUES: 0`; uji Playwright desktop (1280×900, terang & gelap) dan HP (390×844, terang & gelap) bersih tanpa galat/overflow.
-- **Langkah berikutnya**: menunggu tinjauan dan persetujuan Udox atas sampel kalibrasi revisi ini sebelum mengunci `PANDUAN.md` v1.0 dan melanjutkan penulisan penuh seluruh kitab.
+- **2026-12-26 — TUNTAS 100% (76 / 76 unit bahasan, Bab 0–6, 56 pasal)**:
+  - Seluruh 76 unit bahasan (8 paket kerja `j1-p1`–`j1-p8` + 3 unit sampel Acuan Emas `p2a`, `p2b`, `p10`) serta seluruh pengantar Bab 0–6 (`syarah/000/bab.json`–`syarah/006/bab.json`) selesai ditulis dan digabungkan.
+  - **Cakupan isi**: **137 kutipan Arab verbatim** *Hasyiyah ad-Dasuqi* terverifikasi (`<figure class="dalil">`), **74 alur dalil** (`.hujjah`), **68 Peta Pendapat & Aliran Kalam** (`pp`), **74 Syubhat & Jawabannya** (`sb`), **56 Uji Paham Aqidah & Miskonsepsi** (`uj` & `nt`), **15 diagram SVG**, **75 entri tokoh** unik di `syarah/tokoh.json`, dan **210 koreksi sumber** terdokumentasi di `sumber/koreksi/` (9 berkas).
+  - **Perbaikan visual**: seluruh garis lis tebal berwarna di pinggir kotak pada `style.css` telah dihilangkan dan diganti bingkai `1px` seragam (`border-radius: 12px`).
+  - **Seluruh gerbang mutu lulus bersih**:
+    - `python3 cek_mutu.py --semua` → `TOTAL ISSUES: 0`
+    - `python3 cek_mutu.py tokoh` → `TOTAL ISSUES: 0`
+    - `python3 cek_svg.py jilid-1 --foto` → `SVG diuji: 15`, `TOTAL ISSUES: 0` (termasuk polesan akhir `p56e` dan pemeriksaan visual tangkapan layar)
+    - `python3 build.py` → `0 GALAT`, menghasilkan `dist/Ummul-Barahin.html` (**2,30 MB**)
+    - `python3 audit.py 1` → laporan tersimpan di `audit/jilid-1.md` (seluruh `kr` hadits telah ditinjau jujur & akurat)
+    - Uji visual Playwright lintas 18 rute (desktop `1280×900` & ponsel `390×844`, tema terang & gelap) → `0` galat konsol, `0` overflow horizontal, `0` lis tebal.
 
 ## Keputusan Desain
 - **Matan + Syarah tampil lengkap dan terpisah**: Matan + terjemah selang-seling dulu, lalu Syarah Imam as-Sanusi + terjemah selang-seling.

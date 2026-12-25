@@ -1,0 +1,275 @@
+[
+  {
+    "id": "p56a",
+    "bagian": "mt",
+    "salah": "عقائد الايمان",
+    "benar": "عقائد الإيمان",
+    "alasan": "Penulisan hamzah qatha' pada الإيمان sesuai naskah pembanding OpenITI JK_001240 dan ejaan baku"
+  },
+  {
+    "id": "p56a",
+    "bagian": "mt",
+    "salah": "نساله سبحانه",
+    "benar": "نسأله سبحانه",
+    "alasan": "Penulisan hamzah mutawassithah pada نسأله sesuai naskah pembanding OpenITI JK_001240"
+  },
+  {
+    "id": "p56a",
+    "bagian": "sr",
+    "salah": "وعدنا يذكرها",
+    "benar": "وعدنا بذكرها",
+    "alasan": "Salah cetak huruf ya' untuk ba' pada بذكرها di cetakan Thahabi"
+  },
+  {
+    "id": "p56a",
+    "bagian": "sr",
+    "salah": "مستخضر",
+    "benar": "مستحضر",
+    "alasan": "Salah cetak huruf kha' untuk ha' pada kata مستحضرا sesuai matan Ummul Barahin"
+  },
+  {
+    "id": "p56a",
+    "bagian": "sr",
+    "salah": "شيئا تخضي به",
+    "benar": "شيئا تخصني به",
+    "alasan": "Salah cetak تخضي yang seharusnya تخصني sesuai redaksi masyhur hadits Nabi Musa"
+  },
+  {
+    "id": "p56a",
+    "bagian": "sr",
+    "salah": "شهادة ان لا إله",
+    "benar": "شهادة أن لا إله",
+    "alasan": "Penulisan hamzah qatha' pada أن sesuai ejaan baku"
+  },
+  {
+    "id": "p56a",
+    "bagian": "sr",
+    "salah": "صلى عليه وسلم فقال",
+    "benar": "صلى الله عليه وسلم فقال",
+    "alasan": "Lafaz الجلالة الله gugur pada ungkapan shalawat di cetakan Thahabi"
+  },
+  {
+    "id": "p56a",
+    "bagian": "sr",
+    "salah": "من قال إلا إله إلا الله",
+    "benar": "من قال لا إله إلا الله",
+    "alasan": "Salah cetak إلا إله yang seharusnya لا إله dalam redaksi kalimat tauhid"
+  },
+  {
+    "id": "p56b",
+    "bagian": "sr",
+    "salah": "ينقضون رءوسهم",
+    "benar": "ينفضون رءوسهم",
+    "alasan": "Salah cetak huruf qaf untuk fa' pada ينفضون (mengebaskan debu dari kepala)"
+  },
+  {
+    "id": "p56b",
+    "bagian": "sr",
+    "salah": "مخلصا خل الجنة",
+    "benar": "مخلصا دخل الجنة",
+    "alasan": "Huruf dal gugur pada kata دخل الجنة di cetakan Thahabi"
+  },
+  {
+    "id": "p56b",
+    "bagian": "sr",
+    "salah": "فانها كلمة التوحيد، وهي كلة الاخلاص",
+    "benar": "فإنها كلمة التوحيد، وهي كلمة الإخلاص",
+    "alasan": "Huruf mim gugur pada كلمة dan hamzah qatha' pada فإنها dan الإخلاص"
+  },
+  {
+    "id": "p56b",
+    "bagian": "sr",
+    "salah": "قال\" يهتز العرش",
+    "benar": "قال: \"يهتز العرش",
+    "alasan": "Perbaikan letak tanda baca titik dua dan kutip sebelum kalimat langsung"
+  },
+  {
+    "id": "p56c",
+    "bagian": "sr",
+    "salah": "على تلك بالصفة",
+    "benar": "على تلك الصفة",
+    "alasan": "Kelebihan huruf ba' pada بالصفة yang tidak tepat secara nahwu setelah isim isyarah تلك"
+  },
+  {
+    "id": "p56c",
+    "bagian": "sr",
+    "salah": "ممن لم يؤفق",
+    "benar": "ممن لم يوفق",
+    "alasan": "Salah cetak hamzah di atas waw pada يؤفق yang seharusnya يوفق (diberi taufik)"
+  },
+  {
+    "id": "p56d",
+    "bagian": "sr",
+    "salah": "وإن يحسن أدبه",
+    "benar": "وأن يحسن أدبه",
+    "alasan": "Salah cetak kasrah hamzah إن yang seharusnya أن karena ma'thuf pada أن يعظم, selaras Hasyiyah hlm. 231"
+  },
+  {
+    "id": "p56d",
+    "bagian": "sr",
+    "salah": "وأتوب اليك",
+    "benar": "وأتوب إليك",
+    "alasan": "Penulisan hamzah qatha' pada إليك sesuai ejaan baku"
+  },
+  {
+    "id": "p56e",
+    "bagian": "sr",
+    "salah": "متوسل اليك",
+    "benar": "متوسل إليك",
+    "alasan": "Penulisan hamzah qatha' pada إليك sesuai ejaan baku"
+  },
+  {
+    "id": "p56e",
+    "bagian": "sr",
+    "salah": "عظيم شققته ورأفته",
+    "benar": "عظيم شفقته ورأفته",
+    "alasan": "Salah cetak huruf qaf untuk fa' pada شفقته (kasih sayang Nabi)"
+  },
+  {
+    "id": "p56e",
+    "bagian": "sr",
+    "salah": "ذا كر",
+    "benar": "ذاكر",
+    "alasan": "Spasi keliru di tengah kata ذاكرا pada cetakan Thahabi"
+  },
+  {
+    "id": "p56f",
+    "bagian": "sr",
+    "salah": "مولانا جل عز",
+    "benar": "مولانا جل وعز",
+    "alasan": "Huruf waw gugur pada ungkapan جل وعز di cetakan Thahabi"
+  },
+  {
+    "id": "p56f",
+    "bagian": "sr",
+    "salah": "اذ وجودها",
+    "benar": "إذ وجودها",
+    "alasan": "Penulisan hamzah qatha' pada إذ sesuai ejaan baku"
+  },
+  {
+    "id": "p56f",
+    "bagian": "sr",
+    "salah": "المصالح وللذات",
+    "benar": "المصالح واللذات",
+    "alasan": "Huruf alif gugur pada واللذات; selaras dengan nukilan Hasyiyah ad-Dasuqi hlm. 234"
+  },
+  {
+    "id": "p56f",
+    "bagian": "sr",
+    "salah": "وكان الانتفاء بها",
+    "benar": "وكان الانتفاع بها",
+    "alasan": "Salah cetak hamzah untuk 'ain pada الانتفاع; selaras dengan Hasyiyah ad-Dasuqi hlm. 234"
+  },
+  {
+    "id": "p56f",
+    "bagian": "sr",
+    "salah": "أذ كار الله",
+    "benar": "أذكار الله",
+    "alasan": "Spasi keliru di tengah kata أذكار pada cetakan Thahabi"
+  },
+  {
+    "id": "p56f",
+    "bagian": "sr",
+    "salah": "أوهي الكفر",
+    "benar": "أو هي الكفر",
+    "alasan": "Spasi hilang antara huruf athaf أو dan dhamir هي pada cetakan Thahabi"
+  },
+  {
+    "id": "p56f",
+    "bagian": "sr",
+    "salah": "وصل الذاكرين",
+    "benar": "وصل الذكرين",
+    "alasan": "Kelebihan alif pada الذاكرين yang maksudnya menyambung dua dzikir (tahlil dan syahadat rasul)"
+  },
+  {
+    "id": "p56f",
+    "bagian": "sr",
+    "salah": "قوله محمد رسول صلى الله",
+    "benar": "قوله محمد رسول الله صلى الله",
+    "alasan": "Lafaz الجلالة الله gugur pada kalimat syahadat rasul di cetakan Thahabi"
+  },
+  {
+    "id": "p56f",
+    "bagian": "sr",
+    "salah": "لا نقشع عنه",
+    "benar": "لانقشع عنه",
+    "alasan": "Spasi keliru setelah lam jawab pada لانقشع; selaras dengan Hasyiyah ad-Dasuqi hlm. 235"
+  },
+  {
+    "id": "p56g",
+    "bagian": "sr",
+    "salah": "بالخلق والتدير",
+    "benar": "بالخلق والتدبير",
+    "alasan": "Huruf ba' gugur pada kata التدبير di cetakan Thahabi"
+  },
+  {
+    "id": "p56g",
+    "bagian": "sr",
+    "salah": "لقطعة بأن حاجته",
+    "benar": "لقطعه بأن حاجته",
+    "alasan": "Salah cetak ta' marbuthah untuk ha' dhamir pada لقطعه (karena keyakinannya yang pasti)"
+  },
+  {
+    "id": "p56g",
+    "bagian": "sr",
+    "salah": "درههما يشتري به",
+    "benar": "درهما يشتري به",
+    "alasan": "Salah cetak huruf ha' ganda pada درهما di cetakan Thahabi"
+  },
+  {
+    "id": "p56h",
+    "bagian": "sr",
+    "salah": "فضل هذه الكلمة ما يحصل",
+    "benar": "فضل هذه الكلمة وما يحصل",
+    "alasan": "Huruf waw 'athaf gugur sebelum ما يحصل di cetakan Thahabi"
+  },
+  {
+    "id": "p56h",
+    "bagian": "sr",
+    "salah": "حتى خرجت بنورها حجب",
+    "benar": "حتى خرقت بنورها حجب",
+    "alasan": "Salah cetak jim untuk qaf pada خرقت; ditegaskan langsung oleh Hasyiyah ad-Dasuqi hlm. 237"
+  },
+  {
+    "id": "p56h",
+    "bagian": "sr",
+    "salah": "المشرفة على كل مخلوق",
+    "benar": "المشرف على كل مخلوق",
+    "alasan": "Kelebihan ta' marbuthah padahal sifat untuk Nabi Muhammad; ditegaskan Hasyiyah ad-Dasuqi hlm. 237"
+  },
+  {
+    "id": "p56h",
+    "bagian": "sr",
+    "salah": "وملجا ذوي الفاقات",
+    "benar": "وملجأ ذوي الفاقات",
+    "alasan": "Penulisan hamzah di atas alif pada ملجأ sesuai ejaan baku"
+  },
+  {
+    "id": "p56i",
+    "bagian": "sr",
+    "salah": "حالا ومالا",
+    "benar": "حالا ومآلا",
+    "alasan": "Salah cetak alif biasa untuk alif maddah pada مآلا (sekarang dan di masa mendatang)"
+  },
+  {
+    "id": "p56i",
+    "bagian": "sr",
+    "salah": "ولا حو ولا قوة",
+    "benar": "ولا حول ولا قوة",
+    "alasan": "Huruf lam gugur pada ungkapan حول ولا قوة di cetakan Thahabi"
+  },
+  {
+    "id": "p56g",
+    "bagian": "sr",
+    "salah": "اليهم، لعلمه بان إحسانه اليهم",
+    "benar": "إليهم، لعلمه بأن إحسانه إليهم",
+    "alasan": "Salah cetak hamzah qatha' gugur pada إليهم dan بأن di cetakan Thahabi"
+  },
+  {
+    "id": "p56g",
+    "bagian": "sr",
+    "salah": "راسه فيجد",
+    "benar": "رأسه فيجد",
+    "alasan": "Salah cetak hamzah gugur pada kata رأسه di cetakan Thahabi"
+  }
+]

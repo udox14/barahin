@@ -1,0 +1,4 @@
+{
+  "selesai": ["p43a", "p43b", "p43c", "p43d", "p43e", "p43f", "p44", "p51", "p52"],
+  "catatan": "Seluruh 9 unit Paket 2 (p43a-p43f, p44, p51, p52) selesai; 6 kutipan Arab verbatim Hasyiyah ad-Dasuqi terverifikasi di p44/p51/p52, 1 SVG diagram cermin dua poros Istighna' & Iftiqar di p44, 21 koreksi naskah di sumber/koreksi/j1-p2.json, 14 tokoh tambahan di syarah/tokoh-tambahan/j1-p2.json; cek_mutu.py p44, p51, p52, tokoh, dan --paket 1 2 --lengkap seluruhnya lulus TOTAL ISSUES: 0."
+}

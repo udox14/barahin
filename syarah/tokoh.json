@@ -1,81 +1,21 @@
 {
-  "Imam as-Sanusi": {
-    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ يُوسُفَ السَّنُوسِيُّ الْحَسَنِيُّ التِّلِمْسَانِيُّ",
-    "w": "w. 895 H",
-    "ket": "Ulama besar aqidah, hadits, mantiq, dan tasawuf asal Tlemcen (Aljazair) yang bernasab hingga al-Hasan bin 'Ali bin Abi Thalib radhiyallahu 'anhuma. Ia menimba ilmu dari kakaknya 'Ali at-Taluti, al-Hafizh ats-Tsa'alibi, dan Muhammad bin Marzuq al-Hafid, lalu menghabiskan hidupnya mengajar ilmu tauhid serta membimbing masyarakat menuju keyakinan yang kokoh berdasarkan dalil akal dan wahyu.",
-    "kt": "Pengarang trilogi aqidah Asy'ariyyah: al-Kubra, al-Wustha, dan ash-Shughra (Ummul Barahin) beserta syarah-syarahnya."
+  "'Abdul Qahir al-Jurjani": {
+    "ar": "أَبُو بَكْرٍ عَبْدُ الْقَاهِرِ بْنُ عَبْدِ الرَّحْمٰنِ الْجُرْجَانِيُّ",
+    "w": "w. 471 H",
+    "ket": "Imam peletak dasar ilmu balaghah dan ahli nahwu besar bermadzhab Syafi'i dan beraqidah Asy'ari asal Jurjan (Persia). Ia masyhur dengan teori keserasian susunan kalimat (nazhm) dalam membuktikan kemukjizatan Al-Qur'an, dan berbagai nukilannya mengenai ketelitian tata bahasa — termasuk riwayat pendapat sebagian ahli bahasa bahwa illa pada kalimat syahadat bermakna ghair — banyak dirujuk para ulama kalam.",
+    "kt": "Pengarang Dala'il al-I'jaz dan Asrar al-Balaghah; pendiri ilmu ma'ani dan bayan dalam sastra Arab."
   },
-  "Imam ad-Dasuqi": {
-    "ar": "مُحَمَّدُ بْنُ أَحْمَدَ بْنِ عَرَفَةَ الدُّسُوقِيُّ الْمَالِكِيُّ",
-    "w": "w. 1230 H",
-    "ket": "Ahli fikih Maliki, ahli kalam, dan pendidik terkemuka asal Dasuq yang berkiprah lama di Masjid al-Azhar, Mesir. Ia berguru kepada Syaikh 'Ali al-'Adawi dan Syaikh Muhammad al-Amir, dikenal sangat teliti mengurai definisi, membedah struktur kalimat, serta menanggapi keberatan-keberatan logika secara jernih dan sabar bagi para penuntut ilmu di madrasah maupun pesantren.",
-    "kt": "Karya monumentalnya meliputi Hasyiyah ad-Dasuqi 'ala asy-Syarh al-Kabir dalam fikih Maliki dan Hasyiyah 'ala Ummil Barahin."
+  "Abu Bakr ad-Daqqaq": {
+    "ar": "أَبُو بَكْرٍ مُحَمَّدُ بْنُ مُحَمَّدٍ الدَّقَّاقُ الشَّافِعِيُّ",
+    "w": "w. 392 H",
+    "ket": "Ahli fikih dan ushul fiqh terkemuka dari mazhab Syafi'i yang hidup pada abad keempat Hijriah dan dikenal memiliki ketajaman analisis kaidah dalalah lafaz. Namanya masyhur di hampir seluruh kitab ushul fiqh karena pendapatnya yang tersendiri — bersama sebagian ulama Hanabilah — dalam menerima mafhum laqab (penunjukan makna kebalikan dari sekadar penyebutan nama benda atau tokoh), pendapat yang ditolak oleh mayoritas ulama ushul.",
+    "kt": "Ahli ushul fiqh mazhab Syafi'i abad ke-4 H; masyhur dengan pendapatnya mengenai mafhum laqab."
   },
-  "Imam al-Asy'ari": {
-    "ar": "أَبُو الْحَسَنِ عَلِيُّ بْنُ إِسْمَاعِيلَ الْأَشْعَرِيُّ الْبَصْرِيُّ",
-    "w": "260–324 H",
-    "ket": "Imam besar ilmu kalam Ahlussunnah wal Jama'ah yang lahir di Bashrah dan wafat di Baghdad. Pada masa mudanya ia lama mendalami pemikiran Mu'tazilah di bawah asuhan ayah tirinya, Abu 'Ali al-Jubba'i, sebelum kembali secara terbuka membela jalan Ahlussunnah. Ia memadukan keteguhan berpegang pada Al-Qur'an dan Sunnah dengan kecermatan argumentasi akal untuk menjaga kemurnian aqidah umat.",
-    "kt": "Penulis al-Ibanah 'an Ushul ad-Diyanah, al-Luma', dan Maqalat al-Islamiyyin; nisbah utama aliran aqidah Asy'ariyyah."
-  },
-  "Imam al-Maturidi": {
-    "ar": "أَبُو مَنْصُورٍ مُحَمَّدُ بْنُ مُحَمَّدِ بْنِ مَحْمُودٍ الْمَاتُرِيدِيُّ السَّمَرْقَنْدِيُّ",
-    "w": "w. 333 H",
-    "ket": "Imam besar aqidah Ahlussunnah wal Jama'ah asal Samarkand (Asia Tengah) yang tumbuh dalam tradisi ilmu Imam Abu Hanifah. Bersama Imam al-Asy'ari, ia merumuskan benteng aqidah yang kokoh menghadapi kelompok menyimpang pada masanya. Meski terdapat beberapa perbedaan rincian istilah dan cabang pembahasan dengan kalangan Asy'ariyyah, keduanya berada dalam satu rumah besar Ahlussunnah wal Jama'ah.",
-    "kt": "Penulis Kitab at-Tauhid dan tafsir besar Ta'wilat Ahl as-Sunnah; rujukan utama madzhab aqidah Maturidiyyah."
-  },
-  "Imam al-Haramain al-Juwaini": {
-    "ar": "أَبُو الْمَعَالِي عَبْدُ الْمَلِكِ بْنُ عَبْدِ اللَّهِ الْجُوَيْنِيُّ",
-    "w": "419–478 H",
-    "ket": "Ulama terkemuka dalam fikih Syafi'i, ushul fiqh, dan ilmu kalam yang dijuluki Imam al-Haramain karena pernah lama menetap dan mengajar di Makkah serta Madinah. Sepulang ke Naisabur ia memimpin Madrasah Nizhamiyyah dan mendidik banyak ulama besar, termasuk Hujjatul Islam al-Ghazali. Pemikirannya banyak menjadi jembatan yang mematangkan kaidah hukum akal dalam tradisi Asy'ariyyah.",
-    "kt": "Pengarang kitab al-Irsyad, al-Burhan fi Ushul al-Fiqh, dan Nihayat al-Mathlab; guru utama Imam al-Ghazali."
-  },
-  "Imam al-Ghazali": {
-    "ar": "أَبُو حَامِدٍ مُحَمَّدُ بْنُ مُحَمَّدٍ الْغَزَالِيُّ الطُّوسِيُّ",
-    "w": "450–505 H",
-    "ket": "Hujjatul Islam asal Thus (Khurasan), faqih besar madzhab Syafi'i, ahli ushul fiqh, ahli kalam, dan pembaharu tasawuf Sunni. Sebagai murid paling menonjol dari Imam al-Haramain al-Juwaini, ia piawai menjelaskan kelemahan klaim kausalitas mutlak para filsuf alamiah dalam Tahafut al-Falasifah serta menyatukan ketepatan aqidah dengan penyucian hati yang membumi bagi masyarakat luas.",
-    "kt": "Pengarang Ihya' 'Ulumiddin, al-Iqtishad fil-I'tiqad, al-Mustashfa, dan Tahafut al-Falasifah."
-  },
-  "Imam Fakhruddin ar-Razi": {
-    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ عُمَرَ فَخْرُ الدِّينِ الرَّازِيُّ",
-    "w": "544–606 H",
-    "ket": "Imam besar bidang tafsir, ushul fiqh, dan ilmu kalam bermadzhab Syafi'i yang lahir di Rayy dan wafat di Herat. Ia sangat masyhur dengan ketajaman menguraikan berbagai kemungkinan makna ayat, mengajukan keberatan yang paling kuat lalu menjawabnya secara sistematis, sehingga uraiannya banyak dikutip dalam kitab-kitab syarah dan hasyiyah aqidah sesudahnya, termasuk oleh Imam ad-Dasuqi.",
-    "kt": "Penulis tafsir besar Mafatih al-Ghaib, al-Mahshul dalam ushul fiqh, serta Lawami' al-Bayyinat."
-  },
-  "Imam al-Qarafi": {
-    "ar": "شِهَابُ الدِّينِ أَحْمَدُ بْنُ إِدْرِيسَ الْقَرَافِيُّ الْمَالِكِيُّ",
-    "w": "w. 684 H",
-    "ket": "Ulama besar ushul fiqh dan fikih madzhab Maliki yang lama mengajar di Mesir dan dikenal sangat piawai memetakan perbedaan halus antar-kaidah hukum. Catatan-catatannya tentang pembagian hukum syar'i, syarat, sebab, penghalang, serta macam-macam keabsahan suatu perkara — baik secara akal, adat, maupun syariat — menjadi rujukan pokok para penyusun hasyiyah aqidah sesudahnya.",
-    "kt": "Pengarang al-Furuq, adz-Dzakhirah, dan Syarh Tanqih al-Fushul; pakar pembeda kaidah dalam madzhab Maliki."
-  },
-  "Imam at-Taftazani": {
-    "ar": "سَعْدُ الدِّينِ مَسْعُودُ بْنُ عُمَرَ التَّفْتَازَانِيُّ",
-    "w": "722–793 H",
-    "ket": "Ulama serba bisa asal Khurasan yang sangat berpengaruh dalam ilmu kalam, balaghah, ushul fiqh, nahwu, dan mantiq. Karya-karya syarahnya terkenal padat, adil dalam menimbang silang pendapat Asy'ariyyah dan Maturidiyyah, serta menjadi buku ajar utama di berbagai pusat keilmuan Islam sejak abad kedelapan Hijriah hingga hari ini. Ia kerap disapa singkat dengan sebutan as-Sa'd dalam kitab hasyiyah.",
-    "kt": "Penulis Syarh al-'Aqa'id an-Nasafiyyah, Syarh al-Maqashid, dan al-Muthawwal."
-  },
-  "Abu Ishaq al-Isfarayini": {
-    "ar": "أَبُو إِسْحَاقَ إِبْرَاهِيمُ بْنُ مُحَمَّدٍ الْإِسْفَرَايِينِيُّ",
-    "w": "w. 418 H",
-    "ket": "Tokoh terkemuka generasi awal madzhab Asy'ari sekaligus ahli fikih dan ushul fiqh Syafi'i yang bergelar al-Ustadz. Ia sezaman dengan Imam al-Baqillani dan Ibn Furaq, serta gigih membela manhaj Ahlussunnah di Naisabur dan Baghdad. Imam ad-Dasuqi menegaskan kehati-hatian ketika sebagian penulis menisbahkan pendapat tentang bergabungnya dua daya pencipta kepada beliau, sebab beliau berlepas diri darinya.",
-    "kt": "Ulama besar Asy'ariyyah berjuluk al-Ustadz; guru terkemuka dalam ushul fiqh dan ilmu kalam di Naisabur."
-  },
-  "Imam as-Suyuthi": {
-    "ar": "جَلَالُ الدِّينِ عَبْدُ الرَّحْمٰنِ بْنُ أَبِي بَكْرٍ السُّيُوطِيُّ",
-    "w": "849–911 H",
-    "ket": "Ulama produktif asal Mesir yang menguasai tafsir, hadits, ushul fiqh, fikih Syafi'i, bahasa Arab, dan sejarah. Berbagai ringkasan, kaidah kebahasaan, serta rumusan definisinya kerap dikutip ulama belakangan untuk meluruskan pengertian istilah — di antaranya penjelasannya tentang hakikat kezaliman sebagai tindakan di luar hak dan wilayah kekuasaan sendiri.",
-    "kt": "Pengarang ratusan karya, di antaranya al-Itqan fi 'Ulum al-Qur'an, al-Asybah wan-Nazha'ir, dan Tafsir al-Jalalain."
-  },
-  "Imam al-Baqillani": {
-    "ar": "أَبُو بَكْرٍ مُحَمَّدُ بْنُ الطَّيِّبِ الْبَاقِلَّانِيُّ",
-    "w": "w. 403 H",
-    "ket": "Qadhi besar bermadzhab Maliki asal Bashrah yang menetap di Baghdad dan menjadi penerus utama pengukuhan madzhab Asy'ariyyah setelah wafatnya Imam al-Asy'ari. Ia berperan besar menata pembagian hukum akal, dalil kebaharuan alam, pembahasan sifat-sifat Allah, dan sanggahan sistematis terhadap berbagai pandangan keliru dengan ketajaman nalar yang diakui lawan maupun kawan.",
-    "kt": "Penulis at-Tamhid, al-Inshaf, dan I'jaz al-Qur'an; tokoh kunci peletak kerangka ilmu kalam Asy'ariyyah."
-  },
-  "Abu Hurairah": {
-    "ar": "أَبُو هُرَيْرَةَ عَبْدُ الرَّحْمٰنِ بْنُ صَخْرٍ الدَّوْسِيُّ",
-    "w": "w. 59 H",
-    "ket": "Sahabat mulia radhiyallahu 'anhu asal kabilah Daus di Yaman yang memeluk Islam pada tahun Khaibar (7 H), lalu mendampingi Rasulullah ﷺ dengan sangat tekun bersama Ahlush-Shuffah. Berkat doa khusus Nabi ﷺ bagi kekuatan hafalannya, beliau menjadi sahabat yang paling banyak meriwayatkan hadits — termasuk riwayat-riwayat tentang keutamaan kalimat tauhid, syafaat, dan sifat-sifat keimanan yang dikutip Imam as-Sanusi.",
-    "kt": "Sahabat perawi hadits terbanyak dalam Islam; rujukan utama banyak hadits aqidah dalam Shahih al-Bukhari dan Muslim."
+  "Abu Bakr al-Bazzar": {
+    "ar": "أَبُو بَكْرٍ أَحْمَدُ بْنُ عَمْرٍو الْبَزَّارُ الْبَصْرِيُّ",
+    "w": "210–292 H",
+    "ket": "Hafizh hadits dan ahli kritik sanad asal Bashrah yang merantau ke berbagai negeri untuk meriwayatkan hadits sebelum menetap di Ramlah. Karya besarnya al-Bahr az-Zakhkhar (yang masyhur disebut Musnad al-Bazzar) tidak hanya menghimpun riwayat berdasarkan nama sahabat, tetapi juga mencatat keunikan jalur (tafarud) dan cacat sanadnya, sehingga sering dijadikan acuan para ahli takhrij hadits.",
+    "kt": "Penyusun al-Bahr az-Zakhkhar (Musnad al-Bazzar), rujukan penting dalam pelacakan sanad dan 'ilal hadits."
   },
   "Abu Dzarr al-Ghifari": {
     "ar": "أَبُو ذَرٍّ جُنْدُبُ بْنُ جُنَادَةَ الْغِفَارِيُّ",
@@ -83,11 +23,23 @@
     "ket": "Sahabat senior radhiyallahu 'anhu dari Bani Ghifar yang termasuk generasi paling awal masuk Islam di Makkah. Beliau terkenal sangat jujur dalam ucapan, zuhud terhadap kemewahan dunia, dan teguh menyuarakan kebenaran. Beliau meriwayatkan hadits masyhur tentang kabar gembira bagi siapa saja yang wafat dalam keadaan mengucap La ilaha illallah secara tulus.",
     "kt": "Sahabat agung perawi hadits keutamaan kalimat tauhid dan pengingat kesederhanaan hidup bagi kaum muslimin."
   },
-  "'Itban bin Malik": {
-    "ar": "عِتْبَانُ بْنُ مَالِكٍ الْأَنْصَارِيُّ السَّالِمِيُّ",
-    "w": "w. masa Mu'awiyah",
-    "ket": "Sahabat Anshar radhiyallahu 'anhu dari Bani Salim yang ikut serta dalam Perang Badar dan dikenal menjadi imam shalat bagi kaumnya hingga penglihatannya melemah. Rasulullah ﷺ pernah mengunjungi rumahnya untuk shalat di salah satu sudut yang dijadikan tempat shalatnya; dari peristiwa mulia inilah diriwayatkan hadits shahih bahwa Allah mengharamkan neraka atas orang yang mengucapkan La ilaha illallah demi mengharap ridha-Nya.",
-    "kt": "Sahabat ahli Badar; perawi hadits shahih tentang pengharaman neraka bagi pengucap kalimat tauhid yang ikhlas."
+  "Abu Hasyim al-Jubba'i": {
+    "ar": "أَبُو هَاشِمٍ عَبْدُ السَّلَامِ بْنُ مُحَمَّدٍ الْجُبَّائِيُّ",
+    "w": "277–321 H",
+    "ket": "Tokoh besar aliran Mu'tazilah aliran Bashrah sekaligus putra dari Abu 'Ali al-Jubba'i yang sangat dikenal dalam sejarah ilmu kalam sebagai penggagas teori al-ahwal (keadaan perantara antara ada dan tiada) untuk menjelaskan sifat-sifat Allah. Meski banyak pendapatnya disanggah oleh para imam Ahlussunnah, berbagai perumusan istilah mantiq dan kalam yang ia cetuskan — termasuk pembahasannya mengenai hakikat sifat lemah dan kaidah perlawanan sifat — sering dikutip dan dikritik dalam kitab-kitab syarah dan hasyiyah tauhid.",
+    "kt": "Pemuka aliran Bahsyamiyyah dari Mu'tazilah Bashrah; penggagas konsep al-ahwal yang banyak dibahas dalam ilmu kalam."
+  },
+  "Abu Hurairah": {
+    "ar": "أَبُو هُرَيْرَةَ عَبْدُ الرَّحْمٰنِ بْنُ صَخْرٍ الدَّوْسِيُّ",
+    "w": "w. 59 H",
+    "ket": "Sahabat mulia radhiyallahu 'anhu asal kabilah Daus di Yaman yang memeluk Islam pada tahun Khaibar (7 H), lalu mendampingi Rasulullah ﷺ dengan sangat tekun bersama Ahlush-Shuffah. Berkat doa khusus Nabi ﷺ bagi kekuatan hafalannya, beliau menjadi sahabat yang paling banyak meriwayatkan hadits — termasuk riwayat-riwayat tentang keutamaan kalimat tauhid, syafaat, dan sifat-sifat keimanan yang dikutip Imam as-Sanusi.",
+    "kt": "Sahabat perawi hadits terbanyak dalam Islam; rujukan utama banyak hadits aqidah dalam Shahih al-Bukhari dan Muslim."
+  },
+  "Abu Ishaq al-Isfarayini": {
+    "ar": "أَبُو إِسْحَاقَ إِبْرَاهِيمُ بْنُ مُحَمَّدٍ الْإِسْفَرَايِينِيُّ",
+    "w": "w. 418 H",
+    "ket": "Tokoh terkemuka generasi awal madzhab Asy'ari sekaligus ahli fikih dan ushul fiqh Syafi'i yang bergelar al-Ustadz. Ia sezaman dengan Imam al-Baqillani dan Ibn Furaq, serta gigih membela manhaj Ahlussunnah di Naisabur dan Baghdad. Imam ad-Dasuqi menegaskan kehati-hatian ketika sebagian penulis menisbahkan pendapat tentang bergabungnya dua daya pencipta kepada beliau, sebab beliau berlepas diri darinya.",
+    "kt": "Ulama besar Asy'ariyyah berjuluk al-Ustadz; guru terkemuka dalam ushul fiqh dan ilmu kalam di Naisabur."
   },
   "Abu Umamah al-Bahili": {
     "ar": "أَبُو أُمَامَةَ صُدَيُّ بْنُ عَجْلَانَ الْبَاهِلِيُّ",
@@ -95,59 +47,11 @@
     "ket": "Sahabat Nabi ﷺ radhiyallahu 'anhu yang ikut dalam Bai'at ar-Ridhwan, kemudian menetap di negeri Syam (Himsh) hingga wafat sebagai sahabat terakhir yang wafat di wilayah tersebut. Beliau banyak meriwayatkan hadits seputar keutamaan dzikir, Al-Qur'an, dan hakikat iman yang kerap dikutip dalam kitab-kitab syarah tauhid dan adab.",
     "kt": "Sahabat perawi banyak hadits dzikir dan iman; wafat di Himsh sebagai sahabat terakhir di negeri Syam."
   },
-  "Imam al-Bukhari": {
-    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ إِسْمَاعِيلَ الْبُخَارِيُّ",
-    "w": "194–256 H",
-    "ket": "Amirul Mu'minin dalam ilmu hadits asal Bukhara yang menghabiskan hidupnya merantau ke berbagai pusat ilmu Islam untuk menyaring riwayat-riwayat shahih dari Rasulullah ﷺ. Ketelitian syarat sanad dan pemahaman fikih serta aqidah yang beliau tuangkan dalam judul-judul bab kitabnya menjadikannya rujukan tertinggi dalam pembuktian hadits-hadits pokok agama.",
-    "kt": "Penyusun al-Jami' ash-Shahih (Shahih al-Bukhari), kitab paling shahih setelah Al-Qur'an."
-  },
-  "Imam Muslim": {
-    "ar": "أَبُو الْحُسَيْنِ مُسْلِمُ بْنُ الْحَجَّاجِ النَّيْسَابُورِيُّ",
-    "w": "204–261 H",
-    "ket": "Imam besar ahli hadits asal Naisabur dan murid terkemuka Imam al-Bukhari yang sangat teliti menghimpun jalur-jalur sanad satu hadits dalam satu tempat. Kitab Shahih-nya juga pernah disyarahi oleh Imam as-Sanusi sendiri dalam Mukmil Ikmal al-Ikmal, sehingga hadits-hadits aqidah dan iman di dalamnya sangat akrab dengan gaya pembahasan Ummul Barahin.",
-    "kt": "Penyusun Shahih Muslim; rujukan pokok hadits-hadits iman, tauhid, dan keutamaan kalimat syahadat."
-  },
-  "Imam an-Nawawi": {
-    "ar": "أَبُو زَكَرِيَّا يَحْيَىٰ بْنُ شَرَفٍ النَّوَوِيُّ",
-    "w": "631–676 H",
-    "ket": "Imam besar madzhab Syafi'i, ahli hadits, dan pembimbing rohani asal Nawa (Suriah) yang menetap di Damaskus. Ketajaman syarahnya atas hadits-hadits iman, takwil nash sifat secara lurus sesuai manhaj Ahlussunnah, serta kejujurannya menilai derajat riwayat menjadikan karyanya salah satu pegangan utama para pensyarah kitab aqidah sesudahnya.",
-    "kt": "Penulis al-Minhaj Syarh Shahih Muslim, Riyadhush-Shalihin, al-Adzkar, dan Minhaj ath-Thalibin."
-  },
-  "Imam Malik": {
-    "ar": "أَبُو عَبْدِ اللَّهِ مَالِكُ بْنُ أَنَسٍ الْأَصْبَحِيُّ الْمَدَنِيُّ",
-    "w": "93–179 H",
-    "ket": "Imam Darul Hijrah (Madinah), pendiri madzhab fikih Maliki, dan guru besar para imam hadits serta fikih. Baik Imam as-Sanusi maupun Imam ad-Dasuqi adalah ulama bermadzhab Maliki, sehingga pandangan fikih dan keteguhan Imam Malik dalam menjaga kesucian aqidah salaf — termasuk sikap tenang menolak penyerupaan Allah dengan makhluk — sangat mewarnai tradisi keilmuan mereka.",
-    "kt": "Pendiri madzhab Maliki dan penyusun al-Muwaththa'; rujukan utama fikih dan aqidah salaf di Madinah."
-  },
-  "Imam asy-Syafi'i": {
-    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ إِدْرِيسَ الشَّافِعِيُّ",
-    "w": "150–204 H",
-    "ket": "Imam besar pendiri madzhab Syafi'i dan peletak pertama sistematika ilmu ushul fiqh yang lahir di Gaza, belajar kepada Imam Malik di Madinah, lalu wafat di Mesir. Keteguhannya menjaga kedudukan Sunnah serta kecermatannya membedakan kaidah bahasa Arab dan hukum syar'i banyak menjadi rujukan dalam pembahasan hukum syar'i, kenabian, dan dalil wahyu.",
-    "kt": "Penulis ar-Risalah dan al-Umm; peletak dasar ilmu ushul fiqh dan pendiri madzhab Syafi'i."
-  },
-  "Imam Abu Hanifah": {
-    "ar": "أَبُو حَنِيفَةَ النُّعْمَانُ بْنُ ثَابِتٍ الْكُوفِيُّ",
-    "w": "80–150 H",
-    "ket": "Imam Agung (al-Imam al-A'zham) pendiri madzhab Hanafi asal Kufah yang terkenal sangat tajam dalam fikih sekaligus perintis perumusan pokok-pokok aqidah Ahlussunnah menghadapi aliran Khawarij, Qadariyyah, dan Jahmiyyah. Pemikiran aqidahnya kemudian disusun secara sistematis oleh Imam al-Maturidi dan menjadi satu dari dua pilar utama aqidah Ahlussunnah wal Jama'ah.",
-    "kt": "Pendiri madzhab Hanafi; perintis rumusan pokok aqidah Ahlussunnah yang diwariskan melalui al-Fiqh al-Akbar."
-  },
-  "al-Hafizh al-'Iraqi": {
-    "ar": "زَيْنُ الدِّينِ عَبْدُ الرَّحِيمِ بْنُ الْحُسَيْنِ الْعِرَاقِيُّ",
-    "w": "725–806 H",
-    "ket": "Hafizh hadits terkemuka abad kedelapan Hijriah di Mesir, guru utama al-Hafizh Ibnu Hajar al-'Asqalani. Ia sangat masyhur lewat penelitian derajat hadits-hadits yang beredar di kitab-kitab tasawuf dan nasihat, serta catatan-catatannya tentang hukum syariat dan riwayat kenabian yang sering dirujuk ulama belakangan termasuk dalam syarah dan hasyiyah Ummul Barahin.",
-    "kt": "Penyusun Alfiyyah al-'Iraqi dalam ilmu hadits dan al-Mughni 'an Haml al-Asfar (takhrij Ihya')."
-  },
-  "Ibnu Dihaq": {
-    "ar": "أَبُو إِسْحَاقَ إِبْرَاهِيمُ بْنُ يُوسُفَ ابْنُ الدِّهَاقِ ابْنُ الْمَرْأَةِ",
-    "w": "w. 611 H",
-    "ket": "Ulama besar aqidah Asy'ariyyah, ushul fiqh, dan tasawuf asal Andalusia (Malaga) yang dikenal pula dengan julukan Ibnu al-Mar'ah. Ia menulis syarah besar atas kitab al-Irsyad karya Imam al-Haramain al-Juwaini serta kitab syarah atas al-Asma' al-Husna; analisis kalamnya yang cermat kerap dikutip langsung oleh Imam as-Sanusi dalam syarah Ummul Barahin.",
-    "kt": "Penulis syarah atas al-Irsyad karya al-Juwaini; salah satu rujukan kalam penting Imam as-Sanusi."
-  },
-  "Nazhir al-Jaisy": {
-    "ar": "مُحِبُّ الدِّينِ مُحَمَّدُ بْنُ يُوسُفَ نَاظِرُ الْجَيْشِ",
-    "w": "700–778 H",
-    "ket": "Ahli nahwu, fikih Syafi'i, dan bahasa Arab terkemuka asal Mesir yang pernah menjabat sebagai pengawas administrasi tentara (Nazhir al-Jaisy) sehingga masyhur dengan gelar tersebut. Uraian tata bahasanya yang sangat teliti — termasuk pembahasan struktur kalimat syahadat dan makna lafaz dalam syarah Tashil — dikutip oleh Imam as-Sanusi dan Imam ad-Dasuqi.",
-    "kt": "Pengarang Tamhid al-Qawa'id bi Syarh Tashil al-Fawa'id; pakar nahwu rujukan Imam as-Sanusi."
+  "Abu Zaid al-Qurthubi": {
+    "ar": "أَبُو زَيْدٍ عَبْدُ الرَّحْمٰنِ بْنُ مُحَمَّدٍ الْقُرْطُبِيُّ الْمَالِكِيُّ",
+    "w": "w. abad ke-6/7 H",
+    "ket": "Ulama shalih bermadzhab Maliki asal Kordoba (Andalusia) yang masyhur dalam literatur syarah tauhid dan kitab-kitab dzikir melalui kisahnya yang dinukil Imam al-Yafi'i dan Imam as-Sanusi. Dalam kisah tersebut beliau meneladankan sikap hati-hati terhadap klaim kasyaf seorang pemuda sebelum teruji, sekaligus kesungguhannya mengamalkan wirid kalimat tauhid demi mengharap rahmat Allah bagi diri dan keluarganya.",
+    "kt": "Ulama Maliki Andalusia yang kisahnya tentang dzikir tahlil 70.000 kali dinukil Imam al-Yafi'i dan Imam as-Sanusi."
   },
   "ad-Damamini": {
     "ar": "بَدْرُ الدِّينِ مُحَمَّدُ بْنُ أَبِي بَكْرٍ الدَّمَامِينِيُّ الْمَالِكِيُّ",
@@ -155,23 +59,119 @@
     "ket": "Ulama bahasa Arab, sastra, dan fikih Maliki asal Iskandariyah (Mesir) yang pernah mengajar di al-Azhar lalu merantau ke Yaman dan India hingga wafat di sana. Ulasan nahwu dan balaghahnya atas Mughni al-Labib dan al-Tashil sangat tajam, sehingga kerap dirujuk oleh Imam as-Sanusi dan Imam ad-Dasuqi saat mengurai susunan kalimat tauhid.",
     "kt": "Penulis Tuhfat al-Gharib 'ala Mughni al-Labib dan Ta'liq al-Fara'id 'ala Tashil al-Fawa'id."
   },
-  "Imam as-Saktani": {
-    "ar": "أَبُو مَهْدِي عِيسَىٰ بْنُ عَبْدِ الرَّحْمٰنِ السَّكْتَانِيُّ",
-    "w": "w. 1062 H",
-    "ket": "Qadhi besar dan ahli kalam bermadzhab Maliki asal Maroko (Marrakech) yang sangat menguasai khazanah karya-karya aqidah Imam as-Sanusi. Catatan pinggir (hasyiyah) beliau atas syarah ash-Shughra (Ummul Barahin) menjadi salah satu sumber utama yang sering dikutip dan didiskusikan oleh Imam ad-Dasuqi di hampir seluruh pasal.",
-    "kt": "Penyusun Hasyiyah as-Saktani 'ala Syarh Ummil Barahin; rujukan penting Imam ad-Dasuqi."
+  "al-Akhfasy al-Ausath": {
+    "ar": "أَبُو الْحَسَنِ سَعِيدُ بْنُ مَسْعَدَةَ الْأَخْفَشُ الْأَوْسَطُ",
+    "w": "w. 215 H",
+    "ket": "Ahli nahwu dan bahasa Arab terkemuka dari Bashrah yang merupakan murid paling menonjol dari Sibawaih sekaligus penerus utama kitab gurunya. Ia memiliki sejumlah pilihan i'rab yang berbeda dari Sibawaih dan banyak dibahas dalam kitab tafsir serta ilmu kalam, antara lain pendapatnya bahwa la nafi lil-jins tetap beramal merafa'kan khabar meskipun isimnya berbentuk mufrad yang mabni.",
+    "kt": "Murid utama Sibawaih dan pengarang Ma'ani al-Qur'an; tokoh kunci mazhab nahwu Bashrah."
   },
-  "Syaikh 'Ali al-'Adawi": {
-    "ar": "أَبُو الْحَسَنِ عَلِيُّ بْنُ أَحْمَدَ الصَّعِيدِيُّ الْعَدَوِيُّ الْمَالِكِيُّ",
-    "w": "1112–1189 H",
-    "ket": "Ulama besar madzhab Maliki dan guru terkemuka di Masjid al-Azhar, Kairo, yang menjadi guru langsung Imam ad-Dasuqi. Beliau dikenal sangat berwibawa dalam membela kebenaran, tajam dalam mengajar fikih maupun aqidah, dan sering disebut oleh Imam ad-Dasuqi dalam Hasyiyah-nya dengan ungkapan penghormatan 'Syaikhuna al-'Allamah al-'Adawi'.",
-    "kt": "Guru utama Imam ad-Dasuqi; penulis Hasyiyah al-'Adawi 'ala Kifayat ath-Thalib dan atas syarah al-Kharsyi."
+  "al-Hafizh al-'Iraqi": {
+    "ar": "زَيْنُ الدِّينِ عَبْدُ الرَّحِيمِ بْنُ الْحُسَيْنِ الْعِرَاقِيُّ",
+    "w": "725–806 H",
+    "ket": "Hafizh hadits terkemuka abad kedelapan Hijriah di Mesir, guru utama al-Hafizh Ibnu Hajar al-'Asqalani. Ia sangat masyhur lewat penelitian derajat hadits-hadits yang beredar di kitab-kitab tasawuf dan nasihat, serta catatan-catatannya tentang hukum syariat dan riwayat kenabian yang sering dirujuk ulama belakangan termasuk dalam syarah dan hasyiyah Ummul Barahin.",
+    "kt": "Penyusun Alfiyyah al-'Iraqi dalam ilmu hadits dan al-Mughni 'an Haml al-Asfar (takhrij Ihya')."
   },
-  "Imam as-Subki": {
-    "ar": "تَاجُ الدِّينِ عَبْدُ الْوَهَّابِ بْنُ عَلِيٍّ السُّبْكِيُّ",
-    "w": "727–771 H",
-    "ket": "Ulama besar ushul fiqh, fikih Syafi'i, sejarah, dan ilmu kalam Asy'ariyyah asal Mesir yang menjabat qadhi agung di Damaskus. Karyanya dalam ushul fiqh (Jam'ul-Jawami') serta pembelaannya atas kesatuan Ahlussunnah antara Asy'ariyyah dan Maturidiyyah dalam kitab-kitabnya sering dirujuk para pensyarah kitab tauhid sesudahnya.",
-    "kt": "Pengarang Jam'ul-Jawami', Thabaqat asy-Syafi'iyyah al-Kubra, dan Nuniyyah as-Subki dalam aqidah."
+  "al-Qadhi 'Abdul Jabbar": {
+    "ar": "الْقَاضِي أَبُو الْحَسَنِ عَبْدُ الْجَبَّارِ بْنُ أَحْمَدَ الْهَمَذَانِيُّ الْمُعْتَزِلِيُّ",
+    "w": "325–415 H",
+    "ket": "Tokoh puncak ilmu kalam aliran Mu'tazilah pada abad keempat dan awal abad kelima Hijriah asal Asadabad yang menjabat sebagai qadhi agung di Rayy. Ia merangkum sistem pemikiran Mu'tazilah secara luas dalam kitab al-Mughni dan Syarh al-Ushul al-Khamsah. Dalam bahasan sam'iyyat akhirat, ia dan para pengikutnya dikenal mengingkari makna zahir jembatan Shirath serta berbeda dengan Ahlussunnah mengenai sejumlah rincian perkara ghaib.",
+    "kt": "Pengarang al-Mughni fi Abwab at-Tauhid wal-'Adl; tokoh utama kalam Mu'tazilah abad ke-4 H."
+  },
+  "al-Ubbadzi": {
+    "ar": "أَبُو الْحَسَنِ عَلِيُّ بْنُ مُحَمَّدٍ الْأُبَّذِيُّ الْأَنْدَلُسِيُّ",
+    "w": "w. 680 H",
+    "ket": "Pakar nahwu terkemuka asal Ubeda di Andalusia yang wafat pada abad ketujuh Hijriah dan masyhur sebagai salah satu guru ahli nahwu besar Abu Hayyan al-Andalusi. Dalam cetakan-cetakan lama namanya kerap pula ditulis al-Ubbadi tanpa titik pada huruf dzal; pendapatnya mengenai keutamaan bacaan nashab atas badal pada susunan istitsna' tanpa keserupaan harakat (musyakalah) banyak dikutip dalam kitab-kitab syarah nahwu dan kalam.",
+    "kt": "Penulis syarah al-Juzuliyyah; ahli nahwu terkemuka Andalusia dan guru Abu Hayyan al-Andalusi."
+  },
+  "Anas bin Malik": {
+    "ar": "أَنَسُ بْنُ مَالِكٍ الْأَنْصَارِيُّ الْخَزْرَجِيُّ",
+    "w": "w. 93 H",
+    "ket": "Sahabat mulia radhiyallahu 'anhu dari kalangan Anshar yang melayani Rasulullah ﷺ selama sepuluh tahun penuh di Madinah sejak usia belia. Berkat doa khusus Nabi ﷺ untuk panjang umur, limpahan harta, dan keberkahan keturunan, beliau hidup hingga hampir seratus tahun dan menetap di Bashrah, menjadi salah satu dari tujuh sahabat perawi hadits terbanyak yang meriwayatkan banyak hadits iman dan akhlak.",
+    "kt": "Pelayan setia Rasulullah ﷺ selama sepuluh tahun; salah satu dari tujuh sahabat perawi hadits terbanyak."
+  },
+  "asy-Syalaubin": {
+    "ar": "أَبُو عَلِيٍّ عُمَرُ بْنُ مُحَمَّدٍ الشَّلَوْبِينُ الْأَزْدِيُّ الْإِشْبِيلِيُّ",
+    "w": "562–645 H",
+    "ket": "Imam ahli nahwu Andalusia pada masanya yang menetap di Sevilla dan mengajar puluhan tahun hingga melahirkan generasi pakar bahasa seperti Ibnu adh-Dha'i' dan Ibnu 'Ushfur. Penjelasannya mengenai kaidah penggantian badal atas dasar kesatuan makna (tawahhum) dalam susunan la nafi lil-jins bersama illa dikutip luas oleh ad-Damamini, Imam as-Sanusi, dan Imam ad-Dasuqi.",
+    "kt": "Pengarang at-Tauthi'ah dan Syarh al-Juzuliyyah; guru besar para pakar nahwu Andalusia."
+  },
+  "az-Zajjaj": {
+    "ar": "أَبُو إِسْحَاقَ إِبْرَاهِيمُ بْنُ السَّرِيِّ الزَّجَّاجُ",
+    "w": "241–311 H",
+    "ket": "Ahli nahwu, bahasa, dan tafsir terkemuka asal Baghdad yang berguru kepada al-Mubarrad dan banyak mengulas rahasia tata bahasa ayat-ayat Al-Qur'an. Dalam analisis kalimat tauhid, ia dikenal dengan pendapat khasnya bahwa isim la nafi lil-jins yang berbentuk mufrad berstatus mu'rab manshub dengan harakat fathah dan dihapus tanwinnya untuk meringankan pengucapan, bukan mabni.",
+    "kt": "Pengarang Ma'ani al-Qur'an wa I'rabuhu; pakar nahwu dan tafsir aliran Bashrah di Baghdad."
+  },
+  "az-Zamakhsyari": {
+    "ar": "أَبُو الْقَاسِمِ مَحْمُودُ بْنُ عُمَرَ الزَّمَخْشَرِيُّ الْخُوَارِزْمِيُّ",
+    "w": "467–538 H",
+    "ket": "Ahli bahasa Arab, balaghah, nahwu, dan tafsir asal Khawarizm yang bergelar Jarullah karena lama bermukim di Makkah. Walaupun dalam masalah aqidah ia menganut madzhab Mu'tazilah yang dikritik tegas oleh ulama Ahlussunnah, kecermatan analisis kebahasaan dan balaghahnya dalam kitab tafsir al-Kasysyaf tetap banyak dikutip secara selektif oleh para mufasir dan pensyarah aqidah, seperti Imam ad-Dasuqi pada pembahasan makna ash-Shamad dan ungkapan kinayah Al-Qur'an.",
+    "kt": "Pengarang tafsir al-Kasysyaf dan al-Mufashshal dalam nahwu; pakar balaghah yang sering dirujuk secara kritis dalam tafsir."
+  },
+  "Burhanuddin al-Laqqani": {
+    "ar": "بُرْهَانُ الدِّينِ إِبْرَاهِيمُ بْنُ إِبْرَاهِيمَ اللَّقَّانِيُّ الْمَالِكِيُّ",
+    "w": "w. 1041 H",
+    "ket": "Ulama besar al-Azhar bermadzhab Maliki yang menjadi salah satu tokoh utama pengajaran tauhid Asy'ariyyah di Mesir pada abad kesebelas Hijriah. Melalui nazham tauhid dan berbagai syarahnya, ia merangkum kaidah-kaidah kalam Ahlussunnah secara jernih dan adil, termasuk membela para ulama muta'akhkhirin yang mengutip argumen filsuf semata-mata untuk membantahnya.",
+    "kt": "Pengarang nazham aqidah masyhur Jauharatut-Tauhid dan syarahnya Hidayatul-Murid."
+  },
+  "Ibnu 'Abdil Barr": {
+    "ar": "أَبُو عُمَرَ يُوسُفُ بْنُ عَبْدِ اللَّهِ ابْنُ عَبْدِ الْبَرِّ النَّمَرِيُّ الْقُرْطُبِيُّ",
+    "w": "368–463 H",
+    "ket": "Hafizh hadits agung dan ahli fikih Maliki asal Cordoba yang digelari Hafizh al-Maghrib karena keluasan penguasaannya atas sanad, matan hadits, dan perbedaan pendapat fuqaha. Karya-karya syarahnya atas al-Muwaththa' Imam Malik menjadi sandaran para ulama belakangan dalam meneliti hadits-hadits aqidah dan hukum, termasuk pendapatnya mengenai kekhususan pertanyaan fitnah kubur bagi umat Nabi Muhammad ﷺ.",
+    "kt": "Pengarang at-Tamhid, al-Istidzkar, dan al-Isti'ab; hafizh hadits terbesar di kawasan Barat Islam."
+  },
+  "Ibnu 'Arafah": {
+    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ مُحَمَّدِ بْنِ عَرَفَةَ الْوَرْغَمِيُّ التُّونِسِيُّ",
+    "w": "w. 803 H",
+    "ket": "Imam besar madzhab Maliki, ahli fikih, mantiq, ushul, dan ilmu kalam dari Tunisia yang menjadi rujukan utama ulama Afrika Utara sebelum masa Imam as-Sanusi. Ia terkenal sangat ketat dalam merumuskan definisi-definisi ilmiah (<em>hudud</em>) dalam fikih dan kalam, serta menyusun <em>al-Mukhtashar al-Kalami</em> yang kerap dikutip oleh para pensyarah aqidah termasuk Imam ad-Dasuqi.",
+    "kt": "Imam Maliki Tunisia ahli definisi fikih dan kalam, pengarang al-Mukhtashar al-Fiqhi dan al-Kalami."
+  },
+  "Ibnu 'Atha'illah as-Sakandari": {
+    "ar": "تَاجُ الدِّينِ أَحْمَدُ بْنُ مُحَمَّدِ بْنِ عَبْدِ الْكَرِيمِ ابْنُ عَطَاءِ اللَّهِ السَّكَنْدَرِيُّ",
+    "w": "w. 709 H",
+    "ket": "Ulama terkemuka bermadzhab Maliki asal Iskandariyah (Mesir) yang lama mengajar di Masjid al-Azhar dan dikenal luas sebagai ahli fikih, ahli ilmu kalam, serta pembimbing rohani penerus jalan Imam Abu al-Hasan asy-Syadzili dan Syaikh Abu al-'Abbas al-Mursi. Kalimat-kalimat hikmahnya yang padat tauhid dan ketulusan penghambaan sangat akrab di kalangan ulama Maghrib dan Mesir, termasuk Imam as-Sanusi yang menukil riwayat darinya untuk menggambarkan keagungan Kalam Allah dibanding perkataan makhluk.",
+    "kt": "Pengarang al-Hikam al-'Atha'iyyah, Latha'if al-Minan, dan at-Tanwir fi Isqath at-Tadbir."
+  },
+  "Ibnu Abi Jamrah": {
+    "ar": "أَبُو مُحَمَّدٍ عَبْدُ اللَّهِ بْنُ سَعْدِ بْنِ أَبِي جَمْرَةَ الْأَزْدِيُّ",
+    "w": "w. 699 H",
+    "ket": "Ulama besar hadits, fikih Maliki, dan tasawuf sunni kelahiran Andalusia yang kemudian menetap dan wafat di Mesir. Ia dikenal luas karena ketekunan ibadah, kewara'an, serta kedalaman pemahamannya terhadap hadits Nabi ﷺ. Dalam masalah aqidah, ia termasuk ulama yang memandang iman orang awam yang mantap sudah sah dan menyusun dalil secara rinci merupakan penyempurna keimanan.",
+    "kt": "Penyusun ringkasan Shahih al-Bukhari berjudul Jam' an-Nihayah dan syarahnya Bahjat an-Nufus."
+  },
+  "Ibnu adh-Dha'i'": {
+    "ar": "أَبُو الْحَسَنِ عَلِيُّ بْنُ مُحَمَّدٍ ابْنُ الضَّائِعِ الْإِشْبِيلِيُّ",
+    "w": "w. 680 H",
+    "ket": "Ahli nahwu terkemuka asal Sevilla (Andalusia) dan salah satu murid utama Abu 'Ali asy-Syalaubin. Ia dikenal tajam meneliti persoalan-persoalan pelik ilmu nahwu dan mengkritisi berbagai rumusan lama, di antaranya pandangannya yang sangat dihargai ulama bahwa badal dalam susunan istitsna' sejatinya merupakan jenis badal tersendiri yang lebih dekat kepada badal kull daripada badal ba'dh.",
+    "kt": "Penulis Syarh al-Jumal karya az-Zajjaji dan catatan kritis atas kitab Sibawaih; tokoh nahwu Andalusia."
+  },
+  "Ibnu al-'Arabi": {
+    "ar": "الْقَاضِي أَبُو بَكْرٍ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ بْنِ الْعَرَبِيِّ الْمَعَافِرِيُّ",
+    "w": "w. 543 H",
+    "ket": "Ulama besar bermadzhab Maliki asal Sevilla, Andalusia, yang menimba ilmu di Timur Islam termasuk kepada Imam al-Ghazali sebelum kembali menjadi hakim dan rujukan utama ilmu tafsir, hadits, ushul fiqh, dan kalam Asy'ariyyah. Imam ad-Dasuqi membedakannya secara tegas dari sufi Muhyiddin Ibnu 'Arabi dengan memberi imbuhan alif-lam ('Ibnu al-'Arabi') pada sang qadhi ahli fikih ini.",
+    "kt": "Pengarang al-Mutawassith fil-I'tiqad, Ahkam al-Qur'an, dan 'Aridhat al-Ahwadzi syarah Sunan at-Tirmidzi."
+  },
+  "Ibnu al-Fakihani": {
+    "ar": "تَاجُ الدِّينِ عُمَرُ بْنُ عَلِيٍّ اللَّخْمِيُّ الْفَاكِهَانِيُّ",
+    "w": "654–734 H",
+    "ket": "Ahli fikih madzhab Maliki, ahli nahwu, dan pensyarah hadits asal Iskandariyah (Mesir) yang pernah mengajar di negerinya serta melakukan perjalanan ilmiah ke Damaskus dan Hijaz. Karya-karya fikih dan dzikirnya dikenal lugas serta teliti, di antaranya catatan-catatannya tentang keutamaan kalimat tauhid dan syarah atas matan fikih Maliki yang sering dikutip ulama Maghrib dan Mesir.",
+    "kt": "Penulis Riyadh al-Afham Syarh 'Umdatil-Ahkam, at-Tahrir wat-Tahbir Syarh ar-Risalah, dan al-Fajr al-Munir."
+  },
+  "Ibnu al-Hajib": {
+    "ar": "جَمَالُ الدِّينِ أَبُو عَمْرٍو عُثْمَانُ بْنُ عُمَرَ ابْنُ الْحَاجِبِ الْمَالِكِيُّ",
+    "w": "570–646 H",
+    "ket": "Ulama besar bermadzhab Maliki asal Mesir yang menguasai ushul fiqh, fikih, nahwu, sharaf, dan mantiq dengan ketajaman perumusan definisi yang amat ringkas lagi padat. Karya-karyanya menjadi teks ajar pokok di seluruh dunia Islam dan disyarahi banyak imam besar seperti Imam al-Iji dan Imam as-Subki; rumusan definisinya tentang ilmu sering dikutip dalam kitab-kitab syarah dan hasyiyah aqidah.",
+    "kt": "Pengarang Mukhtashar al-Muntaha dalam ushul fiqh, al-Kafiyah dalam nahwu, dan asy-Syafiyah dalam ilmu sharaf."
+  },
+  "Ibnu al-Qashshar": {
+    "ar": "أَبُو الْحَسَنِ عَلِيُّ بْنُ عُمَرَ بْنِ الْقَصَّارِ الْبَغْدَادِيُّ",
+    "w": "w. 397 H",
+    "ket": "Ulama besar fikih Maliki dan ushul fiqh dari Baghdad yang menjabat sebagai hakim (qadhi) dan menjadi salah satu tiang utama transmisi madzhab Maliki di Irak. Ia menulis kitab penting <em>al-Muqaddimah fi Ushul al-Fiqh</em> dan <em>'Uyun al-Adillah fi Masa'il al-Khilaf</em> yang merekam argumen madzhab Maliki beserta riwayat pandangan Imam Malik dalam masalah pokok agama maupun cabang fikih.",
+    "kt": "Tokoh madzhab Maliki Irak yang menukil kewajiban ma'rifah atas mukallaf dari Imam Malik."
+  },
+  "Ibnu Dihaq": {
+    "ar": "أَبُو إِسْحَاقَ إِبْرَاهِيمُ بْنُ يُوسُفَ ابْنُ الدِّهَاقِ ابْنُ الْمَرْأَةِ",
+    "w": "w. 611 H",
+    "ket": "Ulama besar aqidah Asy'ariyyah, ushul fiqh, dan tasawuf asal Andalusia (Malaga) yang dikenal pula dengan julukan Ibnu al-Mar'ah. Ia menulis syarah besar atas kitab al-Irsyad karya Imam al-Haramain al-Juwaini serta kitab syarah atas al-Asma' al-Husna; analisis kalamnya yang cermat kerap dikutip langsung oleh Imam as-Sanusi dalam syarah Ummul Barahin.",
+    "kt": "Penulis syarah atas al-Irsyad karya al-Juwaini; salah satu rujukan kalam penting Imam as-Sanusi."
   },
   "Ibnu Hajar al-'Asqalani": {
     "ar": "شِهَابُ الدِّينِ أَحْمَدُ بْنُ عَلِيٍّ ابْنُ حَجَرٍ الْعَسْقَلَانِيُّ",
@@ -179,16 +179,274 @@
     "ket": "Amirul Mu'minin dalam ilmu hadits pada zamannya asal Mesir, murid utama al-Hafizh al-'Iraqi dan qadhi agung madzhab Syafi'i. Penjelasannya yang jernih dalam Fathul-Bari atas hadits-hadits iman, qadar, syafaat, dan sifat-sifat Allah — serta verifikasinya atas derajat riwayat — menjadi pegangan utama dalam catatan kritis dan takhrij hadits.",
     "kt": "Pengarang Fathul-Bari Syarh Shahih al-Bukhari, Bulughul-Maram, dan Taqrib at-Tahdzib."
   },
+  "Ibnu Hazm": {
+    "ar": "أَبُو مُحَمَّدٍ عَلِيُّ بْنُ أَحْمَدَ بْنِ سَعِيدِ بْنِ حَزْمٍ الظَّاهِرِيُّ الْأَنْدَلُسِيُّ",
+    "w": "w. 456 H",
+    "ket": "Ulama besar, sejarawan agama, ahli hadits, dan tokoh utama madzhab Zhahiri di Andalusia yang lahir di Cordoba (384 H) dan pernah menjabat sebagai wazir sebelum mengabdikan diri sepenuhnya pada ilmu. Ia dikenal luas karena ketajamannya dalam polemik, pembelaan gigih terhadap makna lahiriah nash, serta kritik kerasnya kepada madzhab fikih arus utama maupun aliran kalam Asy'ariyyah dan Maturidiyyah. Dalam bidang ilmu kalam, para ulama Ahlussunnah mengkritik sebagian pendapatnya yang terlalu berpegang pada zahir lafaz hingga bertentangan dengan kaidah akal, termasuk pernyataan yang dinukil darinya tentang cakupan Qudrah terhadap perkara mustahil.",
+    "kt": "Karya utama: al-Fashl fil-Milal wal-Ahwa' wan-Nihal, al-Muhalla fil-Fiqh, dan al-Ihkam fi Ushulil-Ahkam."
+  },
+  "Ibnu Malik": {
+    "ar": "جَمَالُ الدِّينِ مُحَمَّدُ بْنُ عَبْدِ اللَّهِ ابْنُ مَالِكٍ الطَّائِيُّ الْأَنْدَلُسِيُّ",
+    "w": "600–672 H",
+    "ket": "Imam besar ilmu nahwu dan bahasa Arab kelahiran Jaen (Andalusia) yang menetap dan mengajar di Damaskus hingga wafat. Ia sangat masyhur lewat nazham Alfiyyah dan kitab Tashil al-Fawa'id yang diringkas sekaligus disyarah oleh para ulama sesudahnya. Dalam i'rab kalimat tauhid La ilaha illallah, pandangannya tentang seringnya kaum Hijaz membuang khabar la bersama illa menjadi sandaran utama mazhab badaliyyah.",
+    "kt": "Pengarang Alfiyyah Ibnu Malik, al-Kafiyah asy-Syafiyah, dan Tashil al-Fawa'id."
+  },
+  "Ibnu Rusyd al-Jadd": {
+    "ar": "أَبُو الْوَلِيدِ مُحَمَّدُ بْنُ أَحْمَدَ بْنِ رُشْدٍ الْجَدُّ الْقُرْطُبِيُّ",
+    "w": "w. 520 H",
+    "ket": "Hakim agung (qadhi al-jama'ah) Kordoba dan pemimpin ulama madzhab Maliki di Andalusia pada masanya, kakek dari Ibnu Rusyd al-Hafid. Ia sezaman dengan al-Qadhi Abu Bakr Ibnu al-'Arabi dan sangat dihormati karena keluasan ilmu fikih, fatwa, serta kelurusan aqidah Asy'ariyyah-nya. Imam ad-Dasuqi menegaskan bahwa dialah sosok yang dimaksud dalam Syarah Ummul Barahin, bukan cucunya yang masyhur dalam filsafat.",
+    "kt": "Pengarang kitab besar madzhab Maliki al-Bayan wat-Tahshil dan al-Muqaddimat al-Mumahhidat."
+  },
+  "Imam Abu Dawud": {
+    "ar": "أَبُو دَاوُدَ سُلَيْمَانُ بْنُ الْأَشْعَثِ السِّجِسْتَانِيُّ",
+    "w": "202–275 H",
+    "ket": "Imam besar ahli hadits dan fikih asal Sijistan yang menghabiskan hidupnya merantau ke Baghdad, Bashrah, Mesir, Syam, dan Hijaz untuk menghimpun hadits-hadits hukum dan pokok agama dari para guru terkemuka seperti Imam Ahmad bin Hanbal. Kitab Sunan-nya dikenal sangat rapi dalam memilih riwayat-riwayat yang kuat atau layak dijadikan pegangan, sekaligus memuat catatan kritis singkat mengenai cacat sanad dan derajat hadits — termasuk riwayat keutamaan akhir kalam La ilaha illallah.",
+    "kt": "Penyusun Sunan Abi Dawud, salah satu dari enam kitab hadits pokok (Kutubus-Sittah) dan rujukan hadits hukum."
+  },
+  "Imam Abu Hanifah": {
+    "ar": "أَبُو حَنِيفَةَ النُّعْمَانُ بْنُ ثَابِتٍ الْكُوفِيُّ",
+    "w": "80–150 H",
+    "ket": "Imam Agung (al-Imam al-A'zham) pendiri madzhab Hanafi asal Kufah yang terkenal sangat tajam dalam fikih sekaligus perintis perumusan pokok-pokok aqidah Ahlussunnah menghadapi aliran Khawarij, Qadariyyah, dan Jahmiyyah. Pemikiran aqidahnya kemudian disusun secara sistematis oleh Imam al-Maturidi dan menjadi satu dari dua pilar utama aqidah Ahlussunnah wal Jama'ah.",
+    "kt": "Pendiri madzhab Hanafi; perintis rumusan pokok aqidah Ahlussunnah yang diwariskan melalui al-Fiqh al-Akbar."
+  },
+  "Imam ad-Dasuqi": {
+    "ar": "مُحَمَّدُ بْنُ أَحْمَدَ بْنِ عَرَفَةَ الدُّسُوقِيُّ الْمَالِكِيُّ",
+    "w": "w. 1230 H",
+    "ket": "Ahli fikih Maliki, ahli kalam, dan pendidik terkemuka asal Dasuq yang berkiprah lama di Masjid al-Azhar, Mesir. Ia berguru kepada Syaikh 'Ali al-'Adawi dan Syaikh Muhammad al-Amir, dikenal sangat teliti mengurai definisi, membedah struktur kalimat, serta menanggapi keberatan-keberatan logika secara jernih dan sabar bagi para penuntut ilmu di madrasah maupun pesantren.",
+    "kt": "Karya monumentalnya meliputi Hasyiyah ad-Dasuqi 'ala asy-Syarh al-Kabir dalam fikih Maliki dan Hasyiyah 'ala Ummil Barahin."
+  },
+  "Imam Ahmad bin Hanbal": {
+    "ar": "أَبُو عَبْدِ اللَّهِ أَحْمَدُ بْنُ مُحَمَّدِ بْنِ حَنْبَلٍ الشَّيْبَانِيُّ",
+    "w": "164–241 H",
+    "ket": "Imam besar ahli hadits dan pendiri madzhab fikih Hanbali yang lahir serta wafat di Baghdad. Ia masyhur dengan keteguhan hatinya membela aqidah Ahlussunnah pada masa ujian fitnah kemakhlukan Al-Qur'an, keluasan hafalan sunnahnya, serta keteladanan zuhud dan kehati-hatiannya dalam berpegang teguh pada ajaran Rasulullah ﷺ.",
+    "kt": "Penyusun kitab hadits besar al-Musnad dan pendiri madzhab Hanbali; digelari Imam Ahlussunnah wal Jama'ah."
+  },
   "Imam al-Amidi": {
     "ar": "سَيْفُ الدِّينِ عَلِيُّ بْنُ أَبِي عَلِيٍّ الْآمِدِيُّ",
     "w": "551–631 H",
     "ket": "Ahli ushul fiqh, fikih Syafi'i, dan ilmu kalam Asy'ariyyah terkemuka yang lahir di Amid (Diyarbakir) lalu lama mengajar di Kairo dan Damaskus. Ketajaman penalarannya dalam membedah definisi sifat-sifat Allah, hukum akal, hakikat kenabian, serta kaidah dalil mukjizat banyak menjadi rujukan ulama muta'akhkhirin, termasuk para pensyarah dan penyusun hasyiyah Ummul Barahin.",
     "kt": "Penulis al-Ihkam fi Ushul al-Ahkam dan Abkar al-Afkar dalam ilmu kalam."
   },
+  "Imam al-Asy'ari": {
+    "ar": "أَبُو الْحَسَنِ عَلِيُّ بْنُ إِسْمَاعِيلَ الْأَشْعَرِيُّ الْبَصْرِيُّ",
+    "w": "260–324 H",
+    "ket": "Imam besar ilmu kalam Ahlussunnah wal Jama'ah yang lahir di Bashrah dan wafat di Baghdad. Pada masa mudanya ia lama mendalami pemikiran Mu'tazilah di bawah asuhan ayah tirinya, Abu 'Ali al-Jubba'i, sebelum kembali secara terbuka membela jalan Ahlussunnah. Ia memadukan keteguhan berpegang pada Al-Qur'an dan Sunnah dengan kecermatan argumentasi akal untuk menjaga kemurnian aqidah umat.",
+    "kt": "Penulis al-Ibanah 'an Ushul ad-Diyanah, al-Luma', dan Maqalat al-Islamiyyin; nisbah utama aliran aqidah Asy'ariyyah."
+  },
+  "Imam al-Baidhawi": {
+    "ar": "نَاصِرُ الدِّينِ عَبْدُ اللَّهِ بْنُ عُمَرَ الْبَيْضَاوِيُّ",
+    "w": "w. 685 H",
+    "ket": "Hakim agung Syiraz, ahli tafsir, ushul fiqh, dan ilmu kalam Asy'ariyyah bermadzhab Syafi'i yang sangat berpengaruh dalam tradisi keilmuan Islam. Kitab kalamnya, <em>Thawali' al-Anwar</em>, memaparkan kaidah-kaidah kalam muta'akhkhirin sekaligus membedah dan membantah gagasan para filsuf, sehingga banyak disyarah oleh para ulama besar seperti al-Isfahani.",
+    "kt": "Pengarang tafsir masyhur Anwar at-Tanzil dan kitab kalam Thawali' al-Anwar."
+  },
+  "Imam al-Baqillani": {
+    "ar": "أَبُو بَكْرٍ مُحَمَّدُ بْنُ الطَّيِّبِ الْبَاقِلَّانِيُّ",
+    "w": "w. 403 H",
+    "ket": "Qadhi besar bermadzhab Maliki asal Bashrah yang menetap di Baghdad dan menjadi penerus utama pengukuhan madzhab Asy'ariyyah setelah wafatnya Imam al-Asy'ari. Ia berperan besar menata pembagian hukum akal, dalil kebaharuan alam, pembahasan sifat-sifat Allah, dan sanggahan sistematis terhadap berbagai pandangan keliru dengan ketajaman nalar yang diakui lawan maupun kawan.",
+    "kt": "Penulis at-Tamhid, al-Inshaf, dan I'jaz al-Qur'an; tokoh kunci peletak kerangka ilmu kalam Asy'ariyyah."
+  },
+  "Imam al-Bukhari": {
+    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ إِسْمَاعِيلَ الْبُخَارِيُّ",
+    "w": "194–256 H",
+    "ket": "Amirul Mu'minin dalam ilmu hadits asal Bukhara yang menghabiskan hidupnya merantau ke berbagai pusat ilmu Islam untuk menyaring riwayat-riwayat shahih dari Rasulullah ﷺ. Ketelitian syarat sanad dan pemahaman fikih serta aqidah yang beliau tuangkan dalam judul-judul bab kitabnya menjadikannya rujukan tertinggi dalam pembuktian hadits-hadits pokok agama.",
+    "kt": "Penyusun al-Jami' ash-Shahih (Shahih al-Bukhari), kitab paling shahih setelah Al-Qur'an."
+  },
+  "Imam al-Ghazali": {
+    "ar": "أَبُو حَامِدٍ مُحَمَّدُ بْنُ مُحَمَّدٍ الْغَزَالِيُّ الطُّوسِيُّ",
+    "w": "450–505 H",
+    "ket": "Hujjatul Islam asal Thus (Khurasan), faqih besar madzhab Syafi'i, ahli ushul fiqh, ahli kalam, dan pembaharu tasawuf Sunni. Sebagai murid paling menonjol dari Imam al-Haramain al-Juwaini, ia piawai menjelaskan kelemahan klaim kausalitas mutlak para filsuf alamiah dalam Tahafut al-Falasifah serta menyatukan ketepatan aqidah dengan penyucian hati yang membumi bagi masyarakat luas.",
+    "kt": "Pengarang Ihya' 'Ulumiddin, al-Iqtishad fil-I'tiqad, al-Mustashfa, dan Tahafut al-Falasifah."
+  },
+  "Imam al-Halimi": {
+    "ar": "أَبُو عَبْدِ اللَّهِ الْحُسَيْنُ بْنُ الْحَسَنِ الْحَلِيمِيُّ الشَّافِعِيُّ",
+    "w": "338–403 H",
+    "ket": "Ulama besar madzhab Syafi'i, ahli hadits, dan tokoh ilmu kalam Ahlussunnah asal Jurjan yang lama berkiprah di Bukhara dan menjadi guru utama Imam al-Baihaqi. Ia terkenal sangat teliti menghimpun cabang-cabang keimanan serta meneliti dalil penetapan nama-nama Allah Ta'ala, sehingga uraiannya tentang masuknya lafaz al-Qadim dalam al-Asma' al-Husna banyak dinukil para ulama ushul dan kalam sesudahnya.",
+    "kt": "Pengarang al-Minhaj fi Syu'ab al-Iman; rujukan penting dalam pembahasan cabang iman dan penetapan al-Asma' al-Husna."
+  },
+  "Imam al-Haramain al-Juwaini": {
+    "ar": "أَبُو الْمَعَالِي عَبْدُ الْمَلِكِ بْنُ عَبْدِ اللَّهِ الْجُوَيْنِيُّ",
+    "w": "419–478 H",
+    "ket": "Ulama terkemuka dalam fikih Syafi'i, ushul fiqh, dan ilmu kalam yang dijuluki Imam al-Haramain karena pernah lama menetap dan mengajar di Makkah serta Madinah. Sepulang ke Naisabur ia memimpin Madrasah Nizhamiyyah dan mendidik banyak ulama besar, termasuk Hujjatul Islam al-Ghazali. Pemikirannya banyak menjadi jembatan yang mematangkan kaidah hukum akal dalam tradisi Asy'ariyyah.",
+    "kt": "Pengarang kitab al-Irsyad, al-Burhan fi Ushul al-Fiqh, dan Nihayat al-Mathlab; guru utama Imam al-Ghazali."
+  },
   "Imam al-Iji": {
     "ar": "عَضُدُ الدِّينِ عَبْدُ الرَّحْمٰنِ بْنُ أَحْمَدَ الْإِيجِيُّ",
     "w": "w. 756 H",
     "ket": "Imam besar ilmu kalam, ushul fiqh, dan mantiq bermadzhab Asy'ari dari Persia yang menjadi guru Imam at-Taftazani dan tokoh puncak tradisi kalam muta'akhkhirin. Sistematika kitabnya tentang hukum akal, sifat-sifat Allah, dan sanggahan terhadap para filsuf banyak diacu dalam kitab-kitab hasyiyah aqidah.",
     "kt": "Pengarang al-Mawaqif fi 'Ilm al-Kalam dan Syarh Mukhtashar Ibn al-Hajib."
+  },
+  "Imam al-Maturidi": {
+    "ar": "أَبُو مَنْصُورٍ مُحَمَّدُ بْنُ مُحَمَّدِ بْنِ مَحْمُودٍ الْمَاتُرِيدِيُّ السَّمَرْقَنْدِيُّ",
+    "w": "w. 333 H",
+    "ket": "Imam besar aqidah Ahlussunnah wal Jama'ah asal Samarkand (Asia Tengah) yang tumbuh dalam tradisi ilmu Imam Abu Hanifah. Bersama Imam al-Asy'ari, ia merumuskan benteng aqidah yang kokoh menghadapi kelompok menyimpang pada masanya. Meski terdapat beberapa perbedaan rincian istilah dan cabang pembahasan dengan kalangan Asy'ariyyah, keduanya berada dalam satu rumah besar Ahlussunnah wal Jama'ah.",
+    "kt": "Penulis Kitab at-Tauhid dan tafsir besar Ta'wilat Ahl as-Sunnah; rujukan utama madzhab aqidah Maturidiyyah."
+  },
+  "Imam al-Qarafi": {
+    "ar": "شِهَابُ الدِّينِ أَحْمَدُ بْنُ إِدْرِيسَ الْقَرَافِيُّ الْمَالِكِيُّ",
+    "w": "w. 684 H",
+    "ket": "Ulama besar ushul fiqh dan fikih madzhab Maliki yang lama mengajar di Mesir dan dikenal sangat piawai memetakan perbedaan halus antar-kaidah hukum. Catatan-catatannya tentang pembagian hukum syar'i, syarat, sebab, penghalang, serta macam-macam keabsahan suatu perkara — baik secara akal, adat, maupun syariat — menjadi rujukan pokok para penyusun hasyiyah aqidah sesudahnya.",
+    "kt": "Pengarang al-Furuq, adz-Dzakhirah, dan Syarh Tanqih al-Fushul; pakar pembeda kaidah dalam madzhab Maliki."
+  },
+  "Imam al-Qurthubi": {
+    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ أَحْمَدَ الْأَنْصَارِيُّ الْقُرْطُبِيُّ الْمَالِكِيُّ",
+    "w": "w. 671 H",
+    "ket": "Imam besar tafsir, hadits, dan fikih bermadzhab Maliki asal Cordoba (Andalusia) yang kemudian menetap di Mesir hingga wafat di Munyah Bani Khashib. Selain masyhur lewat kitab tafsir hukumnya yang ensiklopedis, kitabnya at-Tadzkirah fi Ahwal al-Mauta wa Umur al-Akhirah menjadi rujukan utama para ulama Ahlussunnah — termasuk Imam ad-Dasuqi — mengenai rincian alam kubur, hari kebangkitan, telaga Haudh, dan keadaan akhirat.",
+    "kt": "Pengarang al-Jami' li Ahkamil-Qur'an dan at-Tadzkirah; rujukan utama tafsir dan sam'iyyat akhirat."
+  },
+  "Imam al-Qusyairi": {
+    "ar": "أَبُو الْقَاسِمِ عَبْدُ الْكَرِيمِ بْنُ هَوَازِنَ الْقُشَيْرِيُّ",
+    "w": "w. 465 H",
+    "ket": "Ulama besar Ahlussunnah asal Naisabur yang memadukan ilmu kalam Asy'ariyyah, fikih Syafi'i, tafsir, hadits, dan tasawuf sunni. Ia berguru langsung dalam ilmu kalam kepada Ibnu Furak dan Abu Ishaq al-Isfarayini, lalu berdiri di garda terdepan membela aqidah Imam al-Asy'ari ketika terjadi fitnah terhadap ulama Asy'ariyyah di Khurasan pada abad kelima Hijriah.",
+    "kt": "Pengarang ar-Risalah al-Qusyairiyyah dan kitab tafsir isyari Latha'if al-Isyarat."
+  },
+  "Imam al-Yafi'i": {
+    "ar": "أَبُو مُحَمَّدٍ عَبْدُ اللَّهِ بْنُ أَسْعَدَ الْيَافِعِيُّ الْيَمَنِيُّ الشَّافِعِيُّ",
+    "w": "698–768 H",
+    "ket": "Ulama madzhab Syafi'i, ahli sejarah, aqidah Asy'ariyyah, dan penulis kitab-kitab keutamaan dzikir asal Yaman yang lama menetap dan mengajar di Makkah al-Mukarramah. Karya-karyanya memadukan pembelaan terhadap aqidah Ahlussunnah dengan penghimpunan kisah orang-orang shalih dan keutamaan zikir, termasuk kitab al-Irsyad wat-Tathriz yang menjadi sumber nukilan Imam as-Sanusi mengenai kisah Abu Zaid al-Qurthubi.",
+    "kt": "Pengarang Mir'at al-Jinan, Raudh ar-Rayahin, dan al-Irsyad wat-Tathriz fi Fadhl Dzikrillah."
+  },
+  "Imam an-Nasa'i": {
+    "ar": "أَبُو عَبْدِ الرَّحْمٰنِ أَحْمَدُ بْنُ شُعَيْبٍ النَّسَائِيُّ",
+    "w": "215–303 H",
+    "ket": "Hafizh besar dan kritikus perawi hadits yang sangat ketat syaratnya, lahir di Nasa (Khurasan) lalu lama menetap dan mengajar di Mesir sebelum wafat di Palestina. Ketelitiannya dalam memilah jalur sanad dan cacat tersembunyi ('ilal) menjadikan kitab Sunan-nya termasuk dalam enam kitab induk hadits (al-Kutub as-Sittah), di antaranya memuat hadits-hadits keutamaan kalimat tauhid dan dzikir harian.",
+    "kt": "Penyusun as-Sunan ash-Shughra (al-Mujtaba), as-Sunan al-Kubra, dan 'Amal al-Yaum wal-Lailah."
+  },
+  "Imam an-Nawawi": {
+    "ar": "أَبُو زَكَرِيَّا يَحْيَىٰ بْنُ شَرَفٍ النَّوَوِيُّ",
+    "w": "631–676 H",
+    "ket": "Imam besar madzhab Syafi'i, ahli hadits, dan pembimbing rohani asal Nawa (Suriah) yang menetap di Damaskus. Ketajaman syarahnya atas hadits-hadits iman, takwil nash sifat secara lurus sesuai manhaj Ahlussunnah, serta kejujurannya menilai derajat riwayat menjadikan karyanya salah satu pegangan utama para pensyarah kitab aqidah sesudahnya.",
+    "kt": "Penulis al-Minhaj Syarh Shahih Muslim, Riyadhush-Shalihin, al-Adzkar, dan Minhaj ath-Thalibin."
+  },
+  "Imam as-Saktani": {
+    "ar": "أَبُو مَهْدِي عِيسَىٰ بْنُ عَبْدِ الرَّحْمٰنِ السَّكْتَانِيُّ",
+    "w": "w. 1062 H",
+    "ket": "Qadhi besar dan ahli kalam bermadzhab Maliki asal Maroko (Marrakech) yang sangat menguasai khazanah karya-karya aqidah Imam as-Sanusi. Catatan pinggir (hasyiyah) beliau atas syarah ash-Shughra (Ummul Barahin) menjadi salah satu sumber utama yang sering dikutip dan didiskusikan oleh Imam ad-Dasuqi di hampir seluruh pasal.",
+    "kt": "Penyusun Hasyiyah as-Saktani 'ala Syarh Ummil Barahin; rujukan penting Imam ad-Dasuqi."
+  },
+  "Imam as-Sanusi": {
+    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ يُوسُفَ السَّنُوسِيُّ الْحَسَنِيُّ التِّلِمْسَانِيُّ",
+    "w": "w. 895 H",
+    "ket": "Ulama besar aqidah, hadits, mantiq, dan tasawuf asal Tlemcen (Aljazair) yang bernasab hingga al-Hasan bin 'Ali bin Abi Thalib radhiyallahu 'anhuma. Ia menimba ilmu dari kakaknya 'Ali at-Taluti, al-Hafizh ats-Tsa'alibi, dan Muhammad bin Marzuq al-Hafid, lalu menghabiskan hidupnya mengajar ilmu tauhid serta membimbing masyarakat menuju keyakinan yang kokoh berdasarkan dalil akal dan wahyu.",
+    "kt": "Pengarang trilogi aqidah Asy'ariyyah: al-Kubra, al-Wustha, dan ash-Shughra (Ummul Barahin) beserta syarah-syarahnya."
+  },
+  "Imam as-Subki": {
+    "ar": "تَاجُ الدِّينِ عَبْدُ الْوَهَّابِ بْنُ عَلِيٍّ السُّبْكِيُّ",
+    "w": "727–771 H",
+    "ket": "Ulama besar ushul fiqh, fikih Syafi'i, sejarah, dan ilmu kalam Asy'ariyyah asal Mesir yang menjabat qadhi agung di Damaskus. Karyanya dalam ushul fiqh (Jam'ul-Jawami') serta pembelaannya atas kesatuan Ahlussunnah antara Asy'ariyyah dan Maturidiyyah dalam kitab-kitabnya sering dirujuk para pensyarah kitab tauhid sesudahnya.",
+    "kt": "Pengarang Jam'ul-Jawami', Thabaqat asy-Syafi'iyyah al-Kubra, dan Nuniyyah as-Subki dalam aqidah."
+  },
+  "Imam as-Suyuthi": {
+    "ar": "جَلَالُ الدِّينِ عَبْدُ الرَّحْمٰنِ بْنُ أَبِي بَكْرٍ السُّيُوطِيُّ",
+    "w": "849–911 H",
+    "ket": "Ulama produktif asal Mesir yang menguasai tafsir, hadits, ushul fiqh, fikih Syafi'i, bahasa Arab, dan sejarah. Berbagai ringkasan, kaidah kebahasaan, serta rumusan definisinya kerap dikutip ulama belakangan untuk meluruskan pengertian istilah — di antaranya penjelasannya tentang hakikat kezaliman sebagai tindakan di luar hak dan wilayah kekuasaan sendiri.",
+    "kt": "Pengarang ratusan karya, di antaranya al-Itqan fi 'Ulum al-Qur'an, al-Asybah wan-Nazha'ir, dan Tafsir al-Jalalain."
+  },
+  "Imam asy-Syafi'i": {
+    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ إِدْرِيسَ الشَّافِعِيُّ",
+    "w": "150–204 H",
+    "ket": "Imam besar pendiri madzhab Syafi'i dan peletak pertama sistematika ilmu ushul fiqh yang lahir di Gaza, belajar kepada Imam Malik di Madinah, lalu wafat di Mesir. Keteguhannya menjaga kedudukan Sunnah serta kecermatannya membedakan kaidah bahasa Arab dan hukum syar'i banyak menjadi rujukan dalam pembahasan hukum syar'i, kenabian, dan dalil wahyu.",
+    "kt": "Penulis ar-Risalah dan al-Umm; peletak dasar ilmu ushul fiqh dan pendiri madzhab Syafi'i."
+  },
+  "Imam at-Taftazani": {
+    "ar": "سَعْدُ الدِّينِ مَسْعُودُ بْنُ عُمَرَ التَّفْتَازَانِيُّ",
+    "w": "722–793 H",
+    "ket": "Ulama serba bisa asal Khurasan yang sangat berpengaruh dalam ilmu kalam, balaghah, ushul fiqh, nahwu, dan mantiq. Karya-karya syarahnya terkenal padat, adil dalam menimbang silang pendapat Asy'ariyyah dan Maturidiyyah, serta menjadi buku ajar utama di berbagai pusat keilmuan Islam sejak abad kedelapan Hijriah hingga hari ini. Ia kerap disapa singkat dengan sebutan as-Sa'd dalam kitab hasyiyah.",
+    "kt": "Penulis Syarh al-'Aqa'id an-Nasafiyyah, Syarh al-Maqashid, dan al-Muthawwal."
+  },
+  "Imam at-Tirmidzi": {
+    "ar": "أَبُو عِيسَىٰ مُحَمَّدُ بْنُ عِيسَىٰ التِّرْمِذِيُّ",
+    "w": "209–279 H",
+    "ket": "Imam besar hadits asal Tirmidz (Khurasan) dan murid terkemuka Imam al-Bukhari yang sangat kuat hafalannya. Selain menghimpun hadits-hadits hukum dan keutamaan amal dalam kitab Jami'-nya, ia memelopori kebiasaan menyebutkan derajat sanad setiap riwayat sekaligus memaparkan pendapat para fuqaha atas masalah yang dibahas, sehingga menjadi rujukan penting dalam takhrij hadits-hadits tauhid dan dzikir.",
+    "kt": "Penyusun Jami' at-Tirmidzi (Sunan at-Tirmidzi) dan asy-Syama'il al-Muhammadiyyah."
+  },
+  "Imam Fakhruddin ar-Razi": {
+    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ عُمَرَ فَخْرُ الدِّينِ الرَّازِيُّ",
+    "w": "544–606 H",
+    "ket": "Imam besar bidang tafsir, ushul fiqh, dan ilmu kalam bermadzhab Syafi'i yang lahir di Rayy dan wafat di Herat. Ia sangat masyhur dengan ketajaman menguraikan berbagai kemungkinan makna ayat, mengajukan keberatan yang paling kuat lalu menjawabnya secara sistematis, sehingga uraiannya banyak dikutip dalam kitab-kitab syarah dan hasyiyah aqidah sesudahnya, termasuk oleh Imam ad-Dasuqi.",
+    "kt": "Penulis tafsir besar Mafatih al-Ghaib, al-Mahshul dalam ushul fiqh, serta Lawami' al-Bayyinat."
+  },
+  "Imam Ibnu Majah": {
+    "ar": "أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ يَزِيدَ ابْنُ مَاجَهْ الْقَزْوِينِيُّ",
+    "w": "209–273 H",
+    "ket": "Imam ahli hadits, mufasir, dan sejarawan terkemuka asal Qazwin (Persia) yang mengembara ke Iraq, Hijaz, Syam, dan Mesir untuk menghimpun hadits Nabi ﷺ dari para guru besar zamannya. Kitab Sunan-nya tergolong dalam enam kitab pokok hadits (al-Kutub as-Sittah), meski para kritikus hadits mengingatkan bahwa sebagian riwayat yang hanya diriwayatkannya sendiri memiliki derajat lemah sehingga perlu diteliti sanadnya secara jujur.",
+    "kt": "Penyusun kitab Sunan Ibnu Majah, salah satu dari enam kitab pokok hadits (al-Kutub as-Sittah)."
+  },
+  "Imam Malik": {
+    "ar": "أَبُو عَبْدِ اللَّهِ مَالِكُ بْنُ أَنَسٍ الْأَصْبَحِيُّ الْمَدَنِيُّ",
+    "w": "93–179 H",
+    "ket": "Imam Darul Hijrah (Madinah), pendiri madzhab fikih Maliki, dan guru besar para imam hadits serta fikih. Baik Imam as-Sanusi maupun Imam ad-Dasuqi adalah ulama bermadzhab Maliki, sehingga pandangan fikih dan keteguhan Imam Malik dalam menjaga kesucian aqidah salaf — termasuk sikap tenang menolak penyerupaan Allah dengan makhluk — sangat mewarnai tradisi keilmuan mereka.",
+    "kt": "Pendiri madzhab Maliki dan penyusun al-Muwaththa'; rujukan utama fikih dan aqidah salaf di Madinah."
+  },
+  "Imam Muslim": {
+    "ar": "أَبُو الْحُسَيْنِ مُسْلِمُ بْنُ الْحَجَّاجِ النَّيْسَابُورِيُّ",
+    "w": "204–261 H",
+    "ket": "Imam besar ahli hadits asal Naisabur dan murid terkemuka Imam al-Bukhari yang sangat teliti menghimpun jalur-jalur sanad satu hadits dalam satu tempat. Kitab Shahih-nya juga pernah disyarahi oleh Imam as-Sanusi sendiri dalam Mukmil Ikmal al-Ikmal, sehingga hadits-hadits aqidah dan iman di dalamnya sangat akrab dengan gaya pembahasan Ummul Barahin.",
+    "kt": "Penyusun Shahih Muslim; rujukan pokok hadits-hadits iman, tauhid, dan keutamaan kalimat syahadat."
+  },
+  "'Itban bin Malik": {
+    "ar": "عِتْبَانُ بْنُ مَالِكٍ الْأَنْصَارِيُّ السَّالِمِيُّ",
+    "w": "w. masa Mu'awiyah",
+    "ket": "Sahabat Anshar radhiyallahu 'anhu dari Bani Salim yang ikut serta dalam Perang Badar dan dikenal menjadi imam shalat bagi kaumnya hingga penglihatannya melemah. Rasulullah ﷺ pernah mengunjungi rumahnya untuk shalat di salah satu sudut yang dijadikan tempat shalatnya; dari peristiwa mulia inilah diriwayatkan hadits shahih bahwa Allah mengharamkan neraka atas orang yang mengucapkan La ilaha illallah demi mengharap ridha-Nya.",
+    "kt": "Sahabat ahli Badar; perawi hadits shahih tentang pengharaman neraka bagi pengucap kalimat tauhid yang ikhlas."
+  },
+  "Mu'adz bin Jabal": {
+    "ar": "مُعَاذُ بْنُ جَبَلِ بْنِ عَمْرٍو الْأَنْصَارِيُّ الْخَزْرَجِيُّ",
+    "w": "w. 18 H",
+    "ket": "Sahabat mulia radhiyallahu 'anhu dari kalangan Anshar yang ikut serta dalam Bai'at 'Aqabah kedua serta Perang Badar, dan dipuji langsung oleh Rasulullah ﷺ sebagai umat yang paling mengetahui perkara halal dan haram. Beliau diutus Nabi ﷺ sebagai dai, mufti, dan qadhi ke negeri Yaman dengan pesan dakwah yang mendahulukan tauhid sebelum kewajiban syariat lainnya. Dari beliau pula diriwayatkan hadits masyhur tentang kabar gembira surga bagi orang yang akhir ucapannya adalah La ilaha illallah.",
+    "kt": "Sahabat ahli Badar, ulama fiqih sahabat yang diutus ke Yaman, dan perawi hadits keutamaan akhir kalam kalimat tauhid."
+  },
+  "Nazhir al-Jaisy": {
+    "ar": "مُحِبُّ الدِّينِ مُحَمَّدُ بْنُ يُوسُفَ نَاظِرُ الْجَيْشِ",
+    "w": "700–778 H",
+    "ket": "Ahli nahwu, fikih Syafi'i, dan bahasa Arab terkemuka asal Mesir yang pernah menjabat sebagai pengawas administrasi tentara (Nazhir al-Jaisy) sehingga masyhur dengan gelar tersebut. Uraian tata bahasanya yang sangat teliti — termasuk pembahasan struktur kalimat syahadat dan makna lafaz dalam syarah Tashil — dikutip oleh Imam as-Sanusi dan Imam ad-Dasuqi.",
+    "kt": "Pengarang Tamhid al-Qawa'id bi Syarh Tashil al-Fawa'id; pakar nahwu rujukan Imam as-Sanusi."
+  },
+  "Qadhi 'Iyadh": {
+    "ar": "أَبُو الْفَضْلِ عِيَاضُ بْنُ مُوسَىٰ الْيَحْصُبِيُّ السَّبْتِيُّ الْمَالِكِيُّ",
+    "w": "476–544 H",
+    "ket": "Ulama besar hadits, fikih Maliki, dan aqidah Ahlussunnah kelahiran Ceuta (Sabtah, Maroko) yang menjabat qadhi di Sabtah dan Granada. Uraiannya yang mendalam tentang hak-hak Rasulullah ﷺ, kesucian dan keterpeliharaan ('ishmah) para nabi, serta pembongkaran riwayat-riwayat palsu seperti kisah al-Gharaniq menjadi rujukan pokok para ulama aqidah termasuk Imam as-Sanusi dan Imam ad-Dasuqi.",
+    "kt": "Pengarang kitab monumental asy-Syifa bi Ta'rif Huquq al-Musthafa dan Ikmal al-Mu'lim Syarh Shahih Muslim."
+  },
+  "Sibawaih": {
+    "ar": "أَبُو بِشْرٍ عَمْرُو بْنُ عُثْمَانَ سِيبَوَيْهِ",
+    "w": "w. 180 H",
+    "ket": "Imam terbesar ilmu nahwu dari mazhab Bashrah yang menyusun karya rujukan paling mendasar dalam tata bahasa Arab. Murid utama al-Khalil bin Ahmad ini merumuskan kaidah i'rab secara sistematis dan menjadi sandaran utama ulama tafsir, ushul fiqh, dan ilmu kalam saat menganalisis susunan kalimat tauhid La ilaha illallah, termasuk kedudukan la nafi lil-jins dan khabarnya.",
+    "kt": "Pengarang al-Kitab dalam ilmu nahwu; imam utama mazhab tata bahasa Arab aliran Bashrah."
+  },
+  "Syaikh 'Ali al-'Adawi": {
+    "ar": "أَبُو الْحَسَنِ عَلِيُّ بْنُ أَحْمَدَ الصَّعِيدِيُّ الْعَدَوِيُّ الْمَالِكِيُّ",
+    "w": "1112–1189 H",
+    "ket": "Ulama besar madzhab Maliki dan guru terkemuka di Masjid al-Azhar, Kairo, yang menjadi guru langsung Imam ad-Dasuqi. Beliau dikenal sangat berwibawa dalam membela kebenaran, tajam dalam mengajar fikih maupun aqidah, dan sering disebut oleh Imam ad-Dasuqi dalam Hasyiyah-nya dengan ungkapan penghormatan 'Syaikhuna al-'Allamah al-'Adawi'.",
+    "kt": "Guru utama Imam ad-Dasuqi; penulis Hasyiyah al-'Adawi 'ala Kifayat ath-Thalib dan atas syarah al-Kharsyi."
+  },
+  "Syaikh Ahmad al-Mallawi": {
+    "ar": "شِهَابُ الدِّينِ أَحْمَدُ بْنُ عَبْدِ الْفَتَّاحِ بْنِ يُوسُفَ الْمَلَّوِيُّ الْمُجِيرِيُّ",
+    "w": "1088–1181 H",
+    "ket": "Ulama terkemuka bermadzhab Syafi'i asal Mallawi (Mesir Hulu) yang menjadi tokoh besar ilmu mantiq, aqidah Asy'ariyyah, dan bahasa Arab di Masjid al-Azhar pada abad kedua belas Hijriah. Ia banyak menelaah serta mengomentari karya-karya Imam as-Sanusi, terutama ketepatan susunan qiyas mantiqi dan kaidah kebahasaan dalam syarah Ummul Barahin. Pandangan dan tanggapannya yang jernih atas berbagai keraguan lafaz kerap dikutip dan ditimbang oleh Imam ad-Dasuqi dalam Hasyiyah-nya.",
+    "kt": "Penulis syarah atas as-Sullam al-Munauraq dalam mantiq serta syarah dan ta'liq atas karya-karya aqidah Imam as-Sanusi."
+  },
+  "Syaikh Yasin al-Himshi": {
+    "ar": "يَاسِينُ بْنُ زَيْنِ الدِّينِ الْعُلَيْمِيُّ الْحِمْصِيُّ",
+    "w": "w. 1061 H",
+    "ket": "Ulama besar bermadzhab Syafi'i asal Himsh (Suriah) yang lama mengajar di Masjid al-Azhar, Kairo, dan masyhur sebagai ahli bahasa Arab, mantiq, balaghah, serta ilmu kalam. Catatan-catatan kritisnya atas syarah Ummul Barahin — yang kerap disingkat 'Syaikh Yasin' atau 'Yas' oleh Imam ad-Dasuqi — sangat dihargai karena ketajamannya memeriksa presisi kalimat dalil, batasan definisi, dan perbandingan pendapat para ahli kalam sebelumnya.",
+    "kt": "Penulis Hasyiyah atas Syarh Ummil Barahin, Hasyiyah atas Syarh al-Fakihi, dan Hasyiyah atas Mukhtashar as-Sa'd."
+  },
+  "Taqiyyuddin al-Muqtarah": {
+    "ar": "تَقِيُّ الدِّينِ أَبُو الْعِزِّ الْمُظَفَّرُ بْنُ عَبْدِ اللَّهِ الْمُقْتَرَحُ الْمِصْرِيُّ",
+    "w": "560–612 H",
+    "ket": "Imam besar ilmu kalam Asy'ariyyah, ilmu perdebatan (jadal), dan fikih Syafi'i asal Mesir yang mengajar lama di Iskandariyah dan Kairo serta merupakan kakek dari pihak ibu bagi Imam Ibnu Daqiq al-'Id. Ia digelari al-Muqtarah karena hafal dan tekun mengajarkan kitab ilmu jadal al-Muqtarah; karyanya al-Asrar al-'Aqliyyah yang menggali pokok aqidah dari lima kalimat dzikir dikutip langsung oleh Imam as-Sanusi.",
+    "kt": "Pengarang al-Asrar al-'Aqliyyah dan Syarh al-Irsyad; ulama kalam Asy'ariyyah Mesir abad ke-6 H."
+  },
+  "'Utsman bin 'Affan": {
+    "ar": "أَبُو عَمْرٍو عُثْمَانُ بْنُ عَفَّانَ الْقُرَشِيُّ الْأُمَوِيُّ",
+    "w": "w. 35 H",
+    "ket": "Sahabat agung radhiyallahu 'anhu, Khalifah ar-Rasyid ketiga yang bergelar Dzun-Nurain karena menikahi dua putri Rasulullah ﷺ secara bergantian, yakni Ruqayyah dan Ummu Kultsum. Beliau termasuk golongan paling awal memeluk Islam, dikenal sangat pemalu, dermawan dalam membela dakwah, serta berjasa besar mempersatukan kaum muslimin pada satu mushaf standar Al-Qur'an. Dari jalur beliau diriwayatkan hadits shahih dalam Shahih Muslim bahwa siapa yang wafat dalam keadaan mengetahui bahwa tiada tuhan selain Allah pasti masuk surga.",
+    "kt": "Khalifah ar-Rasyid ketiga bergelar Dzun-Nurain; penghimpun mushaf induk Al-Qur'an dan perawi hadits shahih tauhid."
+  },
+  "Yunus bin 'Abdul A'la": {
+    "ar": "أَبُو مُوسَىٰ يُونُسُ بْنُ عَبْدِ الْأَعْلَىٰ الصَّدَفِيُّ الْمِصْرِيُّ",
+    "w": "170–264 H",
+    "ket": "Ulama hadits terpercaya (tsiqah), ahli qira'at, dan faqih senior di Mesir yang berguru langsung kepada Ibnu Wahb, Sufyan bin 'Uyainah, dan Imam asy-Syafi'i. Riwayat haditsnya dipakai oleh Imam Muslim, an-Nasa'i, dan Ibnu Majah, sementara kisah dan nasihat keilmuannya banyak dicatat dalam kitab biografi ulama Malikiyyah seperti Tartib al-Madarik karya Qadhi 'Iyadh.",
+    "kt": "Perawi tsiqah dalam Shahih Muslim dan murid terkemuka Imam asy-Syafi'i serta 'Abdullah bin Wahb di Mesir."
   }
 }
